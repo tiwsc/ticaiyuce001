@@ -1,0 +1,2501 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="gb2312">
+<title>雅典AEKVS加拉塔萨雷(2026/2027欧冠)-数据分析-500彩票网</title>
+<meta name="Keywords" content="雅典AEK,加拉塔萨雷,雅典AEKVS加拉塔萨雷数据分析,2026/2027欧冠" />
+<meta name="Description" content="500彩票网指数中心提供雅典AEKvs加拉塔萨雷积分排名、雅典AEKvs加拉塔萨雷交战历史、雅典AEKvs加拉塔萨雷近期战绩、图表分析、数据分析、雅典AEK未来赛事、加拉塔萨雷未来赛事、雅典AEK和加拉塔萨雷平均数据，以及预计阵容、雅典AEKvs加拉塔萨雷心水推荐等内容。" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<link href="/css/public.css" type="text/css" rel="stylesheet" />
+<link href="https://www.500cache.com/public/css/trade_nav.css" rel="stylesheet" />
+<link href="https://www.500cache.com/odds/css/odds_new.css?v=20260715" rel="stylesheet" />
+<link href="https://www.500cache.com/odds/css/v2/odds-header.css?v=202612031637" rel="stylesheet" />
+<script src="https://www.500cache.com/odds/js/odds-match-live.js?v=202612031637" defer></script>
+<script src="https://www.500cache.com/odds/js/odds-right-float.js?v=202612031637" defer></script>
+<script src="https://www.500cache.com/odds/js/odds-dropdowns.js?v=202612031637" defer></script>
+<link href="https://www.500cache.com/odds/css/v2/odds-analysis.css?v=202612031637" rel="stylesheet" />
+<link href="https://www.500cache.com/odds/css/v2/shuju.css?v=202612031637" rel="stylesheet" />
+<script type="text/javascript" src="/js/info/odds/swfobject.js"></script>
+<script type="text/javascript">
+	// 解决cdn缓存问题，再加一个js跳转旧版逻辑
+	(function() {
+		function getCookie(name) {
+			var value = "; " + document.cookie;
+			var parts = value.split("; " + name + "=");
+			if (parts.length === 2) return parts.pop().split(";").shift();
+		}
+		function extractIdFromUrl(url) {
+			// 使用正则表达式匹配数字部分
+			var regex = /shuju-(\d+)\.shtml/;
+			var match = url.match(regex);
+			// 如果匹配成功，返回匹配的数字部分，否则返回 null
+			if (match) {
+					return match[1];
+			} else {
+					return null;
+			}
+		}
+		var id = extractIdFromUrl(window.location.href);
+		var isViewOldVersion = getCookie('is_view_old_version');
+		if (isViewOldVersion === '1' && id) {
+			window.location.replace('https://odds.500.com/fenxi/shuju-' + id)
+		}
+	})()
+</script>
+</head>
+
+<body class="odds-revamp odds-analysis-v2 shuju-v2">
+<script type="text/javascript">
+var pagestarttime=+new Date();
+var _configs = _configs || {};
+_configs.public_js = "https://www.500cache.com/public/js";
+_configs.base_cache = _configs.public_js.replace(/\/public\/js/, "");
+</script>
+    <script type="text/javascript" src="https://www.500cache.com/public/js/public/core_jq.js"></script>
+    <link href="//www.500cache.com/public/css/top_v2.css?v=2023-2-13" rel="stylesheet" type="text/css" />
+<div id="top_nav" class="topbar">
+  <div class="div_m">
+    <ul class="person_part">
+      <li class="tips_li first phone_li">
+        <a href="//www.500.com/wap/" target="_blank" title="500彩票网手机平台" class="tips_hd hometc" aria-haspopup="true"
+          onclick="stat4home('20130514','top_sj')" rel="nofollow"><span class="topbar_icon icon_phone"></span>手机版<s
+            class="arrow"></s></a>
+        <div class="tips_bd">
+          <div class="phone_tips_right">
+            <p class="p_tit">扫描二维码下载</p>
+            <p class="p_explain">使用手机二维码软件扫描下方二维码即可下载。</p>
+            <p class="tc"><span class="topbar_icon icon_code"></span></p>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <ul class="person_part" id="lbefore" style="float: right;">
+      <li class="login-btn">
+        <a href="//passport.500.com/user/login/" onclick="stat4home('08071001','top_dl')" id="loginbtn_new"
+          class="login-link" rel="nofollow">登录/注册</a>
+      </li>
+    </ul>
+    <ul class="person_part" id="lafter" style="display:none;float:right;">
+      <li>欢迎您</li>
+      <li class="tips_li account_li" id="account_li_tag">
+        <span class="tips_hd" id="loginname_content"><a target="_blank" id="loginnamelink" aria-haspopup="true"
+            onclick="stat4home('20130516','top_yhm')"></a></span>
+        <div class="tips_bd">
+          <ul style="height:110px">
+            <li>余额：<span class="money" id="yemoney"></span></li>
+            <li class="hb"><a href="javascript:;" class="hide_balance">隐藏</a>红包：<span class="money" id="hbmoney"></span>
+            </li>
+            <li class="lineh_30">我的成长&#160;<a href="//vip.500.com" target="_blank" class="vipdengji_con" id="vip_grade"
+                title="前往会员中心" rel="nofollow"><span style="" class="vipdengji_v"></span><span
+                  class="vipdengji_text"></span></a></li>
+            <li class="lineh_30">我的安全&#160;<a
+                href="//trade.500.com/useraccount/default.php?url=//passport.500.com/useraccount/user/safe.php"
+                title="前往安全首页" target="_blank" class="vipdengji_con" id="safe_odds" rel="nofollow"><span
+                  class="vipdengji_v"></span><span class="vipdengji_text"></span></a></li>
+          </ul>
+          <a href="javascript:;" class="show_balance">显示余额</a>
+          <div class="my_account"><a href="javascript:;" class="btn_blue_l btn_blue_l_h18 login_out"
+              onclick="stat4home('20130521','top_tc')" rel="nofollow" id="logouta">退出</a><a target="_blank"
+              id="loginuserurl" rel="nofollow" onclick="stat4home('20130520','top_wdzh')">个人中心>></a></div>
+        </div>
+      </li>
+      <li class="tips_li info_li" id="topmsg" style="display:none;">
+        <a href="//trade.500.com/pages/trade/?strurl=//passport.500.com/pages/useraccount/usermsg/index.php"
+          target="_blank" rel="nofollow" class="tips_hd" onclick="stat4home('20130523','top_zlx')">消息<span
+            class="icon_num" data-key="all"></span><s class="arrow"></s></a>
+        <div class="tips_bd">
+          <ul>
+            <li><a
+                href="//trade.500.com/useraccount/default.php?url=https://passport.500.com/useraccount/usermsg/index.php?type=1"
+                target="_blank" rel="nofollow">提醒<span data-key="warning"></span></a></li>
+            <li><a
+                href="//trade.500.com/useraccount/default.php?url=https://passport.500.com/useraccount/usermsg/index.php?type=2"
+                target="_blank" rel="nofollow">活动优惠<span data-key="huodong"></span></a></li>
+            <li><a
+                href="//trade.500.com/useraccount/default.php?url=https://passport.500.com/useraccount/usermsg/index.php?type=3"
+                target="_blank" rel="nofollow">系统通知<span data-key="system"></span></a></li>
+          </ul>
+          <a href="javascript:;" class="info_know" id="msg_btn_i_know" rel="nofollow">我知道了</a>
+        </div>
+      </li>
+    </ul>
+    <ul class="site_link">
+      <li><a href="//www.500.com/" target="_blank" onclick="stat4home('20130524','top_sy')" title="500彩票网首页"
+          id="hometc">首页</a><s class="vertical_line"></s></li>
+      <li><a href="//zx.500.com/" target="_blank" onclick="stat4home('20130526','top_zx')" title="彩票资讯">资讯</a><s
+          class="vertical_line"></s></li>
+    </ul>
+  </div>
+</div>
+<script type="text/javascript" charset="gbk"
+  src="//www.500cache.com/public/js/public/top_v2_fortemp.js?v=20201127002"></script>
+
+<!--登录弹出层-->
+<div class="new_tips_box" id="loginform" style="display:none;">
+    <div class="tips_title">
+        <h2 class="tips_title_text">用户登录</h2>
+        <a href="javascript:void(0)" class="tips_close" id="flclose">关闭</a>
+    </div>
+    <div class="tips_content">
+        <form class="tips_form" method="post" action="" target="loginIframe" id="toploginform">
+            <div class="dl_tips" id="loginerrdiv" style="display:none;"><b class="dl_err"></b><span id="loginerrmsg"></span></div>
+            <table cellspacing="0" cellpadding="0" border="0" width="100%" id="loginformtable">
+                <tr>
+                    <td width="58">用户名：</td>
+                    <td width="205"><input type="text" class="tips_txt" id="lu" name="u" placeholder="用户名/手机号码" /></td>
+                    <td><a href="https://passport.500.com/user/" rel="nofollow" target="_blank" tabindex="-1" onClick="stat4home('08071101','dlc_mfzc')" class="font_size12 gray">免费注册</a><a class="icon-gift" href="//huodong.500.com/2018/newregisterforredpack/index.shtml" target="_blank"></a></td>
+                </tr>
+                <tr>
+                    <td>密&nbsp;&nbsp;码：</td>
+                    <td><input class="tips_txt" type="password" id="lp" name="p"/></td>
+                    <td><a class="font_size12 gray" href="https://passport.500.com/user/getpwd.php" rel="nofollow" target="_blank" tabindex="-1">忘记密码</a></td>
+                </tr>
+                <tr>
+                    <td>验证码：</td>
+                    <td colspan="2"><input class="tips_yzm" type="text" id="yzmtext" name="c" style="ime-mode:disabled;" /><span class="tips_yzm_notice" id="yzm_tips"><span></span></span><img alt="验证码" id="yzmimg" height="25px" class="yzm_img" /><a href="javascript:void(0)" id="login_yzm_refresh" class="font_size12 yzm_btn">换一张</a></td>
+                </tr>
+                <tr>
+                    <td>
+                    	<input name="r" type="hidden" value="1" />
+	                    <input type="hidden" name="t" value="4" />
+	                    <input name="pwdlevel" id="pwdlevel" type="hidden" value="" />
+	                    <input name="rw" type="hidden" value="/public/login.php?callback=parent.loginafter" />
+                    </td>
+                    <td colspan="2"><a class="btn_orange" href="javascript:void(0)" id="floginbtn">登录</a> &nbsp; <a class="font_size12 gray" href="http://help.500.com/h_wzhaq/20130403_327335.shtml" style="color:gray;position:absolute;display:inline-block;line-height:30px;" target="_blank">如何开启手机号登录？</a></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+	<iframe src="" name="loginIframe" id="loginIframe" style="display:none;"></iframe>
+</div>
+
+
+<script>
+if(top != self){
+    location.href = "about:blank";
+}
+</script>
+ <!-- Football header: adapted from www.500.com/inc/header2026.shtml. -->
+<div class="header2026">
+    <div class="h2026-top-bg"></div>
+    <div class="h2026-sub-bg"></div>
+    <div class="h2026-inner">
+        <a class="h2026-logo" href="//www.500.com" title="500彩票网">500彩票网</a>
+        <a class="h2026-top-home" href="//www.500.com/" title="500彩票网首页">首页</a>
+        <div class="h2026-news-group">
+        <a class="h2026-top-news" href="//zx.500.com/" target="_blank" title="彩票资讯">彩票资讯</a>
+        <div class="h2026-news-popover">
+            <div class="h2026-pop-title h2026-pop-title-jc">竞技彩</div>
+            <div class="h2026-pop-title h2026-pop-title-sz">数字彩</div>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-1" href="//zx.500.com/zc/" target="_blank" title="胜负彩"><img src="//www.500cache.com/public/images/icon_set/lottery_type/zc.png" alt=""><span>胜负彩</span></a>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-2" href="//zx.500.com/zqdc/" target="_blank" title="足球单场"><img src="//www.500cache.com/public/images/icon_set/lottery_type/bjdc.png" alt=""><span>足球单场</span></a>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-3" href="//zx.500.com/jczq/" target="_blank" title="竞彩足球"><img src="//www.500cache.com/public/images/icon_set/lottery_type/jz.png" alt=""><span>竞彩足球</span></a>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-4" href="//zx.500.com/jclq/" target="_blank" title="竞彩篮球"><img src="//www.500cache.com/public/images/icon_set/lottery_type/jl.png" alt=""><span>竞彩篮球</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-1" href="//zx.500.com/ssq/" target="_blank" title="双色球"><img src="//www.500cache.com/public/images/icon_set/lottery_type/ssq.png" alt=""><span>双色球</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-2" href="//zx.500.com/dlt/" target="_blank" title="大乐透"><img src="//www.500cache.com/public/images/icon_set/lottery_type/dlt.png" alt=""><span>大乐透</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-3" href="//zx.500.com/sd/" target="_blank" title="福彩3D"><img src="//www.500cache.com/public/images/icon_set/lottery_type/sd.png" alt=""><span>福彩3D</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-4" href="//zx.500.com/szpl/" target="_blank" title="数字排列"><img src="//www.500cache.com/public/images/icon_set/lottery_type/pls.png" alt=""><span>数字排列</span></a>
+        </div>
+        </div>
+        <a class="h2026-top-mobile" href="//www.500.com/wap/index.php" target="_blank" title="手机下载">手机下载</a>
+        <a class="h2026-gift" href="//passport.500.com/user/login/" target="_blank" rel="nofollow" title="送1388新人礼包">送1388新人礼包</a>
+        <div class="h2026-subnav">
+            <a class="h2026-nav-1" href="//kaijiang.500.com/" target="_blank" title="全国开奖">全国开奖</a>
+            <a class="h2026-nav-2" href="//zx.500.com/gongju/" target="_blank" title="智能大数据">智能大数据</a>
+            <a class="h2026-nav-3" href="//www.sanyol.cn/?extendchannel=10002" target="_blank" title="专家推荐">专家推荐</a>
+            <a class="h2026-nav-4" href="//datachart.500.com/" target="_blank" title="数据图表">数据图表</a>
+            <a class="h2026-nav-5" href="//live.500.com/" target="_blank" title="足球直播">足球直播</a>
+            <a class="h2026-nav-6" href="//live.500.com/lq.php" target="_blank" title="篮球直播">篮球直播</a>
+            <a class="h2026-nav-7" href="//live.500.com/weekfixture.php?from_source=pc_index" target="_blank" title="赛事预告">赛事预告</a>
+            <a class="h2026-nav-8" href="//liansai.500.com/" target="_blank" title="足球资料">足球资料</a>
+            <a class="h2026-nav-9" href="//liansai.500.com/lq/" target="_blank" title="篮球资料">篮球资料</a>
+            <a class="h2026-nav-10" href="//zx.500.com/?channel=pc_index" target="_blank" title="彩票资讯">彩票资讯</a>
+            <a class="h2026-nav-help" href="http://help.500.com/" target="_blank" title="帮助中心">帮助中心</a>
+            <a class="h2026-nav-11" href="//www.500.com/wap/index.php" target="_blank" title="APP下载">APP下载</a>
+        </div>
+    </div>
+</div>
+<aside class="home2026-right-float is-ready" aria-label="快捷工具">
+    <a class="home2026-float-download" href="https://www.500.com/wap/index.php" target="_blank" rel="nofollow noopener">
+        <img src="https://www.500cache.com/home2026/float/icon-download.png" alt="下载APP">
+        <span class="home2026-qrcode-hotarea">
+            <img class="home2026-float-qrcode-small" src="https://www.500cache.com/news/images/download/icon-code.png" alt="">
+        </span>
+        <span class="home2026-float-qrcode-pop">
+            <img class="home2026-float-qrcode-img" src="https://www.500cache.com/news/images/download/icon-code.png" alt="扫描下载500网APP">
+            <span class="home2026-float-qrcode-text">扫描下载 <em>500网</em> APP</span>
+        </span>
+    </a>
+    <div class="home2026-float-panel">
+        <a class="home2026-float-item home2026-float-app" href="https://www.500.com/wap/index.php" target="_blank" rel="nofollow noopener">
+            <img class="home2026-float-icon" src="https://www.500cache.com/home2026/float/icon-mobile.png" alt="">
+            <span>下载APP</span>
+        </a>
+        <a class="home2026-float-item home2026-float-service" href="https://help.500.com/kefu/" rel="nofollow">
+            <img class="home2026-float-icon" src="https://www.500cache.com/home2026/float/icon-service.png" alt="">
+            <span>客服</span>
+        </a>
+    </div>
+    <button class="home2026-float-back" type="button">
+        <img src="https://www.500cache.com/home2026/float/icon-back.png" alt="">
+        <span>回顶部</span>
+    </button>
+</aside>
+
+<div class="odds_header odds-match-card">
+  <div class="odds_hd_cont">
+    <table width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tbody><tr>
+        
+        <td width="290" align="right"><ul class="odds_hd_list">
+        	<li><a class="hd_name" href="https://liansai.500.com/team/213/" target="_blank">雅典AEK</a></li><li>赛前排名 <span class="red">31</span> /上赛季希腊超A排名 1</li>          </ul></td>
+        <td width="110"><span class="odds_hd_team">
+        	<a href="https://liansai.500.com/team/213/" target="_blank"><img src="https://odds.500.com/static/soccerdata/images/TeamPic/teamsignnew_213.png" alt="雅典AEK" width="65" height="65" /></a>        </span></td>
+		<td align="center" width="190"><div class="odds_hd_center">
+            <div class="odds_hd_ls"><a class="hd_name" href="https://liansai.500.com/zuqiu-19943/" target="_blank">26/27欧冠第6轮                        </a>
+                          </div>
+            <p class="game_time">2026-12-09 04:00</p>
+            <p class="odds_hd_bf"><strong>VS</strong></p>
+                        <button type="button" class="odds-match-live-trigger" aria-controls="odds-match-live" aria-expanded="false">动画直播</button>
+                      </div></td>
+
+        <td width="110"><span class="odds_hd_team odds_hd_team2">
+        	<a href="https://liansai.500.com/team/896/" target="_blank"><img src="https://odds.500.com/static/soccerdata/images/TeamPic/teamsignnew_896.png" alt="加拉塔萨雷" width="65" height="65" /></a>        <td align="left"><ul class="odds_hd_list">
+        	<li><a class="hd_name" href="https://liansai.500.com/team/896/" target="_blank">加拉塔萨雷</a></li><li>赛前排名 <span class="red">14</span> /上赛季土超排名 1</li>          </ul></td>
+      </tr>
+    </tbody></table>
+        <section class="odds-match-live-panel" id="odds-match-live" aria-label="动画直播" hidden>
+      <button type="button" class="odds-match-live-close"><span aria-hidden="true">&times;</span>关闭</button>
+      <iframe class="odds-match-live-frame" data-src="https://widgets-livetracker.nami.com/zh/football?profile=kzwexuex0iniprn&amp;id=4628357" title="动画直播" width="1160" height="755" scrolling="no" frameborder="0" allowtransparency="true" allow="autoplay; fullscreen"></iframe>
+    </section>
+      </div>
+  <div class="odds_nav clearfix">
+    <ul class="odds_nav_list" id="odds_nav_list">
+    <li onclick="_hmt.push(['_trackEvent','zq_fenxi','click','shuju'])"    class="cur"><a href="../fenxi/shuju-1479869.shtml" title="雅典AEKVS加拉塔萨雷数据分析">数据分析</a></li><li onclick="_hmt.push(['_trackEvent','zq_fenxi','click','youliao'])"   ><a href="../fenxi/youliao-1479869.shtml" title="雅典AEKVS加拉塔萨雷专家情报">专家情报</a><!--span href="javascript:;" class="new-icon"><img width="28" height="18" alt="疯狂猜球" src="//www.500cache.com/public/images/icon/new.gif"></span--><span class="num-icon">551</span></li><li data-user-right="oddsshow" onclick="_hmt.push(['_trackEvent','zq_fenxi','click','touzhu'])"   ><a href="../fenxi/touzhu-1479869.shtml" title="雅典AEKVS加拉塔萨雷投注分析">投注分析</a></li><li data-user-right="oddsshow" onclick="_hmt.push(['_trackEvent','zq_fenxi','click','ouzhi'])"   ><a href="../fenxi/ouzhi-1479869.shtml" title="雅典AEKVS加拉塔萨雷百家欧指">百家欧指</a></li><li data-user-right="oddsshow" onclick="_hmt.push(['_trackEvent','zq_fenxi','click','rangqiu'])"   ><a href="../fenxi/rangqiu-1479869.shtml" title="雅典AEKVS加拉塔萨雷让球指数">让球指数</a></li><li data-user-right="oddsshow" onclick="_hmt.push(['_trackEvent','zq_fenxi','click','yazhi'])"   ><a href="../fenxi/yazhi-1479869.shtml" title="雅典AEKVS加拉塔萨雷亚指对比">亚指对比</a></li><li data-user-right="oddsshow" onclick="_hmt.push(['_trackEvent','zq_fenxi','click','daxiao'])"   ><a href="../fenxi/daxiao-1479869.shtml" title="雅典AEKVS加拉塔萨雷大小指数">大小指数</a></li><li data-user-right="oddsshow" onclick="_hmt.push(['_trackEvent','zq_fenxi','click','bifen'])"   ><a href="../fenxi/bifen-1479869.shtml" title="雅典AEKVS加拉塔萨雷比分指数">比分指数</a></li><li onclick="_hmt.push(['_trackEvent','zq_fenxi','click','zoushi'])"   ><a href="../fenxi/zoushi-1479869.shtml" title="雅典AEKVS加拉塔萨雷走势分析">走势分析</a></li><li onclick="_hmt.push(['_trackEvent','zq_fenxi','click','stat'])"   ><a href="../fenxi/stat-1479869.shtml" title="雅典AEKVS加拉塔萨雷技术统计">技术统计</a></li>    </ul>
+    <ul class="odds_nav_cz">
+    
+				<li class="">
+                        <button type="button" class="nav_cz_btn" aria-expanded="false" aria-controls="odds-lottery-jczq">竞足</button>
+                        <div class="hd_cz" id="odds-lottery-jczq">
+				<div class="hd_cz_tit">
+					<a href="javascript:void(0)" class="get_pre_next " id="jczq_pre_2026-12-08">上一期</a>
+ 					<span class="gray">第2026-12-08期</span>
+					<a href="javascript:void(0)" class="get_pre_next " id="jczq_next_2026-12-08">下一期</a>
+				</div>
+				<div class="hd_cz_box">
+					<table cellspacing="0" cellpadding="0" border="0">
+	            	<tbody>
+	            	  
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二001</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480126.shtml"><em class="l">比利亚雷亚尔</em><span class="gray">VS</span><em class="r">萨巴赫</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二002</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480117.shtml"><em class="l">维京</em><span class="gray">VS</span><em class="r">费耶诺德</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二003</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426136.shtml"><em class="l">女王公园</em><span class="gray">VS</span><em class="r">狼队</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二004</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479876.shtml"><em class="l">罗马</em><span class="gray">VS</span><em class="r">葡萄牙体育</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二005</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479907.shtml"><em class="l">拜仁</em><span class="gray">VS</span><em class="r">布拉格斯拉维亚</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二006</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479894.shtml"><em class="l">巴萨</em><span class="gray">VS</span><em class="r">曼城</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二007</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480032.shtml"><em class="l">那不勒斯</em><span class="gray">VS</span><em class="r">布鲁日</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二008</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479879.shtml"><em class="l">阿斯顿维拉</em><span class="gray">VS</span><em class="r">巴黎圣日耳曼</em></a></td>
+						</tr>
+			          
+						<tr class="hd_box_this">
+				          <td width="25%" align="center"><span class="gray">周二009</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479869.shtml"><em class="l">雅典AEK</em><span class="gray">VS</span><em class="r">加拉塔萨雷</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">周二010</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480026.shtml"><em class="l">曼联</em><span class="gray">VS</span><em class="r">RB莱比锡</em></a></td>
+						</tr>
+			        	          		</tbody>
+	          		</table>
+          		</div>
+			</div>
+		</li>
+				<li class="">
+                        <button type="button" class="nav_cz_btn" aria-expanded="false" aria-controls="odds-lottery-bjdc">单场</button>
+                        <div class="hd_cz" id="odds-lottery-bjdc">
+				<div class="hd_cz_tit">
+					<a href="javascript:void(0)" class="get_pre_next " id="bjdc_pre_26123">上一期</a>
+ 					<span class="gray">第26123期</span>
+					<a href="javascript:void(0)" class="get_pre_next gray" id="bjdc_next_26123">下一期</a>
+				</div>
+				<div class="hd_cz_box">
+					<table cellspacing="0" cellpadding="0" border="0">
+	            	<tbody>
+	            	  
+						<tr>
+				          <td width="25%" align="center"><span class="gray">1</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454513.shtml"><em class="l">贝内文托</em><span class="gray">VS</span><em class="r">帕多瓦</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">2</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454514.shtml"><em class="l">凯勒雷斯</em><span class="gray">VS</span><em class="r">比萨</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">3</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454517.shtml"><em class="l">维琴察</em><span class="gray">VS</span><em class="r">曼托瓦</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">4</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1438342.shtml"><em class="l">阿马兰迪</em><span class="gray">VS</span><em class="r">阿维什镇</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">5</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454512.shtml"><em class="l">阿斯科利</em><span class="gray">VS</span><em class="r">史泰比亚</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">6</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480126.shtml"><em class="l">比利亚雷亚尔</em><span class="gray">VS</span><em class="r">萨巴赫</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">7</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480117.shtml"><em class="l">维京</em><span class="gray">VS</span><em class="r">费耶诺德</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">8</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1416168.shtml"><em class="l">芬洛</em><span class="gray">VS</span><em class="r">瓦尔韦克</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">9</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454519.shtml"><em class="l">桑普多利亚</em><span class="gray">VS</span><em class="r">摩德纳</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">10</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303307.shtml"><em class="l">阿克灵顿</em><span class="gray">VS</span><em class="r">特兰米尔流浪</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">11</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303306.shtml"><em class="l">剑桥联</em><span class="gray">VS</span><em class="r">埃克塞特城</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">12</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303299.shtml"><em class="l">切斯特菲尔德</em><span class="gray">VS</span><em class="r">奥尔德姆</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">13</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303305.shtml"><em class="l">斯蒂夫尼奇</em><span class="gray">VS</span><em class="r">吉林汉姆</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">14</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303303.shtml"><em class="l">斯托克港</em><span class="gray">VS</span><em class="r">维尔港</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">15</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303300.shtml"><em class="l">维冈竞技</em><span class="gray">VS</span><em class="r">唐卡斯特</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">16</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426130.shtml"><em class="l">布莱克本</em><span class="gray">VS</span><em class="r">诺维奇</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">17</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426134.shtml"><em class="l">米尔沃尔</em><span class="gray">VS</span><em class="r">谢菲联</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">18</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426136.shtml"><em class="l">女王公园</em><span class="gray">VS</span><em class="r">狼队</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">19</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426145.shtml"><em class="l">斯旺西</em><span class="gray">VS</span><em class="r">博尔顿</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">20</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426148.shtml"><em class="l">西布罗姆维奇</em><span class="gray">VS</span><em class="r">卡迪夫城</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">21</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426152.shtml"><em class="l">雷克瑟姆</em><span class="gray">VS</span><em class="r">查尔顿</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">22</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479907.shtml"><em class="l">拜仁</em><span class="gray">VS</span><em class="r">布拉格斯拉维亚</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">23</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479894.shtml"><em class="l">巴萨</em><span class="gray">VS</span><em class="r">曼城</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">24</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479876.shtml"><em class="l">罗马</em><span class="gray">VS</span><em class="r">葡萄牙体育</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">25</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479879.shtml"><em class="l">阿斯顿维拉</em><span class="gray">VS</span><em class="r">巴黎圣日耳曼</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">26</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480026.shtml"><em class="l">曼联</em><span class="gray">VS</span><em class="r">RB莱比锡</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">27</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480032.shtml"><em class="l">那不勒斯</em><span class="gray">VS</span><em class="r">布鲁日</em></a></td>
+						</tr>
+			          
+						<tr class="hd_box_this">
+				          <td width="25%" align="center"><span class="gray">28</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479869.shtml"><em class="l">雅典AEK</em><span class="gray">VS</span><em class="r">加拉塔萨雷</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">29</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426128.shtml"><em class="l">伯明翰</em><span class="gray">VS</span><em class="r">沃特福德</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">30</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426140.shtml"><em class="l">西汉姆联</em><span class="gray">VS</span><em class="r">米德尔斯堡</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">31</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2304279.shtml"><em class="l">首尔衣恋</em><span class="gray">VS</span><em class="r">光州FC</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">32</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2297225.shtml"><em class="l">帕尔梅拉斯</em><span class="gray">VS</span><em class="r">托卢卡</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">33</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479914.shtml"><em class="l">贝蒂斯</em><span class="gray">VS</span><em class="r">科莫</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">34</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454520.shtml"><em class="l">维罗纳</em><span class="gray">VS</span><em class="r">阿韦利诺</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">35</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2303309.shtml"><em class="l">普利茅斯</em><span class="gray">VS</span><em class="r">彼得堡联</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">36</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454511.shtml"><em class="l">阿雷佐</em><span class="gray">VS</span><em class="r">切塞纳</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">37</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454515.shtml"><em class="l">卡坦扎罗</em><span class="gray">VS</span><em class="r">恩特拉</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">38</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454516.shtml"><em class="l">恩波利</em><span class="gray">VS</span><em class="r">南蒂罗尔</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">39</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1454518.shtml"><em class="l">巴勒莫</em><span class="gray">VS</span><em class="r">克雷莫纳</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">40</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426156.shtml"><em class="l">德比郡</em><span class="gray">VS</span><em class="r">布里斯托尔城</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">41</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426159.shtml"><em class="l">林肯城</em><span class="gray">VS</span><em class="r">斯托克城</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">42</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426162.shtml"><em class="l">普雷斯顿</em><span class="gray">VS</span><em class="r">朴茨茅斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">43</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480010.shtml"><em class="l">利物浦</em><span class="gray">VS</span><em class="r">波尔图</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">44</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479938.shtml"><em class="l">多特蒙德</em><span class="gray">VS</span><em class="r">国米</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">45</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480045.shtml"><em class="l">埃因霍温</em><span class="gray">VS</span><em class="r">马竞</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">46</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480109.shtml"><em class="l">斯图加特</em><span class="gray">VS</span><em class="r">里尔</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">47</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479988.shtml"><em class="l">林茨</em><span class="gray">VS</span><em class="r">费内巴切</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">48</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479996.shtml"><em class="l">朗斯</em><span class="gray">VS</span><em class="r">博德闪耀</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">49</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1426167.shtml"><em class="l">南安普顿</em><span class="gray">VS</span><em class="r">伯恩利</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">50</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1429941.shtml"><em class="l">安道尔FC</em><span class="gray">VS</span><em class="r">马略卡</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">51</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1429880.shtml"><em class="l">卡斯特利翁</em><span class="gray">VS</span><em class="r">埃瓦尔</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">52</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1429904.shtml"><em class="l">格拉纳达</em><span class="gray">VS</span><em class="r">特内里费</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">53</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480167.shtml"><em class="l">凯拉特</em><span class="gray">VS</span><em class="r">克拉约瓦大学</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">54</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479910.shtml"><em class="l">阿尔克马尔</em><span class="gray">VS</span><em class="r">格拉茨风暴</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">55</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480071.shtml"><em class="l">马赛</em><span class="gray">VS</span><em class="r">塞尔塔</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">56</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480127.shtml"><em class="l">雷恩</em><span class="gray">VS</span><em class="r">萨格勒布迪纳摩</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">57</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479895.shtml"><em class="l">安德莱赫特</em><span class="gray">VS</span><em class="r">霍芬海姆</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">58</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479952.shtml"><em class="l">采列</em><span class="gray">VS</span><em class="r">奥林匹亚科斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">59</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480015.shtml"><em class="l">雅盖隆</em><span class="gray">VS</span><em class="r">水晶宫</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">60</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480103.shtml"><em class="l">奥莫尼亚</em><span class="gray">VS</span><em class="r">凯尔特人</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">61</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479899.shtml"><em class="l">阿拉拉特亚美尼亚</em><span class="gray">VS</span><em class="r">奈梅亨</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">62</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480173.shtml"><em class="l">弗赖堡</em><span class="gray">VS</span><em class="r">帕纳辛纳科斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">63</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480191.shtml"><em class="l">哥本哈根</em><span class="gray">VS</span><em class="r">卢加诺</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">64</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480234.shtml"><em class="l">赫塔菲</em><span class="gray">VS</span><em class="r">埃斯卡尔德斯国际</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">65</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480240.shtml"><em class="l">库普斯</em><span class="gray">VS</span><em class="r">索非亚中央陆军</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">66</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480203.shtml"><em class="l">林肯红魔</em><span class="gray">VS</span><em class="r">中日德兰</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">67</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480194.shtml"><em class="l">布兰</em><span class="gray">VS</span><em class="r">布拉加</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">68</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480253.shtml"><em class="l">特拉布宗</em><span class="gray">VS</span><em class="r">亚布洛内茨</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">69</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480187.shtml"><em class="l">里加FC</em><span class="gray">VS</span><em class="r">亚特兰大</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">70</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479919.shtml"><em class="l">勒沃库森</em><span class="gray">VS</span><em class="r">贝西克塔斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">71</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479930.shtml"><em class="l">本菲卡</em><span class="gray">VS</span><em class="r">OFI克里特</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">72</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479885.shtml"><em class="l">AC米兰</em><span class="gray">VS</span><em class="r">桑德兰</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">73</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480061.shtml"><em class="l">里昂</em><span class="gray">VS</span><em class="r">圣吉罗斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">74</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480121.shtml"><em class="l">皇家社会</em><span class="gray">VS</span><em class="r">托伦斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">75</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480135.shtml"><em class="l">萨尔茨堡红牛</em><span class="gray">VS</span><em class="r">布拉格斯巴达</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">76</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480038.shtml"><em class="l">波兹南莱赫</em><span class="gray">VS</span><em class="r">费伦茨瓦罗斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">77</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1479946.shtml"><em class="l">伯恩茅斯</em><span class="gray">VS</span><em class="r">比尔森</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">78</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480044.shtml"><em class="l">索非亚列夫斯基</em><span class="gray">VS</span><em class="r">利勒斯特伦</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">79</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480177.shtml"><em class="l">圣图尔登</em><span class="gray">VS</span><em class="r">阿贾克斯</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">80</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480237.shtml"><em class="l">哈茨</em><span class="gray">VS</span><em class="r">巴尼亚卢卡战士</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">81</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480166.shtml"><em class="l">哈伊杜克</em><span class="gray">VS</span><em class="r">北西兰</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">82</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480220.shtml"><em class="l">奥胡斯</em><span class="gray">VS</span><em class="r">特温特</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">83</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480225.shtml"><em class="l">图恩</em><span class="gray">VS</span><em class="r">根特</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">84</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1480205.shtml"><em class="l">米亚尔比</em><span class="gray">VS</span><em class="r">帕福斯FC</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">85</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-1425969.shtml"><em class="l">莱斯特城</em><span class="gray">VS</span><em class="r">谢周三</em></a></td>
+						</tr>
+			          
+						<tr>
+				          <td width="25%" align="center"><span class="gray">86</span></td>
+				          <td><a class="hd_cz_duizhen" href="/fenxi/shuju-2304281.shtml"><em class="l">蓝十字</em><span class="gray">VS</span><em class="r">瓜达拉哈拉</em></a></td>
+						</tr>
+			        	          		</tbody>
+	          		</table>
+          		</div>
+			</div>
+		</li>
+		    </ul>
+  </div>
+</div>
+
+<!-- <script type="text/javascript" src="https://www.500cache.com/odds/js/usergrowth_rights.js?v=2026071401"></script> -->
+<div class="qqsdBanner" style="width:120px; position:fixed; height:304px; top:244px; left:-200px; z-index:9999; display:block;">
+<script>setTimeout(function(){ },3000)</script>
+</div>
+<div class="shuju-main">
+<div class="odds_content shuju-content" style="position:relative;--shuju-home-crest: url(https://odds.500.com/static/soccerdata/images/TeamPic/teamsignnew_213.png); --shuju-away-crest: url(https://odds.500.com/static/soccerdata/images/TeamPic/teamsignnew_896.png)">
+<nav class="shuju-section-nav" aria-label="数据分析目录">
+  <div class="shuju-section-menu">
+    <div class="shuju-section-links">
+            <a href="#shuju-standings">积分</a>
+            <a href="#team_jiaozhan">交战</a>
+            <a href="#shuju-record">战绩</a>
+            <a href="#shuju-fixtures">赛事</a>
+            <a href="#shuju-averages">数据</a>
+            <a href="#shuju-lineup">阵容</a>
+            <a href="#shuju-recommend">推荐</a>
+          </div>
+        <a class="shuju-old-link" href="/fenxi/shuju-1479869" id="old_pages" rel="nofollow">旧版</a>
+      </div>
+</nav>
+<div id="shuju-standings">
+	<!--杯赛积分排名-->
+      <!--杯赛积分排名 - A组-->
+  <div class="M_box">
+    <div class="M_title">
+      <h4>赛前杯赛排名</h4>
+    </div>
+    <div class="M_sub_title">
+      <p class="h2c">杯赛积分排名 -  组</p>
+    </div>
+    <div class="M_content">
+      <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+        <tbody>
+          <tr>
+            <th class="th_one">排名</th>
+            <th>球队</th>
+            <th>比赛</th>
+            <th width="8%">胜</th>
+            <th width="8%">平</th>
+            <th width="8%">负</th>
+            <th>进球</th>
+            <th>失球</th>
+            <th>净胜球</th>
+            <th>积分</th>
+          </tr>
+		  <tr class="odds-empty-row"><td class="odds-empty-cell" colspan="10"><div class="odds-empty" role="status">&#26242;&#26080;&#25968;&#25454;</div></td></tr>        </tbody>
+      </table>
+    </div>
+  </div>	<!--联赛积分排名-->
+	<div class="M_box shuju-team-pair">
+    <div class="M_title">
+      <h4>赛前联赛积分排名</h4>
+    </div>
+    <div class="M_sub_title">
+    <div class="team_name">雅典AEK<span>[欧冠31]</span></div>
+    <div class="team_name">加拉塔萨雷<span>[欧冠14]</span></div>
+    </div>
+    <div class="M_content">
+	  <div class="team_a"><table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+          <colgroup>
+          <col width="11%">
+          <col width="10%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="10%">
+          <col width="10%">
+          <col width="11%">
+          </colgroup>
+          <tbody>
+            <tr>
+              <th class="th_one">&nbsp;</th>
+              <th>比赛</th>
+              <th>胜</th>
+              <th>平</th>
+              <th>负</th>
+              <th>进</th>
+              <th>失</th>
+              <th>净</th>
+              <th>积分</th>
+              <th>排名</th>
+              <th>胜率</th>
+            </tr><tr><td class="td_one">总成绩</td><td>5</td><td>1</td><td>0</td><td>4</td><td>5</td><td>12</td><td>-7</td><td><span class="ying">3</span></td><td>31</td><td>20%</td></tr>
+<tr class="tr3"><td class="td_one">主场</td><td>2</td><td>1</td><td>0</td><td>1</td><td>3</td><td>3</td><td>0</td><td><span class="ying">3</span></td><td>27</td><td>50%</td></tr>
+<tr><td class="td_one">客场</td><td>3</td><td>0</td><td>0</td><td>3</td><td>2</td><td>9</td><td>-7</td><td><span class="ying">0</span></td><td>34</td><td>0%</td></tr>
+</tbody></table></div><div class="team_b"><table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+          <colgroup>
+          <col width="11%">
+          <col width="10%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="8%">
+          <col width="10%">
+          <col width="10%">
+          <col width="11%">
+          </colgroup>
+          <tbody>
+            <tr>
+              <th class="th_one">&nbsp;</th>
+              <th>比赛</th>
+              <th>胜</th>
+              <th>平</th>
+              <th>负</th>
+              <th>进</th>
+              <th>失</th>
+              <th>净</th>
+              <th>积分</th>
+              <th>排名</th>
+              <th>胜率</th>
+            </tr><tr><td class="td_one">总成绩</td><td>5</td><td>3</td><td>0</td><td>2</td><td>9</td><td>9</td><td>0</td><td><span class="ying">9</span></td><td>14</td><td>60%</td></tr>
+<tr><td class="td_one">主场</td><td>3</td><td>2</td><td>0</td><td>1</td><td>4</td><td>4</td><td>0</td><td><span class="ying">6</span></td><td>14</td><td>67%</td></tr>
+<tr class="tr3"><td class="td_one">客场</td><td>2</td><td>1</td><td>0</td><td>1</td><td>5</td><td>5</td><td>0</td><td><span class="ying">3</span></td><td>14</td><td>50%</td></tr>
+</tbody></table></div>      <div class="clearb"></div>
+    </div>
+  </div>
+</div>
+  <!--两队交战史-->
+  <div class="mar_b history M_box" id="team_jiaozhan" style="position: relative;">
+  	    <div class="M_title">
+      <h4>雅典AEKVS加拉塔萨雷 交战历史</h4>
+      <span class="his_info">双方近<span class="fb2">1</span>次交战，雅典AEK<span class="f16"><em class="red">1胜</em><em class="green">0平</em><em class="blue">0负</em></span>，进3球，失2球<span data-user-right="oddsshow">，大球1次，小球0次</span></span>
+    </div>
+<div class="M_content_t">
+	<form name="jiaozhan" id="jiaozhan" action="/fenxi1/inc/shuju_jiaozhan.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+      <div class="selt"> 
+        <div class="selt_box"> 
+                    <span class="selt_t"><em id="home_jz" val="0">全部赛事</em><i class="selt_raw"></i></span>
+          <ul class="selt_list" style="display: none;">
+          <li val="0" onclick="getJiaozhan(this, 'home_jz');">全部赛事</li><li val="1" onclick="getJiaozhan(this, 'home_jz');">相同赛事</li><li val="2" onclick="getJiaozhan(this, 'home_jz');">主客相同</li>          </ul>
+        </div>
+        <div class="selt_box selt_box2"><span class="selt_t"><em id="limit_jz" val="6">6场</em><i class="selt_raw"></i></span>
+          <ul class="selt_list" style="display: none;">
+            <li val="999" onclick="getJiaozhan(this, 'limit_jz');">全部</li><li val="1" onclick="getJiaozhan(this, 'limit_jz');">1场</li>          </ul>
+        </div>        
+        <span class="shuju-history-leagues"><span class="mar_right15"><input class="jz" type="checkbox" value="306" checked="checked" />球会友谊</span></span> 
+		</div>
+		<div class="M_content_topr"><span class="mar_right15">
+        <input name="bhbc" type="checkbox" value="1" />
+        包含本场</span><span class="mar_right15">
+        <input id="benc" name="sqpm" type="checkbox" value="1" checked="checked" />
+        赛前排名</span> 
+        </div>
+	</form>
+</div>
+
+    <div class="M_content">
+      <table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+      <colgroup>
+       <col width="60">
+       <col width="80">
+       <col width="240">
+       <col width="40">
+       <col width="40">
+       <col data-user-right="oddsshow" width="160">
+       <col data-user-right="oddsshow" width="">
+       <col data-user-right="oddsshow" width="50">
+       <col data-user-right="oddsshow" width="50">
+       <col width="100">
+      </colgroup>
+        <tr>
+          <th class="th_one">赛事</th>
+          <th>比赛日期</th>
+          <th><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+          <th>半场</th>
+          <th>赛果</th>
+          <th data-user-right="oddsshow">
+            <span class="shuju-odds-selects"><select name="oupei" data-t="op" class="sxpl">
+              	<option value="0">平均欧指</option>
+				<option value="293" >威***</option>
+				<option value="5" >*门</option>
+				<option value="2" >立*</option>
+				<option value="3" >B*****</option>
+				<option value="4" >I**********</option>
+				<option value="8" >S***</option>
+				<option value="12" >O*****</option>
+            </select>
+            <select name="oupei" data-t="pk" class="sxpl">
+              <option value="0">终盘</option>
+              <option value="1">初盘</option>
+            </select></span>
+           </th>
+           <th data-user-right="oddsshow">
+            <span class="shuju-odds-selects"><select name="yapan" data-t="yp" class="sxpl">
+							<option value="5" >*门</option>
+							<option value="2" >立*</option>
+							<option value="3" >B*****</option>
+              <option value="6">伟*</option>
+              <option value="9">易**</option>
+              <option value="280">*冠</option>
+            </select>
+            <select name="yapan" data-t="pk" class="sxpl">
+              <option value="0">终盘</option>
+              <option value="1">初盘</option>
+            </select></span>
+           </th>
+          <th data-user-right="oddsshow">盘路</th>
+          <th data-user-right="oddsshow">大小</th>
+          <th>备注</th>
+        </tr>
+<tr fid="1479869" sid="1" class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="" rel="nofollow" >欧冠</a></td><td>2026-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l zhu">雅典AEK</span><em>VS</em><span class="dz-r ">加拉塔萨雷</span></a></td><td>VS</td><td>-</td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>2.58</span><span>3.56</span><span>2.54</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.94</span><span class="table_pl_center">平手</span><span class="">0.9</span></p></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td><td> </td></tr>
+<tr fid="749770" sid="5" class="tr1" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-4684/" target="_blank" title="球会友谊赛" rel="nofollow" >球会友谊</a></td><td>2018-08-01</td><td class="dz"><a href="./shuju-749770.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-2</em><span class="dz-r ">加拉塔萨雷</span></a></td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">2.82</span><span>3.32</span><span>2.27</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.1</span><span class="table_pl_center">平手</span><span class="">0.6</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- 近期战绩 -->
+  <div class="M_box record" id="shuju-record">
+    <div class="M_title">
+      <h4>近期战绩</h4>
+      <p class="M_title_fx" id="odds_title_cur"> <span data-v="0"  onclick="_hmt.push(['_trackEvent','zq_fenxi','click','jinqi_tubiao'])" class="title_cur">图表分析</span><span onclick="_hmt.push(['_trackEvent','zq_fenxi','click','jinqi_shuju'])" data-v="1">数据分析</span> </p>
+    </div>
+    <div class="odds_zj_tubiao module_cur">
+      <div class="team_a" id="team_zhanji_1">
+       	<form name="zhanji_01" id="zhanji_01" action="/fenxi1/inc/shuju_zhanji.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+        <div class="M_content_t">
+          <div class="selt"> <strong class="team_name">雅典AEK</strong> 
+	        <div class="selt_box selt_box2"><span class="selt_t"><em id="limit_zj_1" val="10">10场</em><i class="selt_raw"></i></span>
+	          <ul class="selt_list" style="display: none;">
+	           <li val="6" onclick="getZhanji(1, this, 'limit_zj_1');">6场</li><li val="10" onclick="getZhanji(1, this, 'limit_zj_1');">10场</li><li val="15" onclick="getZhanji(1, this, 'limit_zj_1');">15场</li>	          </ul>
+	        </div> 
+	        </div>
+        </div>
+        <div class="record_check"> 
+        <span class="mar_right15"><input class="zj0_1" type="checkbox" value="184" checked="checked" />希腊杯</span><span class="mar_right15"><input class="zj0_1" type="checkbox" value="33" checked="checked" />希腊超A</span><span class="mar_right15"><input class="zj0_1" type="checkbox" value="101" checked="checked" />欧冠</span><span class="mar_right15"><input class="zj0_1" type="checkbox" value="306" checked="checked" />球会友谊</span><span class="mar_right15"><input class="zj0_1" type="checkbox" value="1248" checked="checked" />希超杯</span><span class="mar_right15"><input class="zj0_1" type="checkbox" value="757" checked="checked" />欧协联</span>		</div>
+        <div class="M_content">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+            <tbody>
+            <tr>
+              <th width="60" class="th_one">赛事</th>
+              <th width="86">比赛日期</th>
+              <th><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+              <th width="52" data-user-right="oddsshow">盘口</th>
+              <th width="44">半场</th>
+              <th width="44">赛果</th>
+              <th width="44" data-user-right="oddsshow">盘路</th>
+              <th width="44" data-user-right="oddsshow">大小</th>
+            </tr>
+            <tr class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="" rel="nofollow" >欧冠</a></td><td>26-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l zhu">雅典AEK</span><em>VS</em><span class="dz-r ">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="平手">0</td><td>VS</td><td>-</td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#347E7D"><a href="https://liansai.500.com/zuqiu-20119/" target="_blank" title="希腊杯" rel="nofollow" >希腊杯</a></td><td>26-12-03</td><td class="dz"><a href="./shuju-1482554.shtml" target="_blank" title="雅典AEKVS特里波利斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">1</span>-0</em><span class="dz-r ">特里波利斯</span></a></td><td data-user-right="oddsshow" title="球半">-1.5</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A" rel="nofollow" >希腊超A</a></td><td>26-11-30</td><td class="dz"><a href="./shuju-1451176.shtml" target="_blank" title="雅典AEKVS塞萨洛尼基数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-2</em><span class="dz-r ">塞萨洛尼基</span></a></td><td data-user-right="oddsshow" title="半球/一球">-0.75</td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯" rel="nofollow" >欧冠</a></td><td>26-11-25</td><td class="dz"><a href="./shuju-1479936.shtml" target="_blank" title="科莫VS雅典AEK数据分析"><span class="dz-l ">科莫</span><em>1-<span class="shu">0</span></em><span class="dz-r zhu">雅典AEK</span></a></td><td data-user-right="oddsshow" title="球半/两球">-1.75</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A" rel="nofollow" >希腊超A</a></td><td>26-11-22</td><td class="dz"><a href="./shuju-1451170.shtml" target="_blank" title="卡拉马塔VS雅典AEK数据分析"><span class="dz-l ">卡拉马塔</span><em>0-<span class="ying">1</span></em><span class="dz-r zhu">雅典AEK</span></a></td><td data-user-right="oddsshow" title="受球半">1.5</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-19525/" target="_blank" title="球会友谊赛" rel="nofollow" >球会友谊</a></td><td>26-11-16</td><td class="dz"><a href="./shuju-2296116.shtml" target="_blank" title="雅典AEKVSAEL利马索尔数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-0</em><span class="dz-r ">AEL利马索尔</span></a></td><td data-user-right="oddsshow" title=""></td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A" rel="nofollow" >希腊超A</a></td><td>26-11-08</td><td class="dz"><a href="./shuju-1451162.shtml" target="_blank" title="雅典AEKVS莱瓦贾科斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">2</span>-1</em><span class="dz-r ">莱瓦贾科斯</span></a></td><td data-user-right="oddsshow" title="球半/两球">-1.75</td><td><span class="shu">0</span>-1</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯" rel="nofollow" >欧冠</a></td><td>26-11-05</td><td class="dz"><a href="./shuju-1479867.shtml" target="_blank" title="雅典AEKVS皇马数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="shu">2</span>-3</em><span class="dz-r ">皇马</span></a></td><td data-user-right="oddsshow" title="受两球">2</td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A" rel="nofollow" >希腊超A</a></td><td>26-11-02</td><td class="dz"><a href="./shuju-1451159.shtml" target="_blank" title="帕纳辛纳科斯VS雅典AEK数据分析"><span class="dz-l ">帕纳辛纳科斯</span><em>2-<span class="shu">0</span></em><span class="dz-r zhu">雅典AEK</span></a></td><td data-user-right="oddsshow" title="平手/半球">-0.25</td><td>1-<span class="shu">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#347E7D"><a href="https://liansai.500.com/zuqiu-20119/" target="_blank" title="希腊杯" rel="nofollow" >希腊杯</a></td><td>26-10-29</td><td class="dz"><a href="./shuju-1482550.shtml" target="_blank" title="塞萨洛尼基VS雅典AEK数据分析"><span class="dz-l ">塞萨洛尼基</span><em>3-<span class="shu">1</span></em><span class="dz-r zhu">雅典AEK</span></a></td><td data-user-right="oddsshow" title=""></td><td>1-<span class="shu">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A" rel="nofollow" >希腊超A</a></td><td>26-10-25</td><td class="dz"><a href="./shuju-1451148.shtml" target="_blank" title="雅典AEKVS帕纳托利科斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">5</span>-0</em><span class="dz-r ">帕纳托利科斯</span></a></td><td data-user-right="oddsshow" title="两球/两球半">-2.25</td><td><span class="ying">3</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+          </tbody></table>
+          <div class="bottom_info">
+  <p>
+    <span class="shuju-record-title"><strong>雅典AEK</strong>近10场战绩</span>
+    <span class="shuju-record-win-rate">胜率 <strong>60%</strong></span>
+    <span class="shuju-record-totals">
+      <span class="shuju-record-counts">
+        <span class="ying">6 胜</span>
+        <span class="ping">0 平</span>
+        <span class="shu">4 负</span>
+      </span>
+      <span class="shuju-record-goals">
+        <span>进球 <b>18</b></span>
+        <span>失球 <b>12</b></span>
+        <span>净胜 <b>+6</b></span>
+      </span>
+    </span>
+  </p>
+  <div class="chart">
+    <table cellspacing="0" cellpadding="0" border="0" align="center">
+      <tbody><tr>
+        <td class="shuju-record-end shuju-record-near" valign="bottom" height="65">最近</td>
+                  <td valign="bottom" height="65" width="21" class="shuju-record-latest-win">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                <td class="shuju-record-end shuju-record-far" valign="bottom">最远</td>
+      </tr></tbody>
+    </table>
+  </div>
+</div>
+        </div>
+        </form>
+      </div>
+      <div class="team_b" id="team_zhanji_0">
+       	<form name="zhanji_00" id="zhanji_00" action="/fenxi1/inc/shuju_zhanji.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+        <div class="M_content_t">
+          <div class="selt"> <strong class="team_name">加拉塔萨雷</strong> 
+	        <div class="selt_box selt_box2"><span class="selt_t"><em id="limit_zj_0" val="10">10场</em><i class="selt_raw"></i></span>
+	          <ul class="selt_list" style="display: none;">
+	           <li val="6" onclick="getZhanji(0, this, 'limit_zj_0');">6场</li><li val="10" onclick="getZhanji(0, this, 'limit_zj_0');">10场</li><li val="15" onclick="getZhanji(0, this, 'limit_zj_0');">15场</li>	          </ul>
+	        </div> 
+	        </div>
+        </div>
+        <div class="record_check"> 
+        <span class="mar_right15"><input class="zj0_0" type="checkbox" value="69" checked="checked" />土超</span><span class="mar_right15"><input class="zj0_0" type="checkbox" value="101" checked="checked" />欧冠</span><span class="mar_right15"><input class="zj0_0" type="checkbox" value="306" checked="checked" />球会友谊</span><span class="mar_right15"><input class="zj0_0" type="checkbox" value="185" checked="checked" />土杯</span><span class="mar_right15"><input class="zj0_0" type="checkbox" value="318" checked="checked" />土超杯</span>		</div>
+        <div class="M_content">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+            <tbody>
+            <tr>
+              <th width="60" class="th_one">赛事</th>
+              <th width="86">比赛日期</th>
+              <th><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+              <th width="52" data-user-right="oddsshow">盘口</th>
+              <th width="44">半场</th>
+              <th width="44">赛果</th>
+              <th width="44" data-user-right="oddsshow">盘路</th>
+              <th width="44" data-user-right="oddsshow">大小</th>
+            </tr>
+            <tr class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="" rel="nofollow" >欧冠</a></td><td>26-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l ">雅典AEK</span><em>VS</em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="平手">0</td><td>VS</td><td>-</td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-12-05</td><td class="dz"><a href="./shuju-1442612.shtml" target="_blank" title="加拉塔萨雷VS里泽体育数据分析"><span class="dz-l zhu">加拉塔萨雷</span><em><span class="ying">3</span>-2</em><span class="dz-r ">里泽体育</span></a></td><td data-user-right="oddsshow" title="一球/球半">-1.25</td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-12-01</td><td class="dz"><a href="./shuju-1442600.shtml" target="_blank" title="贝西克塔斯VS加拉塔萨雷数据分析"><span class="dz-l ">贝西克塔斯</span><em><span class="ping">1</span>-<span class="ping">1</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="半球">-0.5</td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="ping">平</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯" rel="nofollow" >欧冠</a></td><td>26-11-25</td><td class="dz"><a href="./shuju-1479970.shtml" target="_blank" title="加拉塔萨雷VS阿斯顿维拉数据分析"><span class="dz-l zhu">加拉塔萨雷</span><em><span class="ying">1</span>-0</em><span class="dz-r ">阿斯顿维拉</span></a></td><td data-user-right="oddsshow" title="受半球">0.5</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-11-21</td><td class="dz"><a href="./shuju-1442593.shtml" target="_blank" title="加拉塔萨雷VS萨姆松体育数据分析"><span class="dz-l zhu">加拉塔萨雷</span><em><span class="ying">2</span>-1</em><span class="dz-r ">萨姆松体育</span></a></td><td data-user-right="oddsshow" title="球半">-1.5</td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-11-08</td><td class="dz"><a href="./shuju-1442585.shtml" target="_blank" title="加拉塔萨雷VS阿梅德体育数据分析"><span class="dz-l zhu">加拉塔萨雷</span><em><span class="ying">4</span>-3</em><span class="dz-r ">阿梅德体育</span></a></td><td data-user-right="oddsshow" title="一球/球半">-1.25</td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯" rel="nofollow" >欧冠</a></td><td>26-11-04</td><td class="dz"><a href="./shuju-1479974.shtml" target="_blank" title="加拉塔萨雷VS斯图加特数据分析"><span class="dz-l zhu">加拉塔萨雷</span><em><span class="ying">2</span>-0</em><span class="dz-r ">斯图加特</span></a></td><td data-user-right="oddsshow" title="半球">-0.5</td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-10-31</td><td class="dz"><a href="./shuju-1442579.shtml" target="_blank" title="科尼亚VS加拉塔萨雷数据分析"><span class="dz-l ">科尼亚</span><em>0-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="受一球">1</td><td>0-<span class="ying">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-10-27</td><td class="dz"><a href="./shuju-1442566.shtml" target="_blank" title="加拉塔萨雷VS费内巴切数据分析"><span class="dz-l zhu">加拉塔萨雷</span><em><span class="ying">2</span>-1</em><span class="dz-r ">费内巴切</span></a></td><td data-user-right="oddsshow" title="平手/半球">-0.25</td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯" rel="nofollow" >欧冠</a></td><td>26-10-22</td><td class="dz"><a href="./shuju-1480004.shtml" target="_blank" title="里尔VS加拉塔萨雷数据分析"><span class="dz-l ">里尔</span><em>2-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="平手">0</td><td><span class="ping">2</span>-<span class="ping">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛" rel="nofollow" >土超</a></td><td>26-10-17</td><td class="dz"><a href="./shuju-1442559.shtml" target="_blank" title="青年联合体育VS加拉塔萨雷数据分析"><span class="dz-l ">青年联合体育</span><em>0-<span class="ying">1</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="受球半">1.5</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+          </tbody></table>
+          <div class="bottom_info">
+  <p>
+    <span class="shuju-record-title"><strong>加拉塔萨雷</strong>近10场战绩</span>
+    <span class="shuju-record-win-rate">胜率 <strong>90%</strong></span>
+    <span class="shuju-record-totals">
+      <span class="shuju-record-counts">
+        <span class="ying">9 胜</span>
+        <span class="ping">1 平</span>
+        <span class="shu">0 负</span>
+      </span>
+      <span class="shuju-record-goals">
+        <span>进球 <b>24</b></span>
+        <span>失球 <b>10</b></span>
+        <span>净胜 <b>+14</b></span>
+      </span>
+    </span>
+  </p>
+  <div class="chart">
+    <table cellspacing="0" cellpadding="0" border="0" align="center">
+      <tbody><tr>
+        <td class="shuju-record-end shuju-record-near" valign="bottom" height="65">最近</td>
+                  <td valign="bottom" height="65" width="21" class="shuju-record-latest-win">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/m_green.png" alt="平" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                <td class="shuju-record-end shuju-record-far" valign="bottom">最远</td>
+      </tr></tbody>
+    </table>
+  </div>
+</div>
+        </div>
+        </form>
+      </div>
+      <div class="clearb"> </div>
+    </div>
+    <div class="module_cur shuju-record-analysis" style="display:none;">
+
+      <div class="shuju-analysis-card" id="team_zhanji1_1">
+       	<form name="zhanji_01" id="zhanji_01" action="/fenxi/inc/shuju_zhanji1.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+      <strong class="team_name shuju-analysis-team">雅典AEK</strong>
+      <p class="record_msg">近10场，<span class="ying">6胜</span><span class="ping">0平</span><span class="shu">4负</span> 进18球 失12球 胜率<span class="red">60%</span><span data-user-right="oddsshow"> 赢盘率<span class="red">40%</span> 大球率<span class="red">60%</span></span></p>      <div class="M_content_t">
+        <div class="selt shuju-analysis-filters">
+	        <div class="selt_box selt_box2"><span class="selt_t"><em id="limit_zj1_1" val="10">10场</em><i class="selt_raw"></i></span>
+	          <ul class="selt_list" style="display: none;">
+	           <li val="6" onclick="getZhanji1(1, this, 'limit_zj1_1');">6场</li><li val="10" onclick="getZhanji1(1, this, 'limit_zj1_1');">10场</li><li val="15" onclick="getZhanji1(1, this, 'limit_zj1_1');">15场</li>	          </ul>
+	        </div>
+          <div class="shuju-analysis-competitions">
+          <span class="mar_right15"><input class="zj1_1" type="checkbox" value="184" checked="checked" />希腊杯</span><span class="mar_right15"><input class="zj1_1" type="checkbox" value="33" checked="checked" />希腊超A</span><span class="mar_right15"><input class="zj1_1" type="checkbox" value="101" checked="checked" />欧冠</span><span class="mar_right15"><input class="zj1_1" type="checkbox" value="306" checked="checked" />球会友谊</span><span class="mar_right15"><input class="zj1_1" type="checkbox" value="1248" checked="checked" />希超杯</span><span class="mar_right15"><input class="zj1_1" type="checkbox" value="757" checked="checked" />欧协联</span>          </div>
+		 </div>
+      </div>
+            <div class="M_content">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+          <tr>
+            <th width="60" class="th_one">赛事</th>
+            <th width="80">比赛日期</th>
+            <th width="210"><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+            <th width="34">半场</th>
+            <th width="34">赛果</th>
+            <th width="160" data-user-right="oddsshow">
+            <span class="shuju-odds-selects"><select name="oupei" data-t="op" class="sxpl">
+              	<option value="0">平均欧指</option>
+				<option value="293" >威廉希尔</option>
+				<option value="5" >澳门</option>
+				<option value="2" >立博</option>
+				<option value="3" >Bet365</option>
+				<option value="4" >Interwetten</option>
+				<option value="8" >Snai</option>
+				<option value="12" >Oddest</option>
+            </select>
+            <select name="oupei" data-t="pk" class="sxpl">
+              <option value="0">终盘</option>
+              <option value="1">初盘</option>
+            </select></span>
+           </th>
+           <th data-user-right="oddsshow">
+            <span class="shuju-odds-selects"><select name="yapan" data-t="yp" class="sxpl">
+              <option value="5">澳门</option>
+              <option value="2">立博</option>
+              <option value="3">bet365</option>
+              <option value="6">伟德</option>
+              <option value="9">易胜博</option>
+              <option value="280">皇冠</option>
+            </select>
+            <select name="yapan" data-t="pk" class="sxpl">
+              <option value="0">终盘</option>
+              <option value="1">初盘</option>
+            </select></span>
+			</th>
+            <th width="50" data-user-right="oddsshow">盘路</th>
+            <th width="50" data-user-right="oddsshow">大小</th>
+            <th width="100">备注</th>
+          </tr>
+          <tr fid="1479869" sid="1" class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="">欧冠</a></td><td>26-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l zhu">雅典AEK</span><em>VS</em><span class="dz-r ">加拉塔萨雷</span></a></td><td>VS</td><td>-</td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>2.58</span><span>3.56</span><span>2.54</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.94</span><span class="table_pl_center">平手</span><span class="">0.9</span></p></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td><td> </td></tr>
+<tr fid="1482554" sid="5" class="tr1" ><td class="td_one" bgcolor="#347E7D"><a href="https://liansai.500.com/zuqiu-20119/" target="_blank" title="希腊杯">希腊杯</a></td><td>26-12-03</td><td class="dz"><a href="./shuju-1482554.shtml" target="_blank" title="雅典AEKVS特里波利斯数据分析"><span class="dz-l zhu"><span class="gray">[4]</span>雅典AEK</span><em><span class="ying">1</span>-0</em><span class="dz-r ">特里波利斯<span class="gray">[8]</span></span></a></td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.26</span><span>5.17</span><span>9.02</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.9</span><span class="table_pl_center">球半</span><span class="pl_yes">0.8</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="1451176" sid="5" class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-11-30</td><td class="dz"><a href="./shuju-1451176.shtml" target="_blank" title="雅典AEKVS塞萨洛尼基数据分析"><span class="dz-l zhu"><span class="gray">[3]</span>雅典AEK</span><em><span class="ying">3</span>-2</em><span class="dz-r ">塞萨洛尼基<span class="gray">[4]</span></span></a></td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.62</span><span>3.89</span><span>4.72</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.8</span><span class="table_pl_center">半球/一球</span><span class="">0.98</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1479936" sid="5" class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-11-25</td><td class="dz"><a href="./shuju-1479936.shtml" target="_blank" title="科莫VS雅典AEK数据分析"><span class="dz-l "><span class="gray">[4]</span>科莫</span><em>1-<span class="shu">0</span></em><span class="dz-r zhu">雅典AEK<span class="gray">[30]</span></span></a></td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.26</span><span>6.22</span><span>9.3</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.87</span><span class="table_pl_center">球半/两球</span><span class="pl_yes">0.97</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="1451170" sid="5" class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-11-22</td><td class="dz"><a href="./shuju-1451170.shtml" target="_blank" title="卡拉马塔VS雅典AEK数据分析"><span class="dz-l "><span class="gray">[8]</span>卡拉马塔</span><em>0-<span class="ying">1</span></em><span class="dz-r zhu">雅典AEK<span class="gray">[3]</span></span></a></td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>7.78</span><span>4.95</span><span class="pl_yes">1.32</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.85</span><span class="table_pl_center">受球半</span><span class="">0.93</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="2296116" sid="5" class="tr1" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-19525/" target="_blank" title="球会友谊赛">球会友谊</a></td><td>26-11-16</td><td class="dz"><a href="./shuju-2296116.shtml" target="_blank" title="雅典AEKVSAEL利马索尔数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-0</em><span class="dz-r ">AEL利马索尔</span></a></td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>-</span><span>-</span><span>-</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">-</span><span class="table_pl_center">-</span><span class="pl_yes">-</span></p></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1451162" sid="5" class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-11-08</td><td class="dz"><a href="./shuju-1451162.shtml" target="_blank" title="雅典AEKVS莱瓦贾科斯数据分析"><span class="dz-l zhu"><span class="gray">[5]</span>雅典AEK</span><em><span class="ying">2</span>-1</em><span class="dz-r ">莱瓦贾科斯<span class="gray">[11]</span></span></a></td><td><span class="shu">0</span>-1</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.21</span><span>5.77</span><span>12.52</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.97</span><span class="table_pl_center">球半/两球</span><span class="pl_yes">0.81</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1479867" sid="5" class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-11-05</td><td class="dz"><a href="./shuju-1479867.shtml" target="_blank" title="雅典AEKVS皇马数据分析"><span class="dz-l zhu"><span class="gray">[27]</span>雅典AEK</span><em><span class="shu">2</span>-3</em><span class="dz-r ">皇马<span class="gray">[5]</span></span></a></td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>11.56</span><span>7.33</span><span class="pl_yes">1.2</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.98</span><span class="table_pl_center">受两球</span><span class="">0.86</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1451159" sid="5" class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-11-02</td><td class="dz"><a href="./shuju-1451159.shtml" target="_blank" title="帕纳辛纳科斯VS雅典AEK数据分析"><span class="dz-l "><span class="gray">[2]</span>帕纳辛纳科斯</span><em>2-<span class="shu">0</span></em><span class="dz-r zhu">雅典AEK<span class="gray">[3]</span></span></a></td><td>1-<span class="shu">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">2.08</span><span>3.34</span><span>3.27</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.77</span><span class="table_pl_center">平手/半球</span><span class="">1.01</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="1482550" sid="5" class="tr1" ><td class="td_one" bgcolor="#347E7D"><a href="https://liansai.500.com/zuqiu-20119/" target="_blank" title="希腊杯">希腊杯</a></td><td>26-10-29</td><td class="dz"><a href="./shuju-1482550.shtml" target="_blank" title="塞萨洛尼基VS雅典AEK数据分析"><span class="dz-l "><span class="gray">[7]</span>塞萨洛尼基</span><em>3-<span class="shu">1</span></em><span class="dz-r zhu">雅典AEK<span class="gray">[3]</span></span></a></td><td>1-<span class="shu">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">2.44</span><span>3.22</span><span>2.62</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">-</span><span class="table_pl_center">-</span><span class="">-</span></p></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1451148" sid="5" class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-10-25</td><td class="dz"><a href="./shuju-1451148.shtml" target="_blank" title="雅典AEKVS帕纳托利科斯数据分析"><span class="dz-l zhu"><span class="gray">[4]</span>雅典AEK</span><em><span class="ying">5</span>-0</em><span class="dz-r ">帕纳托利科斯<span class="gray">[9]</span></span></a></td><td><span class="ying">3</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.11</span><span>8.3</span><span>17.74</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.81</span><span class="table_pl_center">两球/两球半</span><span class="">0.97</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+        </table>
+      </div>
+        </form>
+      </div>
+      <div class="shuju-analysis-card" id="team_zhanji1_0">
+       	<form name="zhanji_00" id="zhanji_00" action="/fenxi/inc/shuju_zhanji1.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+      <strong class="team_name shuju-analysis-team">加拉塔萨雷</strong>
+      <p class="record_msg">近10场，<span class="ying">9胜</span><span class="ping">1平</span><span class="shu">0负</span> 进24球 失10球 胜率<span class="red">90%</span><span data-user-right="oddsshow"> 赢盘率<span class="red">60%</span> 大球率<span class="red">60%</span></span></p>      <div class="M_content_t">
+        <div class="selt shuju-analysis-filters">
+	        <div class="selt_box selt_box2"><span class="selt_t"><em id="limit_zj1_0" val="10">10场</em><i class="selt_raw"></i></span>
+	          <ul class="selt_list" style="display: none;">
+	           <li val="6" onclick="getZhanji1(0, this, 'limit_zj1_0');">6场</li><li val="10" onclick="getZhanji1(0, this, 'limit_zj1_0');">10场</li><li val="15" onclick="getZhanji1(0, this, 'limit_zj1_0');">15场</li>	          </ul>
+	        </div>
+          <div class="shuju-analysis-competitions">
+          <span class="mar_right15"><input class="zj1_0" type="checkbox" value="69" checked="checked" />土超</span><span class="mar_right15"><input class="zj1_0" type="checkbox" value="101" checked="checked" />欧冠</span><span class="mar_right15"><input class="zj1_0" type="checkbox" value="306" checked="checked" />球会友谊</span><span class="mar_right15"><input class="zj1_0" type="checkbox" value="185" checked="checked" />土杯</span><span class="mar_right15"><input class="zj1_0" type="checkbox" value="318" checked="checked" />土超杯</span>          </div>
+		 </div>
+      </div>
+            <div class="M_content">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+          <tr>
+            <th width="60" class="th_one">赛事</th>
+            <th width="80">比赛日期</th>
+            <th width="210"><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+            <th width="34">半场</th>
+            <th width="34">赛果</th>
+            <th width="160" data-user-right="oddsshow">
+            <span class="shuju-odds-selects"><select name="oupei" data-t="op" class="sxpl">
+              	<option value="0">平均欧指</option>
+				<option value="293" >威廉希尔</option>
+				<option value="5" >澳门</option>
+				<option value="2" >立博</option>
+				<option value="3" >Bet365</option>
+				<option value="4" >Interwetten</option>
+				<option value="8" >Snai</option>
+				<option value="12" >Oddest</option>
+            </select>
+            <select name="oupei" data-t="pk" class="sxpl">
+              <option value="0">终盘</option>
+              <option value="1">初盘</option>
+            </select></span>
+           </th>
+           <th data-user-right="oddsshow">
+            <span class="shuju-odds-selects"><select name="yapan" data-t="yp" class="sxpl">
+              <option value="5">澳门</option>
+              <option value="2">立博</option>
+              <option value="3">bet365</option>
+              <option value="6">伟德</option>
+              <option value="9">易胜博</option>
+              <option value="280">皇冠</option>
+            </select>
+            <select name="yapan" data-t="pk" class="sxpl">
+              <option value="0">终盘</option>
+              <option value="1">初盘</option>
+            </select></span>
+			</th>
+            <th width="50" data-user-right="oddsshow">盘路</th>
+            <th width="50" data-user-right="oddsshow">大小</th>
+            <th width="100">备注</th>
+          </tr>
+          <tr fid="1479869" sid="1" class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="">欧冠</a></td><td>26-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l ">雅典AEK</span><em>VS</em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td>VS</td><td>-</td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>2.58</span><span>3.56</span><span>2.54</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.94</span><span class="table_pl_center">平手</span><span class="">0.9</span></p></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td><td> </td></tr>
+<tr fid="1442612" sid="5" class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-12-05</td><td class="dz"><a href="./shuju-1442612.shtml" target="_blank" title="加拉塔萨雷VS里泽体育数据分析"><span class="dz-l zhu"><span class="gray">[1]</span>加拉塔萨雷</span><em><span class="ying">3</span>-2</em><span class="dz-r ">里泽体育<span class="gray">[9]</span></span></a></td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.38</span><span>5.09</span><span>6.64</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.81</span><span class="table_pl_center">一球/球半</span><span class="pl_yes">0.97</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1442600" sid="5" class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-12-01</td><td class="dz"><a href="./shuju-1442600.shtml" target="_blank" title="贝西克塔斯VS加拉塔萨雷数据分析"><span class="dz-l "><span class="gray">[4]</span>贝西克塔斯</span><em><span class="ping">1</span>-<span class="ping">1</span></em><span class="dz-r zhu">加拉塔萨雷<span class="gray">[1]</span></span></a></td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="ping">平</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>2.03</span><span class="pl_yes">3.65</span><span>3.25</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">1</span><span class="table_pl_center">半球</span><span class="pl_yes">0.78</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="1479970" sid="5" class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-11-25</td><td class="dz"><a href="./shuju-1479970.shtml" target="_blank" title="加拉塔萨雷VS阿斯顿维拉数据分析"><span class="dz-l zhu"><span class="gray">[18]</span>加拉塔萨雷</span><em><span class="ying">1</span>-0</em><span class="dz-r ">阿斯顿维拉<span class="gray">[6]</span></span></a></td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">3.2</span><span>3.8</span><span>2.08</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.85</span><span class="table_pl_center">受半球</span><span class="">0.99</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="1442593" sid="5" class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-11-21</td><td class="dz"><a href="./shuju-1442593.shtml" target="_blank" title="加拉塔萨雷VS萨姆松体育数据分析"><span class="dz-l zhu"><span class="gray">[1]</span>加拉塔萨雷</span><em><span class="ying">2</span>-1</em><span class="dz-r ">萨姆松体育<span class="gray">[17]</span></span></a></td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.23</span><span>6.52</span><span>9.79</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.79</span><span class="table_pl_center">球半</span><span class="pl_yes">0.99</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1442585" sid="5" class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-11-08</td><td class="dz"><a href="./shuju-1442585.shtml" target="_blank" title="加拉塔萨雷VS阿梅德体育数据分析"><span class="dz-l zhu"><span class="gray">[1]</span>加拉塔萨雷</span><em><span class="ying">4</span>-3</em><span class="dz-r ">阿梅德体育<span class="gray">[2]</span></span></a></td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.4</span><span>4.96</span><span>6.42</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.87</span><span class="table_pl_center">一球/球半</span><span class="pl_yes">0.91</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1479974" sid="5" class="tr2" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-11-04</td><td class="dz"><a href="./shuju-1479974.shtml" target="_blank" title="加拉塔萨雷VS斯图加特数据分析"><span class="dz-l zhu"><span class="gray">[24]</span>加拉塔萨雷</span><em><span class="ying">2</span>-0</em><span class="dz-r ">斯图加特<span class="gray">[6]</span></span></a></td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">2</span><span>4.18</span><span>3.13</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.96</span><span class="table_pl_center">半球</span><span class="">0.88</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+<tr fid="1442579" sid="5" class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-10-31</td><td class="dz"><a href="./shuju-1442579.shtml" target="_blank" title="科尼亚VS加拉塔萨雷数据分析"><span class="dz-l "><span class="gray">[14]</span>科尼亚</span><em>0-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷<span class="gray">[1]</span></span></a></td><td>0-<span class="ying">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>5.18</span><span>4.36</span><span class="pl_yes">1.55</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.89</span><span class="table_pl_center">受一球</span><span class="pl_yes">0.89</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1442566" sid="5" class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-10-27</td><td class="dz"><a href="./shuju-1442566.shtml" target="_blank" title="加拉塔萨雷VS费内巴切数据分析"><span class="dz-l zhu"><span class="gray">[3]</span>加拉塔萨雷</span><em><span class="ying">2</span>-1</em><span class="dz-r ">费内巴切<span class="gray">[5]</span></span></a></td><td><span class="ying">2</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">1.97</span><span>3.76</span><span>3.35</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.78</span><span class="table_pl_center">平手/半球</span><span class="">1</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1480004" sid="5" class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-10-22</td><td class="dz"><a href="./shuju-1480004.shtml" target="_blank" title="里尔VS加拉塔萨雷数据分析"><span class="dz-l "><span class="gray">[33]</span>里尔</span><em>2-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷<span class="gray">[35]</span></span></a></td><td><span class="ping">2</span>-<span class="ping">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>2.47</span><span>3.49</span><span class="pl_yes">2.73</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="">0.8</span><span class="table_pl_center">平手</span><span class="pl_yes">1.04</span></p></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td><td>-</td></tr>
+<tr fid="1442559" sid="5" class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-10-17</td><td class="dz"><a href="./shuju-1442559.shtml" target="_blank" title="青年联合体育VS加拉塔萨雷数据分析"><span class="dz-l "><span class="gray">[14]</span>青年联合体育</span><em>0-<span class="ying">1</span></em><span class="dz-r zhu">加拉塔萨雷<span class="gray">[1]</span></span></a></td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span>6.92</span><span>5.05</span><span class="pl_yes">1.37</span></p></td><td data-user-right="oddsshow"><p class="pub_table_pl"><span class="pl_yes">0.84</span><span class="table_pl_center">受球半</span><span class="">0.94</span></p></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td><td>-</td></tr>
+        </table>
+      </div>
+        </form>
+      </div>
+    </div>
+
+  	<div class="odds_zj_tubiao">
+      <div class="team_a" id="team_zhanji2_1">
+       	<form name="zhanji_11" id="zhanji_11" action="/fenxi1/inc/shuju_zhanji.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+        <div class="M_content_t">
+          <div class="selt"> <strong class="team_name">雅典AEK</strong> 
+            <div class="selt_box selt_box2"> 
+	          	          <span class="selt_t"><em id="home_zj2_1" val="1">主场</em><i class="selt_raw"></i></span>
+	          <ul class="selt_list" style="display: none;">
+	          <li val="1" onclick="getZhanji2(1, this, 'home_zj2_1');">主场</li><li val="2" onclick="getZhanji2(1, this, 'home_zj2_1');">客场</li>	          </ul>
+	        </div>
+	        </div>
+        </div>
+        <div class="record_check"> 
+        <span class="mar_right15"><input class="zj2_1" type="checkbox" value="184" checked="checked" />希腊杯</span><span class="mar_right15"><input class="zj2_1" type="checkbox" value="33" checked="checked" />希腊超A</span><span class="mar_right15"><input class="zj2_1" type="checkbox" value="101" checked="checked" />欧冠</span><span class="mar_right15"><input class="zj2_1" type="checkbox" value="306" checked="checked" />球会友谊</span><span class="mar_right15"><input class="zj2_1" type="checkbox" value="1248" checked="checked" />希超杯</span><span class="mar_right15"><input class="zj2_1" type="checkbox" value="757" checked="checked" />欧协联</span>		</div>
+        <div class="M_content">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+            <tbody>
+            <tr>
+              <th width="60" class="th_one">赛事</th>
+              <th width="86">比赛日期</th>
+              <th><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+              <th width="52" data-user-right="oddsshow">盘口</th>
+              <th width="44">半场</th>
+              <th width="44">赛果</th>
+              <th width="44" data-user-right="oddsshow">盘路</th>
+              <th width="44" data-user-right="oddsshow">大小</th>
+            </tr>
+            <tr class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="">欧冠</a></td><td>26-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l zhu">雅典AEK</span><em>VS</em><span class="dz-r ">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="平手">0</td><td>VS</td><td>-</td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#347E7D"><a href="https://liansai.500.com/zuqiu-20119/" target="_blank" title="希腊杯">希腊杯</a></td><td>26-12-03</td><td class="dz"><a href="./shuju-1482554.shtml" target="_blank" title="雅典AEKVS特里波利斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">1</span>-0</em><span class="dz-r ">特里波利斯</span></a></td><td data-user-right="oddsshow" title="球半">-1.5</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-11-30</td><td class="dz"><a href="./shuju-1451176.shtml" target="_blank" title="雅典AEKVS塞萨洛尼基数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-2</em><span class="dz-r ">塞萨洛尼基</span></a></td><td data-user-right="oddsshow" title="半球/一球">-0.75</td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-19525/" target="_blank" title="球会友谊赛">球会友谊</a></td><td>26-11-16</td><td class="dz"><a href="./shuju-2296116.shtml" target="_blank" title="雅典AEKVSAEL利马索尔数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-0</em><span class="dz-r ">AEL利马索尔</span></a></td><td data-user-right="oddsshow" title=""></td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-11-08</td><td class="dz"><a href="./shuju-1451162.shtml" target="_blank" title="雅典AEKVS莱瓦贾科斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">2</span>-1</em><span class="dz-r ">莱瓦贾科斯</span></a></td><td data-user-right="oddsshow" title="球半/两球">-1.75</td><td><span class="shu">0</span>-1</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-11-05</td><td class="dz"><a href="./shuju-1479867.shtml" target="_blank" title="雅典AEKVS皇马数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="shu">2</span>-3</em><span class="dz-r ">皇马</span></a></td><td data-user-right="oddsshow" title="受两球">2</td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-10-25</td><td class="dz"><a href="./shuju-1451148.shtml" target="_blank" title="雅典AEKVS帕纳托利科斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">5</span>-0</em><span class="dz-r ">帕纳托利科斯</span></a></td><td data-user-right="oddsshow" title="两球/两球半">-2.25</td><td><span class="ying">3</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>26-10-11</td><td class="dz"><a href="./shuju-1451133.shtml" target="_blank" title="雅典AEKVSOFI克里特数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">3</span>-0</em><span class="dz-r ">OFI克里特</span></a></td><td data-user-right="oddsshow" title="球半/两球">-1.75</td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-19525/" target="_blank" title="球会友谊赛">球会友谊</a></td><td>26-10-04</td><td class="dz"><a href="./shuju-1498180.shtml" target="_blank" title="雅典AEKVS帕纳托利科斯数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">2</span>-0</em><span class="dz-r ">帕纳托利科斯</span></a></td><td data-user-right="oddsshow" title=""></td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#347E7D"><a href="https://liansai.500.com/zuqiu-20119/" target="_blank" title="希腊杯">希腊杯</a></td><td>26-09-17</td><td class="dz"><a href="./shuju-1482528.shtml" target="_blank" title="雅典AEKVS泛塞雷人数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">8</span>-1</em><span class="dz-r ">泛塞雷人</span></a></td><td data-user-right="oddsshow" title="两球半">-2.5</td><td><span class="ying">6</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-09-09</td><td class="dz"><a href="./shuju-1479870.shtml" target="_blank" title="雅典AEKVS林茨数据分析"><span class="dz-l zhu">雅典AEK</span><em><span class="ying">1</span>-0</em><span class="dz-r ">林茨</span></a></td><td data-user-right="oddsshow" title="半球/一球">-0.75</td><td><span class="ying">1</span>-0</td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+          </tbody></table>
+          <div class="bottom_info">
+  <p>
+    <span class="shuju-record-title"><strong>雅典AEK</strong>近10场战绩</span>
+    <span class="shuju-record-win-rate">胜率 <strong>90%</strong></span>
+    <span class="shuju-record-totals">
+      <span class="shuju-record-counts">
+        <span class="ying">9 胜</span>
+        <span class="ping">0 平</span>
+        <span class="shu">1 负</span>
+      </span>
+      <span class="shuju-record-goals">
+        <span>进球 <b>30</b></span>
+        <span>失球 <b>7</b></span>
+        <span>净胜 <b>+23</b></span>
+      </span>
+    </span>
+  </p>
+  <div class="chart">
+    <table cellspacing="0" cellpadding="0" border="0" align="center">
+      <tbody><tr>
+        <td class="shuju-record-end shuju-record-near" valign="bottom" height="65">最近</td>
+                  <td valign="bottom" height="65" width="21" class="shuju-record-latest-win">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                <td class="shuju-record-end shuju-record-far" valign="bottom">最远</td>
+      </tr></tbody>
+    </table>
+  </div>
+</div>
+        </div>
+        </form>
+      </div>
+      <div class="team_b" id="team_zhanji2_0">
+       	<form name="zhanji_20" id="zhanji_20" action="/fenxi1/inc/shuju_zhanji.php" method="post" onsubmit="return false;">
+		<input type="hidden" name="r" value="1" />
+        <div class="M_content_t">
+          <div class="selt"> <strong class="team_name">加拉塔萨雷</strong> 
+            <div class="selt_box selt_box2"> 
+	          	          <span class="selt_t"><em id="home_zj2_0" val="2">客场</em><i class="selt_raw"></i></span>
+	          <ul class="selt_list" style="display: none;">
+	          <li val="1" onclick="getZhanji2(0, this, 'home_zj2_0');">主场</li><li val="2" onclick="getZhanji2(0, this, 'home_zj2_0');">客场</li>	          </ul>
+	        </div>
+	        </div>
+        </div>
+        <div class="record_check"> 
+        <span class="mar_right15"><input class="zj2_0" type="checkbox" value="69" checked="checked" />土超</span><span class="mar_right15"><input class="zj2_0" type="checkbox" value="101" checked="checked" />欧冠</span><span class="mar_right15"><input class="zj2_0" type="checkbox" value="306" checked="checked" />球会友谊</span><span class="mar_right15"><input class="zj2_0" type="checkbox" value="185" checked="checked" />土杯</span><span class="mar_right15"><input class="zj2_0" type="checkbox" value="318" checked="checked" />土超杯</span>		</div>
+        <div class="M_content">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table">
+            <tbody>
+            <tr>
+              <th width="60" class="th_one">赛事</th>
+              <th width="86">比赛日期</th>
+              <th><p class="dz"><span class="dz-l">主队</span><em>比分</em><span class="dz-r">客队</span></p></th>
+              <th width="52" data-user-right="oddsshow">盘口</th>
+              <th width="44">半场</th>
+              <th width="44">赛果</th>
+              <th width="44" data-user-right="oddsshow">盘路</th>
+              <th width="44" data-user-right="oddsshow">大小</th>
+            </tr>
+            <tr class="tr3 bmatch" style="display:none;"><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="">欧冠</a></td><td>26-12-09</td><td class="dz"><a href="./shuju-1479869.shtml" target="_blank" title="雅典AEKVS加拉塔萨雷数据分析"><span class="dz-l ">雅典AEK</span><em>VS</em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="平手">0</td><td>VS</td><td>-</td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow">-</td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-12-01</td><td class="dz"><a href="./shuju-1442600.shtml" target="_blank" title="贝西克塔斯VS加拉塔萨雷数据分析"><span class="dz-l ">贝西克塔斯</span><em><span class="ping">1</span>-<span class="ping">1</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="半球">-0.5</td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="ping">平</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-10-31</td><td class="dz"><a href="./shuju-1442579.shtml" target="_blank" title="科尼亚VS加拉塔萨雷数据分析"><span class="dz-l ">科尼亚</span><em>0-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="受一球">1</td><td>0-<span class="ying">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-10-22</td><td class="dz"><a href="./shuju-1480004.shtml" target="_blank" title="里尔VS加拉塔萨雷数据分析"><span class="dz-l ">里尔</span><em>2-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="平手">0</td><td><span class="ping">2</span>-<span class="ping">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ying">赢</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-10-17</td><td class="dz"><a href="./shuju-1442559.shtml" target="_blank" title="青年联合体育VS加拉塔萨雷数据分析"><span class="dz-l ">青年联合体育</span><em>0-<span class="ying">1</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="受球半">1.5</td><td><span class="ping">0</span>-<span class="ping">0</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="shu">小</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-19525/" target="_blank" title="球会友谊赛">球会友谊</a></td><td>26-10-02</td><td class="dz"><a href="./shuju-1498179.shtml" target="_blank" title="彭迪克体育VS加拉塔萨雷数据分析"><span class="dz-l ">彭迪克体育</span><em><span class="ping">3</span>-<span class="ping">3</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title=""></td><td>3-<span class="shu">0</span></td><td><span class="ping">平</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-09-20</td><td class="dz"><a href="./shuju-1442544.shtml" target="_blank" title="特拉布宗VS加拉塔萨雷数据分析"><span class="dz-l ">特拉布宗</span><em>4-<span class="shu">0</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="受平手/半球">0.25</td><td>3-<span class="shu">0</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>26-09-10</td><td class="dz"><a href="./shuju-1480102.shtml" target="_blank" title="葡萄牙体育VS加拉塔萨雷数据分析"><span class="dz-l ">葡萄牙体育</span><em>3-<span class="shu">1</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="一球">-1</td><td><span class="ping">1</span>-<span class="ping">1</span></td><td><span class="shu">负</span></td><td data-user-right="oddsshow"><span class="shu">输</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-09-05</td><td class="dz"><a href="./shuju-1442518.shtml" target="_blank" title="巴沙克谢希尔VS加拉塔萨雷数据分析"><span class="dz-l ">巴沙克谢希尔</span><em>2-<span class="ying">3</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title="受一球">1</td><td>0-<span class="ying">1</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow"><span class="ping">走</span></td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr1" ><td class="td_one" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>26-08-22</td><td class="dz"><a href="./shuju-1442502.shtml" target="_blank" title="埃尔祖鲁姆体育VS加拉塔萨雷数据分析"><span class="dz-l ">埃尔祖鲁姆体育</span><em>0-<span class="ying">4</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title=""></td><td>0-<span class="ying">3</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+<tr class="tr2" ><td class="td_one" bgcolor="#44BF9A"><a href="https://liansai.500.com/zuqiu-19525/" target="_blank" title="球会友谊赛">球会友谊</a></td><td>26-07-18</td><td class="dz"><a href="./shuju-1446866.shtml" target="_blank" title="于姆拉尼耶体育VS加拉塔萨雷数据分析"><span class="dz-l ">于姆拉尼耶体育</span><em>1-<span class="ying">5</span></em><span class="dz-r zhu">加拉塔萨雷</span></a></td><td data-user-right="oddsshow" title=""></td><td>1-<span class="ying">2</span></td><td><span class="ying">胜</span></td><td data-user-right="oddsshow">-</td><td data-user-right="oddsshow"><span class="ying">大</span></td></tr>
+          </tbody></table>
+          <div class="bottom_info">
+  <p>
+    <span class="shuju-record-title"><strong>加拉塔萨雷</strong>近10场战绩</span>
+    <span class="shuju-record-win-rate">胜率 <strong>60%</strong></span>
+    <span class="shuju-record-totals">
+      <span class="shuju-record-counts">
+        <span class="ying">6 胜</span>
+        <span class="ping">2 平</span>
+        <span class="shu">2 负</span>
+      </span>
+      <span class="shuju-record-goals">
+        <span>进球 <b>26</b></span>
+        <span>失球 <b>16</b></span>
+        <span>净胜 <b>+10</b></span>
+      </span>
+    </span>
+  </p>
+  <div class="chart">
+    <table cellspacing="0" cellpadding="0" border="0" align="center">
+      <tbody><tr>
+        <td class="shuju-record-end shuju-record-near" valign="bottom" height="65">最近</td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/m_green.png" alt="平" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21" class="shuju-record-latest-win">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/m_green.png" alt="平" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/l_blue.png" alt="负" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                  <td valign="bottom" height="65" width="21">
+            <div><img src="/images/h_red.png" alt="胜" /></div>
+          </td>
+                <td class="shuju-record-end shuju-record-far" valign="bottom">最远</td>
+      </tr></tbody>
+    </table>
+  </div>
+</div>
+        </div>
+        </form>
+      </div>
+      <div class="clearb"> </div>
+    </div>
+
+  </div>
+  <!-- 未来赛事 -->
+    <div class="M_box integral shuju-team-pair" id="shuju-fixtures">
+    <div class="M_title">
+      <h4>未来赛事</h4>
+    </div>
+    <div class="M_sub_title">
+	    <div class="team_name">雅典AEK<span>[欧冠31]</span></div>
+	    <div class="team_name">加拉塔萨雷<span>[欧冠14]</span></div>
+    </div>
+    <div class="M_content">
+       	<div class="team_a">
+       	<table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+	<tr>
+		<th width="60" class="th_one">赛事</th>
+		<th width="80">比赛日期</th>
+		<th><p class="int_dz"><span class="dz-l">主队</span><span class="dz-r">客队</span></p></th>
+		<th width="120">相隔</th>
+	</tr>
+  <tr class="tr1"><td class="td_one matchname" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>2026-12-14</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/213/" target="_blank" title="雅典AEK">雅典AEK</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/87455/" target="_blank" title="沃洛斯NPS">沃洛斯NPS</a></p></td><td>5天</td></tr>
+<tr class="tr2"><td class="td_one matchname" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>2026-12-17</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/2163/" target="_blank" title="阿特罗米托斯">阿特罗米托斯</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/213/" target="_blank" title="雅典AEK">雅典AEK</a></p></td><td>8天</td></tr>
+<tr class="tr1"><td class="td_one matchname" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>2026-12-21</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/549/" target="_blank" title="阿里斯">阿里斯</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/213/" target="_blank" title="雅典AEK">雅典AEK</a></p></td><td>12天</td></tr>
+<tr class="tr2"><td class="td_one matchname" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>2026-12-24</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/616/" target="_blank" title="奥林匹亚科斯">奥林匹亚科斯</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/213/" target="_blank" title="雅典AEK">雅典AEK</a></p></td><td>15天</td></tr>
+<tr class="tr1"><td class="td_one matchname" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>2027-01-10</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/213/" target="_blank" title="雅典AEK">雅典AEK</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/2163/" target="_blank" title="阿特罗米托斯">阿特罗米托斯</a></p></td><td>32天</td></tr>
+<tr class="tr2"><td class="td_one matchname" bgcolor="#55C2EC"><a href="https://liansai.500.com/zuqiu-20048/" target="_blank" title="希腊超级联赛A">希腊超A</a></td><td>2027-01-17</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/213/" target="_blank" title="雅典AEK">雅典AEK</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/311/" target="_blank" title="科拉马塔">卡拉马塔</a></p></td><td>39天</td></tr>
+</tbody></table>
+		</div>
+		<div class="team_b">
+		<table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+	<tr>
+		<th width="60" class="th_one">赛事</th>
+		<th width="80">比赛日期</th>
+		<th><p class="int_dz"><span class="dz-l">主队</span><span class="dz-r">客队</span></p></th>
+		<th width="120">相隔</th>
+	</tr>
+  <tr class="tr1"><td class="td_one matchname" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>2026-12-13</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/6048/" target="_blank" title="伊尤斯堡">埃于普体育</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/896/" target="_blank" title="加拉塔萨雷">加拉塔萨雷</a></p></td><td>4天</td></tr>
+<tr class="tr2"><td class="td_one matchname" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>2026-12-20</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/896/" target="_blank" title="加拉塔萨雷">加拉塔萨雷</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/3744/" target="_blank" title="阿拉尼亚体育">阿拉尼亚体育</a></p></td><td>11天</td></tr>
+<tr class="tr1"><td class="td_one matchname" bgcolor="#FF3939"><a href="https://liansai.500.com/zuqiu-20390/" target="_blank" title="土耳其超级杯">土超杯</a></td><td>2027-01-05</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/896/" target="_blank" title="加拉塔萨雷">加拉塔萨雷</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/812/" target="_blank" title="1922科尼亚体育">科尼亚</a></p></td><td>27天</td></tr>
+<tr class="tr2"><td class="td_one matchname" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>2027-01-17</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/87275/" target="_blank" title="加济安泰普大都会">加济安泰普</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/896/" target="_blank" title="加拉塔萨雷">加拉塔萨雷</a></p></td><td>39天</td></tr>
+<tr class="tr1"><td class="td_one matchname" bgcolor="#F75000"><a href="https://liansai.500.com/zuqiu-19943/" target="_blank" title="欧洲联赛冠军杯">欧冠</a></td><td>2027-01-20</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/896/" target="_blank" title="加拉塔萨雷">加拉塔萨雷</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/801/" target="_blank" title="费耶诺德">费耶诺德</a></p></td><td>42天</td></tr>
+<tr class="tr2"><td class="td_one matchname" bgcolor="#F57070"><a href="https://liansai.500.com/zuqiu-20015/" target="_blank" title="土耳其超级联赛">土超</a></td><td>2027-01-24</td><td><p class="int_dz"><a class="dz-l" href="https://liansai.500.com/team/12445/" target="_blank" title="科鲁姆">乔鲁姆</a><em>VS</em><a class="dz-r" href="https://liansai.500.com/team/896/" target="_blank" title="加拉塔萨雷">加拉塔萨雷</a></p></td><td>46天</td></tr>
+</tbody></table>
+		</div>
+      <div class="clearb"> </div>
+    </div>
+  </div>
+
+  <!--平均数据分析-->
+	  <div class="M_box integral shuju-team-pair" id="shuju-averages">
+    <div class="M_title">
+      <h4>平均数据</h4>
+    </div>
+    <div class="M_sub_title">
+	    <div class="team_name">雅典AEK<span>[欧冠31]</span></div>
+	    <div class="team_name">加拉塔萨雷<span>[欧冠14]</span></div>
+    </div>
+    <div class="M_content">
+      <div class="team_a">
+                    <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table odds-table-plain">
+          <tbody><tr>
+            <th class="th_one">&nbsp;</th>
+            <th>总平均数</th>
+            <th>主场</th>
+            <th>客场</th>
+          </tr>
+          <tr class="tr1">
+            <td class="td_one">平均入球</td>
+		    <td>1.00球</td>
+		    <td>1.50球</td>
+		    <td>0.67球</td>
+          </tr>
+          <tr class="tr2">
+            <td class="td_one">平均失球</td>
+		    <td>2.40球</td>
+		    <td>1.50球</td>
+		    <td>3.00球</td>
+          </tr>
+        </tbody></table>      </div>
+      <div class="team_b">
+                    <table width="100%" cellspacing="0" cellpadding="0" border="0" class="pub_table odds-table-plain">
+          <tbody><tr>
+            <th class="th_one">&nbsp;</th>
+            <th>总平均数</th>
+            <th>主场</th>
+            <th>客场</th>
+          </tr>
+          <tr class="tr1">
+            <td class="td_one">平均入球</td>
+		    <td>1.80球</td>
+		    <td>1.33球</td>
+		    <td>2.50球</td>
+          </tr>
+          <tr class="tr2">
+            <td class="td_one">平均失球</td>
+		    <td>1.80球</td>
+		    <td>1.33球</td>
+		    <td>2.50球</td>
+          </tr>
+        </tbody></table>      </div>
+      <div class="clearb"> </div>
+      <table width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr align="center">
+            <td width="50%">
+              <div id="fchart_1">
+          <script type="text/javascript">
+var pie1 = new FlashObject('/images/flash/piefoot2.swf', 'pie1', '100%', '180', '8', '#FFFFFF');
+pie1.addParam('wmode', 'transparent');
+pie1.addVariable('sum', '3');
+pie1.addVariable('team1', '雅典AEK 欧冠 ');
+pie1.addVariable('total', '5');
+pie1.addVariable('txt1', '胜');
+pie1.addVariable('num1', '1');
+pie1.addVariable('color1', 'FF0000');
+pie1.addVariable('txt2', '平');
+pie1.addVariable('num2', '0');
+pie1.addVariable('color2', '006600');
+pie1.addVariable('txt3', '负');
+pie1.addVariable('num3', '4');
+pie1.addVariable('color3', '0000FF');
+pie1.addVariable('title1', '入：5');
+pie1.addVariable('title2', '失：12');
+pie1.write('fchart_1');	
+</script>
+        </div></td>
+            <td style="border-left:#D8D8D8 solid 1px;"><div id="fchart_0">
+          <script type="text/javascript">
+var pie1 = new FlashObject('/images/flash/piefoot2.swf', 'pie1', '100%', '180', '8', '#FFFFFF');
+pie1.addParam('wmode', 'transparent');
+pie1.addVariable('sum', '3');
+pie1.addVariable('team1', '加拉塔萨雷 欧冠 ');
+pie1.addVariable('total', '5');
+pie1.addVariable('txt1', '胜');
+pie1.addVariable('num1', '3');
+pie1.addVariable('color1', 'FF0000');
+pie1.addVariable('txt2', '平');
+pie1.addVariable('num2', '0');
+pie1.addVariable('color2', '006600');
+pie1.addVariable('txt3', '负');
+pie1.addVariable('num3', '2');
+pie1.addVariable('color3', '0000FF');
+pie1.addVariable('title1', '入：9');
+pie1.addVariable('title2', '失：9');
+pie1.write('fchart_0');	
+</script>
+        </div></td>
+          </tr>
+          <tr>
+            <td height="30" align="center" colspan="2">声明：以上部分资料来源于网上的公开信息，如有侵权，请联系本站。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+	  <!--预计阵容-->
+  <div class="M_box starting" id="shuju-lineup">
+    <div class="M_title">
+      <h4>雅典AEKVS加拉塔萨雷 预计阵容</h4>
+    </div>
+    <div class="M_content">
+      <div class="team_a">
+        
+	<div class="M_sub_title">
+      <div class="team_name">雅典AEK阵型:&nbsp;4-2-3-1</div>
+    </div>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+          <tr>
+            <th class="th_one">首发</th>
+            <th>替补</th>
+          </tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="469640">
+        <span class="td_sp3">90</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/469640.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="安布罗西尼·安东尼奥·卡瓦萨·萨尔瓦多">安布罗西尼·安东尼奥·卡瓦萨·萨尔瓦多</span>
+                        <span class="shuju-lineup-position">前锋</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="1007985">
+        <span class="td_sp3">41</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/1007985.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="马里奥斯·巴拉莫蒂斯">马里奥斯·巴拉莫蒂斯</span>
+                        <span class="shuju-lineup-position">守门员</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="34487">
+        <span class="td_sp3">20</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/34487.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="佩特罗斯·曼塔洛斯">佩特罗斯·曼塔洛斯</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="59021709">
+        <span class="td_sp3">57</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/59021709.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="斯皮罗斯·克里斯塔科普洛斯">斯皮罗斯·克里斯塔科普洛斯</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="16248">
+        <span class="td_sp3">8</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/16248.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="米亚特·加西诺维奇">米亚特·加西诺维奇</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="47965">
+        <span class="td_sp3">9</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/47965.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="卢卡·约维奇">卢卡·约维奇</span>
+                        <span class="shuju-lineup-position">前锋</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="553591">
+        <span class="td_sp3">17</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/553591.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="卡洛斯卡米斯">卡洛斯卡米斯</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="77554">
+        <span class="td_sp3">14</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/77554.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="洛夫罗·马耶尔">洛夫罗·马耶尔</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="41651">
+        <span class="td_sp3">6</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/41651.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="卡恩·凯里宁">卡恩·凯里宁</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="637058">
+        <span class="td_sp3">18</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/637058.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="拉兹万·马林">拉兹万·马林</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="388218">
+        <span class="td_sp3">27</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/388218.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="米兰·维塔利斯">米兰·维塔利斯</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="40876">
+        <span class="td_sp3">2</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/40876.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="哈罗尔德·穆科迪">哈罗尔德·穆科迪</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="11101">
+        <span class="td_sp3">22</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/11101.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="查拉兰波斯·利科吉安尼斯">查拉兰波斯·利科吉安尼斯</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="14049">
+        <span class="td_sp3">23</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/14049.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="若昂·马里奥">若昂·马里奥</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="584847">
+        <span class="td_sp3">5</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/584847.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="克里斯托斯·阿列克肖">克里斯托斯·阿列克肖</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="278773">
+        <span class="td_sp3">3</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/278773.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="斯达夫罗斯·皮里奥斯">斯达夫罗斯·皮里奥斯</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="12311">
+        <span class="td_sp3">21</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/12311.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="多马戈伊·维达">多马戈伊·维达</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="321118">
+        <span class="td_sp3">12</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/321118.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="拉扎罗斯·罗塔">拉扎罗斯·罗塔</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="540031">
+        <span class="td_sp3">15</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/540031.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="马丁·格奥尔基耶夫">马丁·格奥尔基耶夫</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="825133">
+        <span class="td_sp3">80</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/825133.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="哈基姆·萨哈博">哈基姆·萨哈博</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="28785">
+        <span class="td_sp3">91</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/28785.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="阿尔伯托·布里尼奥利">阿尔伯托·布里尼奥利</span>
+                        <span class="shuju-lineup-position">守门员</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="654124">
+        <span class="td_sp3">11</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/654124.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="阿布巴卡瑞·科伊塔">阿布巴卡瑞·科伊塔</span>
+                        <span class="shuju-lineup-position">前锋</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">&nbsp;</td><td>    <div class="shuju-lineup-player" data-player-id="51305">
+        <span class="td_sp3">7</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/51305.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="德雷克·库泰萨">德雷克·库泰萨</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+          <tr class="shuju-lineup-missing-title">
+            <th colspan="2">&#20260;&#20572;&#38453;&#23481;</th>
+          </tr>
+<tr class="shuju-lineup-missing"><td colspan="2" class="shuju-lineup-missing-merged shuju-lineup-missing-empty" style="--shuju-lineup-missing-rows: 1">&#26242;&#26080;&#20260;&#20572;&#20154;&#21592;</td></tr>
+</table>      </div>
+      <div class="team_b">
+      
+	<div class="M_sub_title">
+      <div class="team_name">加拉塔萨雷阵型:&nbsp;4-2-3-1</div>
+    </div>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table">
+          <tr>
+            <th class="th_one">首发</th>
+            <th>替补</th>
+          </tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="778789">
+        <span class="td_sp3">21</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/778789.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="德尼兹·居尔">德尼兹·居尔</span>
+                        <span class="shuju-lineup-position">前锋</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="378694">
+        <span class="td_sp3">18</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/378694.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="莱斯利·乌戈舒库">莱斯利·乌戈舒库</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="444430">
+        <span class="td_sp3">53</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/444430.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="巴勒什·伊尔马兹">巴勒什·伊尔马兹</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="35953">
+        <span class="td_sp3">10</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/35953.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="勒鲁瓦·萨内">勒鲁瓦·萨内</span>
+                        <span class="shuju-lineup-position">前锋</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="776718">
+        <span class="td_sp3">83</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/776718.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="阿列克谢·巴特拉科夫">阿列克谢·巴特拉科夫</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="633216">
+        <span class="td_sp3">7</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/633216.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="罗兰·绍洛伊">罗兰·绍洛伊</span>
+                        <span class="shuju-lineup-position">前锋</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="50160">
+        <span class="td_sp3">11</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/50160.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="尤努斯·阿克金">尤努斯·阿克金</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="1070830">
+        <span class="td_sp3">74</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/1070830.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="雷纳托·纳加">雷纳托·纳加</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="273698">
+        <span class="td_sp3">8</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/273698.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="加布里埃尔">加布里埃尔</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="36935">
+        <span class="td_sp3">99</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/36935.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="马里奥·勒米纳">马里奥·勒米纳</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="35552">
+        <span class="td_sp3">34</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/35552.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="卢卡斯·托雷拉">卢卡斯·托雷拉</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="317442">
+        <span class="td_sp3">88</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/317442.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="卡齐姆坎·卡拉塔斯">卡齐姆坎·卡拉塔斯</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="73729">
+        <span class="td_sp3">4</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/73729.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="伊斯梅尔·雅各布斯">伊斯梅尔·雅各布斯</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="10227">
+        <span class="td_sp3">19</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/10227.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="康古·康斯">康古·康斯</span>
+                        <span class="shuju-lineup-position">守门员</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="643267">
+        <span class="td_sp3">42</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/643267.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="阿卜杜勒卡里姆·巴尔达克彻">阿卜杜勒卡里姆·巴尔达克彻</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="21648">
+        <span class="td_sp3">20</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/21648.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="伊尔凯·京多安">伊尔凯·京多安</span>
+                        <span class="shuju-lineup-position">中场</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="58723">
+        <span class="td_sp3">6</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/58723.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="达温松·桑切斯">达温松·桑切斯</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="267086">
+        <span class="td_sp3">17</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/267086.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="埃伦·埃尔马勒">埃伦·埃尔马勒</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="267032">
+        <span class="td_sp3">90</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/267032.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="威尔弗里德·辛戈">威尔弗里德·辛戈</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td><td>    <div class="shuju-lineup-player" data-player-id="371277">
+        <span class="td_sp3">3</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/371277.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="埃尔·比齐亚布">埃尔·比齐亚布</span>
+                        <span class="shuju-lineup-position">后卫</span>
+                    </span>
+    </div>
+    </td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">    <div class="shuju-lineup-player" data-player-id="35513">
+        <span class="td_sp3">1</span>
+        <span class="shuju-lineup-avatar" aria-hidden="true">
+                        <img src="https://www.500cache.com//static/soccerdata/images/nm/playerinfo/avatar/35513.jpeg?!100.webp" width="32" height="32" loading="lazy" decoding="async" alt="" onerror="this.remove()">
+                    </span>
+        <span class="shuju-lineup-details">
+            <span class="shuju-lineup-name" title="乌乌尔詹·恰克尔">乌乌尔詹·恰克尔</span>
+                        <span class="shuju-lineup-position">守门员</span>
+                    </span>
+    </div>
+    </td><td>&nbsp;</td></tr>
+<tr class="shuju-lineup-starters"><td class="td_one">&nbsp;</td><td>&nbsp;</td></tr>
+          <tr class="shuju-lineup-missing-title">
+            <th colspan="2">&#20260;&#20572;&#38453;&#23481;</th>
+          </tr>
+<tr class="shuju-lineup-missing"><td colspan="2" class="shuju-lineup-missing-merged shuju-lineup-missing-empty" style="--shuju-lineup-missing-rows: 1">&#26242;&#26080;&#20260;&#20572;&#20154;&#21592;</td></tr>
+</table>      </div>
+      <div class="clearb"> </div>
+    </div>
+  </div>
+  <!-- 心水推荐  -->
+  <div class="M_box recommend" id="shuju-recommend">
+    <div class="M_title">
+      <h4>心水推荐</h4>
+    </div>
+        <div class="M_sub_title">欧冠</div>
+    <div class="M_content">
+      <table width="100%" border="0" cellspacing="0" cellpadding="0" class="pub_table shuju-recommend-table">
+        <tr>
+          <th scope="col">球队</th>
+          <th scope="col">近况走势</th>
+          <th scope="col">盘路赢输</th>
+        </tr>
+        <tr>
+          <td class="td_one">&nbsp;雅典AEK (主)</td>
+          <td><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="L">L</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="L">L</span></td>
+          <td><span class="shuju-result-badge" data-result="L">L</span><span class="shuju-result-badge shuju-result-half" data-result="W">1/W</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="L">L</span><span class="shuju-result-badge" data-result="L">L</span><span class="shuju-result-badge" data-result="W">W</span></td>
+        </tr>
+        <tr>
+          <td class="td_one">&nbsp;加拉塔萨雷</td>
+          <td><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="D">D</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="W">W</span></td>
+          <td><span class="shuju-result-badge shuju-result-half" data-result="L">1/L</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="W">W</span><span class="shuju-result-badge" data-result="L">L</span><span class="shuju-result-badge shuju-result-half" data-result="L">1/L</span><span class="shuju-result-badge" data-result="W">W</span></td>
+        </tr>
+        <tr>
+          <td colspan="3" class="td_one td_center shuju-recommend-pick">推介 - <font color="6666FF">加拉塔萨雷 贏</font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;对赛成绩 - 雅典AEK 0胜0和0负 </td>
+        </tr>
+        <tr>
+          <td colspan="3" class="td_one td_no4">　　AEK雅典自联赛阶段首轮击败林茨后，近4仗欧冠联悉数落败，本轮面对携欧冠联三连胜来袭的加拉塔沙雷，AEK雅典主场沦陷在即。</td>
+        </tr>
+        <tr>
+          <td colspan="3" class="td_one td_center shuju-recommend-legend">( <span class="eng ying">W</span>=<span class="ying">胜</span>、<span class="eng ping">D</span>=<span class="ping">和</span>、<span class="eng shu">L</span>=<span class="shu">负</span> )</td>
+        </tr>
+      </table>
+    </div>
+      </div>
+  <div class="odds_msg"> 提醒：以上资料数据仅供浏览、投注参考之用。并不作为最终投注依据。 </div>
+</div>
+</div>
+
+<input type="hidden" name="id" id="id" value="1479869" />
+<input type="hidden" name="hash" id="hash" value="07e79f3" />
+<input type="hidden" name="matchid" id="matchid" value="101" />
+<script type="text/javascript" src="https://www.500cache.com/odds/js/fenxi1.js?v=201708"></script>
+<script type="text/javascript">
+//跳到旧版
+$('#old_pages').click(function(){
+	var date = new Date();
+	date.setTime(date.getTime()+86400*365);
+	document.cookie ="is_view_old_version=1;path=/;expires="+date.toGMTString();
+});
+(function(config){
+	if (!config) {
+		config = {};
+	}
+	window.OddsConfig = {
+		get: function(key) {
+			key = key.split('.');
+			return this.map(key)[key[key.length-1]];
+		},
+		set: function(key, value) {
+			key = key.split('.');
+			this.map(key)[key[key.length-1]] = value;
+			richStorage.set('oddsconfig', config);
+		},
+		map: function(key, temp) {
+			temp = config;
+			for (i=0; i<key.length-1; i++) {
+				if (temp[key[i]] === undefined) {
+					temp[key[i]] = {};
+				}
+				temp = temp[key[i]];
+			}
+			return temp;
+		},
+		init: function(){
+			var i, t, defaults = [
+			      				['match.status',  '.+'], // 状态
+			      				['match.leagues', []],   // 联赛
+			      				['match.shows',   null], // 显示
+			      				['match.hides',   null]  // 隐藏
+					];
+			for (i=0; i<defaults.length; i++) {
+				this.set.apply(this, defaults[i]);
+			}
+		}
+	};
+	OddsConfig.init();
+	
+})(richStorage.get('oddsconfig'));
+
+ </script>
+	<div id="uma"><script>setTimeout(function(){ },3000)</script></div>
+
+<link rel="stylesheet" href="//www.500cache.com/public/css/footer.css?v=20181019">
+<!--百度联盟广告start
+<div class="section clearfix" style="text-align:center;margin-top: 5px;margin-bottom: 5px;">
+	<div class="" id="pc_ad_hf"></div>
+</div>
+<div style="position:fixed;bottom:0;right:0;z-index:1000; background-color:#ffffff; border:6px solid #fff;box-shadow: 0 0px 5px rgba(0,0,0,.1);-webkit-box-shadow: 0 0px 5px rgba(0,0,0,.1); cursor:pointer;">
+	<div class="" id="pc_ad_cc"></div>
+</div>
+百度联盟广告end-->
+<div class="footer">
+  <div class="recommend-desc" style="text-align:center;padding:10px 0; color:#ef5b51">500网仅提供数据和内容，网站推荐内容均为国家体彩中心、福彩中心发行的彩种和玩法，无任何购彩功能</div>
+  <div class="f-link">
+    <a title="用户注册" target="_blank" href="//passport.500.com/user/" rel="nofollow">用户注册</a> | <a title="友情链接" target="_blank" href="//www.500.com/link.shtml">友情链接</a>
+  </div>
+  <div class="copy_new">
+    <p><a href="https://www.500cache.com/public/images/icp/bg-icp.jpg" target="_blank" rel="nofollow">增值电信业务经营许可证粤B2-20231405</a>&#160;&#160;&#160;&#160;&#160;&#160;<a href="https://beian.miit.gov.cn/" target="_blank"
+        rel="nofollow">粤ICP备11007122号</a>&#160;&#160;&#160;&#160;&#160;&#160;
+      <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030702000009"><img
+          src="//www.500cache.com/news/images/dxt/ghs.png" width="20" height="20">粤公网安备
+        44030702000009号</a>&#160;&#160;&#160;&#160;&#160;&#160;
+      &#169;2001-2023&#160;&#160;500网&#160;&#160;版权所有&#160;&#160;&#160;&#160;&#160;&#160;<span style="display: none;">客服热线：4000-500-353</span>
+    </p>
+
+    <p class="security">
+      <a href="https://seal.qualys.com/sealserv/info/?i=8daaed52-427d-474e-bc07-9c83a8a53188" title="qualys secure"
+        target="_blank" class="security07" rel="nofollow"></a><a target="_blank"
+        href="https://www.500.com/about/wangan/index.htm" title="公共信息网络安全监察" class="security04"
+        rel="nofollow">公共信息网<br />络安全监察</a><a title="网上交易保障中心" href="http://www.315online.com.cn/member/315120077.html"
+        target="_blank" class="security03" rel="nofollow">网上交易<br />保障中心</a><a title="工商网监电子标识"
+        href="https://szcert.ebs.org.cn/ec1c33b3-f78d-483e-988c-f41abb93058a" target="_blank" class="security09"
+        rel="nofollow">工商网监<br>电子标识</a><a title="中国信用企业"
+        href="http://shuidi.cn/shuidi/company-license-aaa?digest=a9978bd9bd441ba35753a48614abfa51" target="_blank"
+        class="security05" rel="nofollow"></a><a key="5577ecb1efbfb03ac5bfa753" logo_size="124x47" logo_type="business"
+        href="https://v.yunaq.com/certificate?domain=www.500.com&from=label&code=90030" title="安全联盟标识" target="_blank"
+        class="security10" rel="nofollow"></a><a title="可信网站身份验证" href="https://www.500.com/about/knet.html"
+        target="_blank" class="security08" rel="nofollow"></a><a id='___szfw_logo___'
+        href='https://search.szfw.org/cert/l/CX20150210006686006756' target='_blank' class="szfw_logo"></a>
+      <script
+        type='text/javascript'>(function () { document.getElementById('___szfw_logo___').oncontextmenu = function () { return false; } })();</script>
+      <a title="广东省文化厅备案资质"
+        href="http://sq.ccm.gov.cn/ccnt/sczr/service/business/emark/toDetail/9EF18B0460C04F1385E18D9E23013B4D"
+        target="_blank" class="security12" rel="nofollow">广东省文化厅<br>备案资质</a><a target="_blank"
+        href="http://gdga.gd.gov.cn/" title="广东网络警察举报平台" class="security01" rel="nofollow">广东<br />网警</a><a
+        title="深圳网络警察举报平台" href="http://ga.sz.gov.cn/" target="_blank" class="security06 last"
+        rel="nofollow">深圳<br />网警</a>
+    </p>
+  </div>
+</div>
+<div class="footer-keywords">
+  <div class="footer-keywords-wrap">
+    <ul class="footer-keywords-list" id="footer-keywords-list">
+      <li><span>热点导读：</span><a href="//zx.500.com/zc/" title="足彩" target="_blank">足彩</a><a href="//zx.500.com/szpl/"
+          title="数字排列" target="_blank">数字排列</a><a href="//trade.500.com/dlt/" title="体彩大乐透" target="_blank">体彩大乐透</a><a
+          href="//trade.500.com/pls/" title="排列3" target="_blank">排列3</a><a href="//trade.500.com/plw/" title="排列5"
+          target="_blank">排列5</a><a href="//trade.500.com/sfc/" title="胜负彩" target="_blank">胜负彩</a><a
+          href="//trade.500.com/jczq/?playid=269&g=2" title="竞彩" target="_blank">竞彩</a><a
+          href="//trade.500.com/jclq/?playid=275&g=2" title="篮彩" target="_blank">篮彩</a><a href="//zx.500.com/sd/"
+          title="福彩3d" target="_blank">福彩3d</a><a href="//zx.500.com/dlt/" title="大乐透" target="_blank">大乐透</a><a
+          href="//zx.500.com/zqdc/" title="北京单场" target="_blank">北京单场</a><a href="//zx.500.com/jczq/" title="竞彩足球"
+          target="_blank">竞彩足球</a><a href="//zx.500.com/" title="彩票预测" target="_blank">彩票预测</a><a
+          href="//zx.500.com/jclq/" title="竞彩篮球" target="_blank">竞彩篮球</a><a href="//zx.500.com/ssq/" title="双色球"
+          target="_blank">双色球</a></li>
+      <li><span>彩种信息：</span><a href="//datachart.500.com/pls/" title="排列3走势图" target="_blank">排列3走势图</a><a
+          href="//datachart.500.com/plw/" title="排列5走势图" target="_blank">排列5走势图</a><a href="//kaijiang.500.com/sd.shtml"
+          title="3d开奖结果" target="_blank">3d开奖结果</a><a href="//kaijiang.500.com/dlt.shtml" title="大乐透开奖结果"
+          target="_blank">大乐透开奖结果</a><a href="//datachart.500.com/dlt/" title="大乐透走势图" target="_blank">大乐透走势图</a><a
+          href="//datachart.500.com/qxc/" title="七星彩走势图" target="_blank">七星彩走势图</a><a
+          href="//kaijiang.500.com/qxc.shtml" title="七星彩开奖结果" target="_blank">七星彩开奖结果</a><a
+          href="//datachart.500.com/sd/" title="3d走势图" target="_blank">3d走势图</a><a href="//kaijiang.500.com/pls.shtml"
+          title="排列3开奖结果" target="_blank">排列3开奖结果</a><a href="//datachart.500.com/ssq/" title="双色球走势图"
+          target="_blank">双色球走势图</a><a href="//kaijiang.500.com/plw.shtml" title="排列5开奖结果" target="_blank">排列5开奖结果</a><a
+          href="//kaijiang.500.com/ssq.shtml" title="双色球开奖结果" target="_blank">双色球开奖结果</a></li>
+      <li><span>赛事比分：</span><a href="//trade.500.com/jqc/" title="四场进球" target="_blank">四场进球</a><a
+          href="//live.500.com/jczq.php" title="竞彩足球比分直播" target="_blank">竞彩足球比分直播</a><a href="//live.500.com/lq.php"
+          title="竞彩篮球比分直播" target="_blank">竞彩篮球比分直播</a><a href="//liansai.500.com/" title="联赛资料"
+          target="_blank">联赛资料</a><a href="//trade.500.com/jczq/?playid=272&g=2" title="竞彩足球半全场"
+          target="_blank">竞彩足球半全场</a><a href="//trade.500.com/rj/" title="任选九场" target="_blank">任选九场</a><a
+          href="//trade.500.com/jclq/index.php?playid=313&g=2" title="竞彩篮球混合过关" target="_blank">竞彩篮球混合过关</a><a
+          href="//trade.500.com/jclq/index.php?playid=275" title="竞彩篮球让分胜负" target="_blank">竞彩篮球让分胜负</a><a
+          href="//trade.500.com/bqc/" title="六场半全场" target="_blank">六场半全场</a><a href="//trade.500.com/jczq/?playid=312&g=2" title="竞彩足球混合过关"
+          target="_blank">竞彩足球混合过关</a><a href="//liansai.500.com/lq/" title="篮球比赛" target="_blank">篮球比赛</a></li>
+    </ul>
+    <a href="javascript:;" data-fold="1" class="btn-keywords" id="footer-btn-keywords">+ 更多</a>
+  </div>
+</div>
+<script>
+  (function () {
+    var elemKeywords = document.getElementById('footer-btn-keywords');
+    var elemKeywordsList = document.getElementById('footer-keywords-list');
+    elemKeywords.onclick = function () {
+      if (this.getAttribute("data-fold") == 1) {
+        this.innerHTML = "- 收起"
+        this.setAttribute("data-fold", 0);
+        elemKeywordsList.style.height = "60px";
+        return;
+      }
+      this.innerHTML = "+ 更多"
+      this.setAttribute("data-fold", 1);
+      elemKeywordsList.style.height = "20px";
+    };
+
+    //500star域名替换
+    var hostUrl = window.location.host
+    if (hostUrl.indexOf('500star') > -1) {
+      var allHtml = $('body')[0].innerHTML;
+      allHtml = allHtml.replace(/500\.com/g, '500star.com')
+      $('body')[0].innerHTML = allHtml
+    }
+
+  }());
+
+
+
+</script>
+<!-- Baidu Button BEGIN -->
+<script type="text/javascript" id="bdshare_js" data="type=tools&uid=6678073"></script>
+<script type="text/javascript" id="bdshell_js"></script>
+<script type="text/javascript">
+  var https = 'https:' == document.location.protocol;
+  if (!https) {
+    document.getElementById("bdshell_js").src = "http://bdimg.share.baidu.com/static/js/shell_v2.js?cdnversion=" + Math.ceil(new Date() / 3600000)
+  }
+</script>
+<!-- Baidu Button END -->
+
+<script charset="utf-8" src="//www.500cache.com/public/js/pcad/ylh/ylh-pc-ad-sdk.v1.31.31.js"></script>
+
+<!-- 静态文件读变量清缓存 BEGIN -->
+<script>
+  // www.500cache.com站点版本号
+  document.write('<script src="//www.500cache.com/versionnumber/staticversion.js?v=' + new Date().getTime() + '"><\/script>');
+</script>
+<script>
+  (function() {
+      // 引用静态文件方法（此方法并不是固定的，可以根据具体项目，按需修改）
+      function insertStaticFile(type, src, callback) {
+          var verTxt = new Date().getTime();
+          if (src && src.indexOf('www.500cache.com') > -1 && window && window.WWW500CACHE_STATIC_VERSION) {
+              verTxt = window.WWW500CACHE_STATIC_VERSION;
+          }
+          if (src && src.indexOf('trade.500cache.com') > -1 && window && window.TRADE500CACHE_STATIC_VERSION) {
+              verTxt = window.TRADE500CACHE_STATIC_VERSION;
+          }
+          if (src && src.indexOf('www.500cache.com') === -1 && src.indexOf('trade.500cache.com') === -1) {
+              verTxt = 'default';
+          }
+          var head = document.getElementsByTagName('head').item(0);
+          var srcUrl = src + '?v=' + verTxt;
+          if (type === 'js' || type === 'js-gbk' || type === 'js-utf8') {
+              var script_dom = document.createElement('script');
+              script_dom.language = 'javascript';
+              script_dom.type = 'text/javascript';
+              script_dom.async = false;
+              if (type === 'js-gbk') {
+                  script_dom.charset = 'gbk';
+              }
+              if (type === 'js-utf8') {
+                  script_dom.charset = 'UTF-8';
+              }
+              script_dom.src = srcUrl;
+              script_dom.addEventListener("load", function() {
+                callback && callback();
+              }, false);
+              head.appendChild(script_dom);
+          }
+          if (type === 'css') {
+              var link = document.createElement('link');
+              link.type = 'text/css';
+              link.rel = 'stylesheet';
+              link.href = srcUrl;
+              head.appendChild(link);
+          }
+      };
+
+      // 引入js
+      insertStaticFile('js-utf8', '//www.500cache.com/esun-utils/index.umd.js', function() {
+        window['EsunUtils'] && window['EsunUtils'].jumpTo500Home(['https://zx.500.com/zhuanti/n_yyjc/', 'https://www.500.com/index2.shtml?2&ivk_sa=1024320u']);
+      });
+      insertStaticFile('js-utf8', '//www.500cache.com/operation/dist/js/operation.min.js');
+      insertStaticFile('js-utf8', '//www.500cache.com/public/js/public/pcTouchDownload500app.js');
+      insertStaticFile('js-utf8', '//www.500cache.com/public/js/pcad/ylh/index.js');
+      insertStaticFile('css', '//www.500cache.com/public/js/pcad/ylh/index.css');
+      insertStaticFile('js-utf8', '//www.500cache.com/public/js/whiteusercontent/index.js');
+  })()
+</script>
+<!-- 静态文件读变量清缓存 END -->
+<!-- 用户战绩调整 begin -->
+<span class="fu_icon_layer record_tips">
+    <span style="left: 6px;" class="fu_icon_top"></span>
+    <span style="width: auto;" class="fu_icon_con new_record"></span>
+</span>
+<!-- 用户战绩调整 end-->
+<script type="text/javascript" src="//www.500cache.com/public/js/stats.js?v=123"></script><!-- 底部链接 -->
+</body>
+</html>

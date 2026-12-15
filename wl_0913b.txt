@@ -1,0 +1,1190 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<meta name="mobile-agent" content="format=html5; https://live.m.500.com/home/zq/jczq/2026-09-13">
+<meta name="applicable-device" content="pc">
+<title>260913足球比分直播-500彩票网</title>
+<meta name="Keywords" content="260913足球比分直播" />
+<meta name="Description" content="看2026年09月13日足球比分直播，上500彩票网！免费提供最快、最全、最准的比分2026年09月13日直播，中超、英超、欧冠、世界杯等热门赛事比分数据应有尽有！更有比分预测、战绩统计等服务助你赢大奖！" />
+<link rel="canonical" href="https://live.500.com/"/>
+<style type="text/css">
+html.live-revamp-pending { background: #f5f7fa; }
+html.live-revamp-pending body.live-revamp { opacity: 0 !important; pointer-events: none !important; }
+</style>
+<script type="text/javascript">
+(function (window, document) {
+  if (window.LiveRevampBoot) { return; }
+  var root = document.documentElement;
+  var timer;
+  root.className += (root.className ? ' ' : '') + 'live-revamp-pending';
+  var boot = window.LiveRevampBoot = {
+    ready: false,
+    finish: function () {
+      if (boot.ready) { return; }
+      boot.ready = true;
+      window.clearTimeout(timer);
+      root.className = root.className.replace(/(?:^|\s)live-revamp-pending(?=\s|$)/g, '');
+    }
+  };
+  // No fixed delay on the normal path. Recover if initialization fails to finish.
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!boot.ready) { timer = window.setTimeout(boot.finish, 1500); }
+  }, false);
+  window.addEventListener('error', function (event) {
+    if (/\/live_revamp\.js(?:[?#]|$)/.test(event.filename || '')) { boot.finish(); }
+  }, false);
+}(window, document));
+</script>
+<link href="https://www.500cache.com/live/css/live_revamp_base.css?v=202612081819" rel="stylesheet" type="text/css" />
+<link href="https://www.500cache.com/live/css/live_revamp.css?v=202612081819" rel="stylesheet" type="text/css" />
+<script type="text/javascript" charset="utf-8" defer="defer" src="https://www.500cache.com/live/js/live_revamp.js?v=202612081819" onerror="if (window.LiveRevampBoot) { window.LiveRevampBoot.finish(); }"></script>
+</head>
+<body class="live-revamp live-revamp-index">
+<script type="text/javascript">
+var pagestarttime=+new Date();
+var _configs = _configs || {};
+_configs.public_js = "https://www.500cache.com/public/js";
+_configs.base_cache = _configs.public_js.replace(/\/public\/js/, "");
+</script>
+    <script type="text/javascript" src="https://www.500cache.com/public/js/public/core_jq.js"></script>
+    <link href="//www.500cache.com/public/css/top_v2.css?v=2023-2-13" rel="stylesheet" type="text/css" />
+<div id="top_nav" class="topbar">
+  <div class="div_m">
+    <ul class="person_part">
+      <li class="tips_li first phone_li">
+        <a href="//www.500.com/wap/" target="_blank" title="500彩票网手机平台" class="tips_hd hometc" aria-haspopup="true"
+          onclick="stat4home('20130514','top_sj')" rel="nofollow"><span class="topbar_icon icon_phone"></span>手机版<s
+            class="arrow"></s></a>
+        <div class="tips_bd">
+          <div class="phone_tips_right">
+            <p class="p_tit">扫描二维码下载</p>
+            <p class="p_explain">使用手机二维码软件扫描下方二维码即可下载。</p>
+            <p class="tc"><span class="topbar_icon icon_code"></span></p>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <ul class="person_part" id="lbefore" style="float: right;">
+      <li class="login-btn">
+        <a href="//passport.500.com/user/login/" onclick="stat4home('08071001','top_dl')" id="loginbtn_new"
+          class="login-link" rel="nofollow">登录/注册</a>
+      </li>
+    </ul>
+    <ul class="person_part" id="lafter" style="display:none;float:right;">
+      <li>欢迎您</li>
+      <li class="tips_li account_li" id="account_li_tag">
+        <span class="tips_hd" id="loginname_content"><a target="_blank" id="loginnamelink" aria-haspopup="true"
+            onclick="stat4home('20130516','top_yhm')"></a></span>
+        <div class="tips_bd">
+          <ul style="height:110px">
+            <li>余额：<span class="money" id="yemoney"></span></li>
+            <li class="hb"><a href="javascript:;" class="hide_balance">隐藏</a>红包：<span class="money" id="hbmoney"></span>
+            </li>
+            <li class="lineh_30">我的成长&#160;<a href="//vip.500.com" target="_blank" class="vipdengji_con" id="vip_grade"
+                title="前往会员中心" rel="nofollow"><span style="" class="vipdengji_v"></span><span
+                  class="vipdengji_text"></span></a></li>
+            <li class="lineh_30">我的安全&#160;<a
+                href="//trade.500.com/useraccount/default.php?url=//passport.500.com/useraccount/user/safe.php"
+                title="前往安全首页" target="_blank" class="vipdengji_con" id="safe_odds" rel="nofollow"><span
+                  class="vipdengji_v"></span><span class="vipdengji_text"></span></a></li>
+          </ul>
+          <a href="javascript:;" class="show_balance">显示余额</a>
+          <div class="my_account"><a href="javascript:;" class="btn_blue_l btn_blue_l_h18 login_out"
+              onclick="stat4home('20130521','top_tc')" rel="nofollow" id="logouta">退出</a><a target="_blank"
+              id="loginuserurl" rel="nofollow" onclick="stat4home('20130520','top_wdzh')">个人中心>></a></div>
+        </div>
+      </li>
+      <li class="tips_li info_li" id="topmsg" style="display:none;">
+        <a href="//trade.500.com/pages/trade/?strurl=//passport.500.com/pages/useraccount/usermsg/index.php"
+          target="_blank" rel="nofollow" class="tips_hd" onclick="stat4home('20130523','top_zlx')">消息<span
+            class="icon_num" data-key="all"></span><s class="arrow"></s></a>
+        <div class="tips_bd">
+          <ul>
+            <li><a
+                href="//trade.500.com/useraccount/default.php?url=https://passport.500.com/useraccount/usermsg/index.php?type=1"
+                target="_blank" rel="nofollow">提醒<span data-key="warning"></span></a></li>
+            <li><a
+                href="//trade.500.com/useraccount/default.php?url=https://passport.500.com/useraccount/usermsg/index.php?type=2"
+                target="_blank" rel="nofollow">活动优惠<span data-key="huodong"></span></a></li>
+            <li><a
+                href="//trade.500.com/useraccount/default.php?url=https://passport.500.com/useraccount/usermsg/index.php?type=3"
+                target="_blank" rel="nofollow">系统通知<span data-key="system"></span></a></li>
+          </ul>
+          <a href="javascript:;" class="info_know" id="msg_btn_i_know" rel="nofollow">我知道了</a>
+        </div>
+      </li>
+    </ul>
+    <ul class="site_link">
+      <li><a href="//www.500.com/" target="_blank" onclick="stat4home('20130524','top_sy')" title="500彩票网首页"
+          id="hometc">首页</a><s class="vertical_line"></s></li>
+      <li><a href="//zx.500.com/" target="_blank" onclick="stat4home('20130526','top_zx')" title="彩票资讯">资讯</a><s
+          class="vertical_line"></s></li>
+    </ul>
+  </div>
+</div>
+<script type="text/javascript" charset="gbk"
+  src="//www.500cache.com/public/js/public/top_v2_fortemp.js?v=20201127002"></script>
+
+
+<!--登录弹出层-->
+<div class="new_tips_box" id="loginform" style="display:none;">
+    <div class="tips_title">
+        <h2 class="tips_title_text">用户登录</h2>
+        <a href="javascript:void(0)" class="tips_close" id="flclose">关闭</a>
+    </div>
+    <div class="tips_content">
+        <form class="tips_form" method="post" action="" target="loginIframe" id="toploginform">
+            <div class="dl_tips" id="loginerrdiv" style="display:none;"><b class="dl_err"></b><span id="loginerrmsg"></span></div>
+            <table cellspacing="0" cellpadding="0" border="0" width="100%" id="loginformtable">
+                <tr>
+                    <td width="58">用户名：</td>
+                    <td width="205"><input type="text" class="tips_txt" id="lu" name="u" placeholder="用户名/手机号码" /></td>
+                    <td><a href="https://passport.500.com/user/" rel="nofollow" target="_blank" tabindex="-1" onClick="stat4home('08071101','dlc_mfzc')" class="font_size12 gray">免费注册</a><a class="icon-gift" href="//huodong.500.com/2018/newregisterforredpack/index.shtml" target="_blank"></a></td>
+                </tr>
+                <tr>
+                    <td>密&nbsp;&nbsp;码：</td>
+                    <td><input class="tips_txt" type="password" id="lp" name="p"/></td>
+                    <td><a class="font_size12 gray" href="https://passport.500.com/user/getpwd.php" rel="nofollow" target="_blank" tabindex="-1">忘记密码</a></td>
+                </tr>
+                <tr>
+                    <td>验证码：</td>
+                    <td colspan="2"><input class="tips_yzm" type="text" id="yzmtext" name="c" style="ime-mode:disabled;" /><span class="tips_yzm_notice" id="yzm_tips"><span></span></span><img alt="验证码" id="yzmimg" height="25px" class="yzm_img" /><a href="javascript:void(0)" id="login_yzm_refresh" class="font_size12 yzm_btn">换一张</a></td>
+                </tr>
+                <tr>
+                    <td>
+                    	<input name="r" type="hidden" value="1" />
+	                    <input type="hidden" name="t" value="4" />
+	                    <input name="pwdlevel" id="pwdlevel" type="hidden" value="" />
+	                    <input name="rw" type="hidden" value="/public/login.php?callback=parent.loginafter" />
+                    </td>
+                    <td colspan="2"><a class="btn_orange" href="javascript:void(0)" id="floginbtn">登录</a> &nbsp; <a class="font_size12 gray" href="http://help.500.com/h_wzhaq/20130403_327335.shtml" style="color:gray;position:absolute;display:inline-block;line-height:30px;" target="_blank">如何开启手机号登录？</a></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+	<iframe src="" name="loginIframe" id="loginIframe" style="display:none;"></iframe>
+</div>
+<!-- Football header: adapted from www.500.com/inc/header2026.shtml. -->
+<div class="header2026">
+    <div class="h2026-top-bg"></div>
+    <div class="h2026-sub-bg"></div>
+    <div class="h2026-inner">
+        <a class="h2026-logo" href="//www.500.com" title="500彩票网">500彩票网</a>
+        <a class="h2026-top-home" href="//www.500.com/" title="500彩票网首页">首页</a>
+        <div class="h2026-news-group">
+        <a class="h2026-top-news" href="//zx.500.com/" target="_blank" title="彩票资讯">彩票资讯</a>
+        <div class="h2026-news-popover">
+            <div class="h2026-pop-title h2026-pop-title-jc">竞技彩</div>
+            <div class="h2026-pop-title h2026-pop-title-sz">数字彩</div>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-1" href="//zx.500.com/zc/" target="_blank" title="胜负彩"><img src="//www.500cache.com/public/images/icon_set/lottery_type/zc.png" alt=""><span>胜负彩</span></a>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-2" href="//zx.500.com/zqdc/" target="_blank" title="足球单场"><img src="//www.500cache.com/public/images/icon_set/lottery_type/bjdc.png" alt=""><span>足球单场</span></a>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-3" href="//zx.500.com/jczq/" target="_blank" title="竞彩足球"><img src="//www.500cache.com/public/images/icon_set/lottery_type/jz.png" alt=""><span>竞彩足球</span></a>
+            <a class="h2026-pop-item h2026-pop-left h2026-pop-row-4" href="//zx.500.com/jclq/" target="_blank" title="竞彩篮球"><img src="//www.500cache.com/public/images/icon_set/lottery_type/jl.png" alt=""><span>竞彩篮球</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-1" href="//zx.500.com/ssq/" target="_blank" title="双色球"><img src="//www.500cache.com/public/images/icon_set/lottery_type/ssq.png" alt=""><span>双色球</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-2" href="//zx.500.com/dlt/" target="_blank" title="大乐透"><img src="//www.500cache.com/public/images/icon_set/lottery_type/dlt.png" alt=""><span>大乐透</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-3" href="//zx.500.com/sd/" target="_blank" title="福彩3D"><img src="//www.500cache.com/public/images/icon_set/lottery_type/sd.png" alt=""><span>福彩3D</span></a>
+            <a class="h2026-pop-item h2026-pop-right h2026-pop-row-4" href="//zx.500.com/szpl/" target="_blank" title="数字排列"><img src="//www.500cache.com/public/images/icon_set/lottery_type/pls.png" alt=""><span>数字排列</span></a>
+        </div>
+        </div>
+        <a class="h2026-top-mobile" href="//www.500.com/wap/index.php" target="_blank" title="手机下载">手机下载</a>
+        <a class="h2026-gift" href="//passport.500.com/user/login/" target="_blank" rel="nofollow" title="送1388新人礼包">送1388新人礼包</a>
+        <div class="h2026-subnav">
+            <a class="h2026-nav-1" href="//kaijiang.500.com/" target="_blank" title="全国开奖">全国开奖</a>
+            <a class="h2026-nav-2" href="//zx.500.com/gongju/" target="_blank" title="智能大数据">智能大数据</a>
+            <a class="h2026-nav-3" href="//www.sanyol.cn/?extendchannel=10002" target="_blank" title="专家推荐">专家推荐</a>
+            <a class="h2026-nav-4" href="//datachart.500.com/" target="_blank" title="数据图表">数据图表</a>
+            <a class="h2026-nav-5" href="//live.500.com/" target="_blank" title="足球直播">足球直播</a>
+            <a class="h2026-nav-6" href="//live.500.com/lq.php" target="_blank" title="篮球直播">篮球直播</a>
+            <a class="h2026-nav-8" href="//liansai.500.com/" target="_blank" title="足球资料">足球资料</a>
+            <a class="h2026-nav-9" href="//liansai.500.com/lq/" target="_blank" title="篮球资料">篮球资料</a>
+            <a class="h2026-nav-10" href="//zx.500.com/?channel=pc_index" target="_blank" title="彩票资讯">彩票资讯</a>
+            <a class="h2026-nav-help" href="http://help.500.com/" target="_blank" title="帮助中心">帮助中心</a>
+            <a class="h2026-nav-11" href="//www.500.com/wap/index.php" target="_blank" title="APP下载">APP下载</a>
+        </div>
+    </div>
+</div>
+<div id="bd">
+<div class="wrap"  >
+    <div class="bf_nav">
+    <ul class="tab" id="menu_ul">
+      <li><a title="足球比分完整版" href="/2h1.php">完整版</a></li>
+      <li><a title="单场即时比分" href="/zqdc.php">单场比分</a></li>
+      <li><a title="竞彩足球比分" href="/">竞彩比分</a></li>
+      <li><a title="足彩比分" href="/zucai.php">足彩比分</a></li>
+      <li><a title="完场即时比分" href="/wanchang.php">完场比分</a></li>
+      <li><a title="未来赛事" href="/weekfixture.php">未来赛事</a></li>
+    </ul>
+<script type="text/javascript">
+(function(a,b,c,d,e,i){
+	for (i=0; i<c.length; i++) {
+		if ((new RegExp('/'+c[i]+'\\.(php|shtml)$')).test(a)) {
+			d = i;
+			e = a.match(/\/(\w+)\.(?:php|shtml)$/)[1];
+			break;
+		}
+	}
+	b[d].className = 'cur';
+	window.live_type = e;
+})( location.pathname,
+	document.getElementById('menu_ul').getElementsByTagName('LI'),
+	['2h1','zqdc','index','(zucai|6chang|4chang)','wanchang','weekfixture'],
+	2, 'index'
+);
+</script>
+    <div class="r">
+      <label for="check_voice"><input type="checkbox" id="check_voice" checked="checked" />进球声</label>&nbsp;
+      <label for="check_win"><input type="checkbox" id="check_win" checked="checked" />进球弹窗</label>&nbsp;
+      <label for="ck_y_1"><input type="radio" name="check_lang" id="ck_y_1" value="0" checked="checked" />国语</label>&nbsp;
+      <label for="ck_y_2"><input type="radio" name="check_lang" id="ck_y_2" value="1" />粤语</label>
+    </div>
+  </div>
+  <div class="bf_btn"> <div class="l"><span class="dot">
+    <input type="button" value="保留选中" class="btn_gray_s" id="btn_match_show" />
+    </span>&nbsp;
+    <input type="button" value="隐藏选中" class="btn_gray_s" id="btn_match_hide" />&nbsp;
+    <span class="btn_select_w"><a href="javascript:void(0)" class="btn_select" id="btn_league">赛事选择</a> <span class="layer lsxz" id="layer_league">
+    <div class="sx"><label for="ck_s_0"><input type="radio" name="check_status" id="ck_s_0" value=".+" checked="checked" />所有比赛</label>&nbsp;
+    <label for="ck_s_1"><input type="radio" name="check_status" id="ck_s_1" value="0" />未开场</label>&nbsp;
+    <label for="ck_s_2"><input type="radio" name="check_status" id="ck_s_2" value="4" />已完场</label>&nbsp;
+    <label for="ck_s_3"><input type="radio" name="check_status" id="ck_s_3" value="[1-3]" />进行中</label></div>
+    <table width="300" border="0" align="center" cellpadding="2" cellspacing="0">
+	    
+      <tr>
+	
+        <td><label for="ck_l_39"><input id="ck_l_39" type="checkbox" name="check_league[]" value="39" checked="checked" /><span class="team" style="background:#017001">日职</span>[1]</label></td>
+	
+        <td><label for="ck_l_352"><input id="ck_l_352" type="checkbox" name="check_league[]" value="352" checked="checked" /><span class="team" style="background:#5A9400">日职乙</span>[1]</label></td>
+	
+        <td><label for="ck_l_93"><input id="ck_l_93" type="checkbox" name="check_league[]" value="93" checked="checked" /><span class="team" style="background:#006633">西甲</span>[4]</label></td>
+      </tr>
+	    
+      <tr>
+	
+        <td><label for="ck_l_94"><input id="ck_l_94" type="checkbox" name="check_league[]" value="94" checked="checked" /><span class="team" style="background:#004488">瑞典超</span>[1]</label></td>
+	
+        <td><label for="ck_l_5"><input id="ck_l_5" type="checkbox" name="check_league[]" value="5" checked="checked" /><span class="team" style="background:#137AAC">芬超</span>[1]</label></td>
+	
+        <td><label for="ck_l_91"><input id="ck_l_91" type="checkbox" name="check_league[]" value="91" checked="checked" /><span class="team" style="background:#FF6699">荷甲</span>[2]</label></td>
+      </tr>
+	    
+      <tr>
+	
+        <td><label for="ck_l_92"><input id="ck_l_92" type="checkbox" name="check_league[]" value="92" checked="checked" /><span class="team" style="background:#0066FF">意甲</span>[3]</label></td>
+	
+        <td><label for="ck_l_107"><input id="ck_l_107" type="checkbox" name="check_league[]" value="107" checked="checked" /><span class="team" style="background:#663333">法甲</span>[3]</label></td>
+	
+        <td><label for="ck_l_58"><input id="ck_l_58" type="checkbox" name="check_league[]" value="58" checked="checked" /><span class="team" style="background:#990099">德甲</span>[2]</label></td>
+      </tr>
+	    
+      <tr>
+	
+        <td><label for="ck_l_109"><input id="ck_l_109" type="checkbox" name="check_league[]" value="109" checked="checked" /><span class="team" style="background:#666666">挪超</span>[1]</label></td>
+	
+        <td><label for="ck_l_106"><input id="ck_l_106" type="checkbox" name="check_league[]" value="106" checked="checked" /><span class="team" style="background:#FF1717">英超</span>[1]</label></td>
+	
+        <td><label for="ck_l_71"><input id="ck_l_71" type="checkbox" name="check_league[]" value="71" checked="checked" /><span class="team" style="background:#008888">葡超</span>[2]</label></td>
+      </tr>
+	    
+      <tr>
+	
+        <td><label for="ck_l_145"><input id="ck_l_145" type="checkbox" name="check_league[]" value="145" checked="checked" /><span class="team" style="background:#003C00">巴甲</span>[1]</label></td>
+	
+        <td><label for="ck_l_40"><input id="ck_l_40" type="checkbox" name="check_league[]" value="40" checked="checked" /><span class="team" style="background:#660033">美职联</span>[1]</label></td>
+	
+        <td><label for="ck_l_" style="display:none;"><input id="ck_l_" style="display:none;" type="checkbox" name="check_league[]" value="" style="display:none;" checked="checked" /><span class="team" style="background:"></span></label></td>
+      </tr>
+      
+    </table>
+    <div class="btn"><input type="button" value="全选" class="btn_Lblue_m" id="btn_league_all" />&nbsp;&nbsp;<input type="button" value="反选" class="btn_Lblue_m" id="btn_league_opp" />&nbsp;&nbsp;<input type="button" value="关闭" class="btn_Lblue_m" id="btn_league_close" /></div>
+    </span></span>&nbsp;<span class="btn_select_w"><a href="javascript:void(0)" class="btn_select" id="btn_function">功能选择</a> <span class="layer lsxz" id="layer_function">
+    <div class="sx"><label for="check_card"><input type="checkbox" id="check_card" checked="checked" />红牌提示</label><br />
+<label for="check_rank"><input type="checkbox" id="check_rank" checked="checked" />球队排名</label></div>
+
+<table border="0" align="center" cellpadding="2" cellspacing="0">
+  <tr>
+    <td>进球声</td>
+    <td><select id="sel_voice">
+      <option value="0">无声</option>
+      <option value="7" selected="selected">默认</option>
+      <option value="2">经典</option>
+	  <option value="5">喇叭</option>
+	  <option value="6">哨子</option>
+	  <option value="4">号角</option>
+	  <option value="1">鸟鸣</option>
+    </select></td>
+  </tr>
+  <tr>
+    <td>提示窗</td>
+    <td><select id="sel_win">
+      <option value="0">正上方</option>
+	  <option value="1">正下方</option>
+	  <option value="2">正左方</option>
+	  <option value="3">正右方</option>
+	  <option value="4">左上方</option>
+	  <option value="5">右上方</option>
+	  <option value="6">左下方</option>
+	  <option value="7">右下方</option>
+    </select></td>
+  </tr>
+  <tr>
+    <td>背景皮肤</td>
+    <td><select id="sel_skin">
+      <option value="0">默认</option>
+      <option value="1">酷炫紫</option>
+      <option value="2">海洋蓝</option>
+      <option value="3">天空蓝</option>
+      <option value="4">草地绿</option>
+    </select></td> 
+  </tr>
+</table>
+
+    <div class="btn"><input type="button" value="关闭" class="btn_Lblue_m" id="btn_function_close" /></div>
+    </span></span>&nbsp;&nbsp;共24场 隐藏<span class="red" id="hide_count">0</span>场&nbsp;&nbsp;<a href="javascript:void(0)" id="show_all">显示全部</a></div>
+    <div class="r"><!--<a href="javascript:void(0);" id="importProject" class="btn_Lblue_m">方案直播</a> | --><a href="http://zx.500.com/jczq/kaijiang.php" target="_blank">赛果开奖</a><!-- | <a href="http://zx.500.com/jczq/paihang/" target="_blank">中奖排行榜</a--> | <a href="http://help.500.com/jczq/help_01.shtml" target="_blank">玩法介绍</a> |
+	<select id="sel_expect">
+      <option value="2026-09-13">2026-09-13</option>
+    </select></div>
+    </div>
+  <table width="100%" cellspacing="0" cellpadding="0" class="bf_tablelist01" id="table_match">
+  <thead>
+  <tr>
+    <td width="80" align="center" class="td_title01">场次</td>
+    <td width="70" align="center" class="td_title01">赛事</td>
+    <td width="70" align="center" class="td_title01">轮次</td>
+    <td width="90" align="center" class="td_title01">比赛时间</td>
+    <td width="40" align="center" class="td_title01">状态</td>
+    <td width="150" align="center" class="td_title01">主队</td>
+    <td width="120" align="center" class="td_title01">比分</td>
+    <td width="150" align="center" class="td_title01">客队</td>
+    <td width="60" align="center" class="td_title01">半场</td>
+    <td width="130" align="center" class="td_title01">
+        <select id="sel_odds">
+            <option value="sp" selected>胜负奖金</option>
+            <option value="rqsp">让球奖金</option>
+        </select>
+    </td>
+    <td width="60" align="center" class="td_title01"><select id="sel_result">
+        <option value="5" selected>胜负</option>
+        <option value="0">让球</option>
+		<option value="1">进球</option>
+		<option value="2">比分</option>
+		<option value="3">半全</option>
+      </select></td>
+    <td align="center" class="td_title01">直播</td>
+    <td align="center" class="td_title01">分析</td>
+    <td width="40" align="center" class="td_title01">置顶</td>
+  </tr>
+  </thead>
+  <tbody>
+	  	
+  <tr id="a1419178" order="7001" status="4" gy="日职,东京绿茵,千叶市原" yy="日职,东京绿茵,千葉市原" lid="39" fid="1419178" sid="19895" class="" infoid="165794" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1419178" />周日001</td>
+    <td bgcolor="#017001" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19895/">日职</a></td>
+    <td align="center">第7轮</td>
+    <td align="center">09-13 17:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[19]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/775/">东京绿茵</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1419178&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1419178&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/842/">千叶市原</a><span class="yellowcard">4</span><span class="gray">[20]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1419178.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1419178.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1419178.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1419178.shtml">欧</a> <a target="_blank" id="qing_1419178" class="red hide"   href="//odds.500.com/fenxi/youliao-1419178.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1419152" order="7002" status="4" gy="日职乙,仙台七夕,札幌冈萨" yy="日职乙,仙台七夕,札幌冈萨多" lid="352" fid="1419152" sid="19898" class="bg02" infoid="165795" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1419152" />周日002</td>
+    <td bgcolor="#5A9400" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19898/">日职乙</a></td>
+    <td align="center">第6轮</td>
+    <td align="center">09-13 17:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[06]</span><a target="_blank" href="//liansai.500.com/team/1296/">仙台七夕</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1419152&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1419152&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/4126/">札幌冈萨</a><span class="yellowcard">2</span><span class="gray">[20]</span></td>
+    <td align="center" class="red">1 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1419152.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1419152.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1419152.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1419152.shtml">欧</a> <a target="_blank" id="qing_1419152" class="red hide"   href="//odds.500.com/fenxi/youliao-1419152.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1428008" order="7003" status="4" gy="西甲,塞尔塔,马拉加" yy="西甲,切爾達,馬拉加" lid="93" fid="1428008" sid="19947" class="" infoid="165796" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1428008" />周日003</td>
+    <td bgcolor="#006633" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19947/">西甲</a></td>
+    <td align="center">第5轮</td>
+    <td align="center">09-13 20:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[16]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/457/">塞尔塔</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1428008&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1428008&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1056/">马拉加</a><span class="yellowcard">1</span><span class="gray">[18]</span></td>
+    <td align="center" class="red">1 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1428008.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1428008.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1428008.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1428008.shtml">欧</a> <a target="_blank" id="qing_1428008" class="red hide"   href="//odds.500.com/fenxi/youliao-1428008.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1362773" order="7004" status="4" gy="瑞典超,哈马比,布鲁马波" yy="瑞典超,哈馬比,布諾馬博亞納" lid="94" fid="1362773" sid="19501" class="bg02" infoid="165812" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1362773" />周日004</td>
+    <td bgcolor="#004488" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19501/">瑞典超</a></td>
+    <td align="center">第21轮</td>
+    <td align="center">09-13 20:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[03]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/852/">哈马比</a><span class="sp_rq">(-2)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1362773&r=1" target="_blank" class="clt1" >3</a><span>-</span><a href="./detail.php?fid=1362773&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1764/">布鲁马波</a><span class="gray">[11]</span></td>
+    <td align="center" class="red">2 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1362773.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1362773.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1362773.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1362773.shtml">欧</a> <a target="_blank" id="qing_1362773" class="red hide"   href="//odds.500.com/fenxi/youliao-1362773.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1489034" order="7005" status="4" gy="芬超,库奥皮奥,赫尔辛基" yy="芬超,古比斯,赫爾辛基" lid="5" fid="1489034" sid="19506" class="" infoid="165813" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1489034" />周日005</td>
+    <td bgcolor="#137AAC" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19506/">芬超</a></td>
+    <td align="center">第2轮</td>
+    <td align="center">09-13 20:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[04]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/841/">库奥皮奥</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1489034&r=1" target="_blank" class="clt1" >0</a><span>-</span><a href="./detail.php?fid=1489034&r=1" target="_blank" class="clt3" >0</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/866/">赫尔辛基</a><span class="yellowcard">1</span><span class="gray">[02]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1489034.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1489034.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1489034.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1489034.shtml">欧</a> <a target="_blank" id="qing_1489034" class="red hide"   href="//odds.500.com/fenxi/youliao-1489034.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1415931" order="7006" status="4" gy="荷甲,海伦芬,特尔斯达" yy="荷甲,海倫維恩,特士达" lid="91" fid="1415931" sid="19878" class="bg02" infoid="165797" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1415931" />周日006</td>
+    <td bgcolor="#FF6699" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19878/">荷甲</a></td>
+    <td align="center">第6轮</td>
+    <td align="center">09-13 20:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[12]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/857/">海伦芬</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1415931&r=1" target="_blank" class="clt1" >0</a><span>-</span><a href="./detail.php?fid=1415931&r=1" target="_blank" class="clt3" >0</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1799/">特尔斯达</a><span class="gray">[14]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1415931.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1415931.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1415931.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1415931.shtml">欧</a> <a target="_blank" id="qing_1415931" class="red hide"   href="//odds.500.com/fenxi/youliao-1415931.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1414212" order="7007" status="4" gy="意甲,莱切,蒙扎" yy="意甲,萊切,蒙紮" lid="92" fid="1414212" sid="19826" class="" infoid="165798" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1414212" />周日007</td>
+    <td bgcolor="#0066FF" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19826/">意甲</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-13 21:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[14]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/972/">莱切</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1414212&r=1" target="_blank" class="clt1" >3</a><span>-</span><a href="./detail.php?fid=1414212&r=1" target="_blank" class="clt3" >2</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/346/">蒙扎</a><span class="gray">[18]</span></td>
+    <td align="center" class="red">3 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1414212.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1414212.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1414212.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1414212.shtml">欧</a> <a target="_blank" id="qing_1414212" class="red hide"   href="//odds.500.com/fenxi/youliao-1414212.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1415109" order="7008" status="4" gy="法甲,里尔,特鲁瓦" yy="法甲,利爾,特魯瓦" lid="107" fid="1415109" sid="19835" class="bg02" infoid="165799" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1415109" />周日008</td>
+    <td bgcolor="#663333" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19835/">法甲</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-13 21:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[05]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/998/">里尔</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1415109&r=1" target="_blank" class="clt1" >2</a><span>-</span><a href="./detail.php?fid=1415109&r=1" target="_blank" class="clt3" >0</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1225/">特鲁瓦</a><span class="gray">[10]</span></td>
+    <td align="center" class="red">1 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1415109.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1415109.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1415109.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1415109.shtml">欧</a> <a target="_blank" id="qing_1415109" class="red hide"   href="//odds.500.com/fenxi/youliao-1415109.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1428484" order="7009" status="4" gy="德甲,莱红牛,汉堡" yy="德甲,莱比鍚,漢堡" lid="58" fid="1428484" sid="19951" class="" infoid="165814" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1428484" />周日009</td>
+    <td bgcolor="#990099" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19951/">德甲</a></td>
+    <td align="center">第3轮</td>
+    <td align="center">09-13 21:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[12]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/970/">莱红牛</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1428484&r=1" target="_blank" class="clt1" >5</a><span>-</span><a href="./detail.php?fid=1428484&r=1" target="_blank" class="clt3" >0</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/860/">汉堡</a><span class="yellowcard">2</span><span class="gray">[17]</span></td>
+    <td align="center" class="red">2 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1428484.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1428484.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1428484.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1428484.shtml">欧</a> <a target="_blank" id="qing_1428484" class="red hide"   href="//odds.500.com/fenxi/youliao-1428484.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1428011" order="7010" status="4" gy="西甲,莱万特,巴萨" yy="西甲,利雲特,巴塞隆拿" lid="93" fid="1428011" sid="19947" class="bg02" infoid="165800" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1428011" />周日010</td>
+    <td bgcolor="#006633" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19947/">西甲</a></td>
+    <td align="center">第5轮</td>
+    <td align="center">09-13 22:15</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[13]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/985/">莱万特</a><span class="sp_sr">(+2)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1428011&r=1" target="_blank" class="clt1" >2</a><span>-</span><a href="./detail.php?fid=1428011&r=1" target="_blank" class="clt3" >4</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/653/">巴萨</a><span class="yellowcard">1</span><span class="gray">[01]</span></td>
+    <td align="center" class="red">0 - 2</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1428011.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1428011.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1428011.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1428011.shtml">欧</a> <a target="_blank" id="qing_1428011" class="red hide"   href="//odds.500.com/fenxi/youliao-1428011.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1364194" order="7011" status="4" gy="挪超,汉坎,莫尔德" yy="挪超,咸卡姆,莫迪" lid="109" fid="1364194" sid="19507" class="" infoid="165815" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1364194" />周日011</td>
+    <td bgcolor="#666666" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19507/">挪超</a></td>
+    <td align="center">第21轮</td>
+    <td align="center">09-13 23:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[10]</span><a target="_blank" href="//liansai.500.com/team/861/">汉坎</a><span class="sp_sr">(+1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1364194&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1364194&r=1" target="_blank" class="clt3" >5</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1109/">莫尔德</a><span class="yellowcard">1</span><span class="gray">[04]</span></td>
+    <td align="center" class="red">0 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1364194.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1364194.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1364194.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1364194.shtml">欧</a> <a target="_blank" id="qing_1364194" class="red hide"   href="//odds.500.com/fenxi/youliao-1364194.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1415108" order="7012" status="4" gy="法甲,勒芒,朗斯" yy="法甲,利文斯,朗斯" lid="107" fid="1415108" sid="19835" class="bg02" infoid="165816" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1415108" />周日012</td>
+    <td bgcolor="#663333" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19835/">法甲</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-13 23:15</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[14]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/984/">勒芒</a><span class="sp_sr">(+1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1415108&r=1" target="_blank" class="clt1" >2</a><span>-</span><a href="./detail.php?fid=1415108&r=1" target="_blank" class="clt3" >2</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/979/">朗斯</a><span class="yellowcard">3</span><span class="gray">[11]</span></td>
+    <td align="center" class="red">2 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1415108.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1415108.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1415108.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1415108.shtml">欧</a> <a target="_blank" id="qing_1415108" class="red hide"   href="//odds.500.com/fenxi/youliao-1415108.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1420414" order="7013" status="4" gy="英超,曼联,曼城" yy="英超,曼聯,曼城" lid="106" fid="1420414" sid="19906" class="" infoid="165817" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1420414" />周日013</td>
+    <td bgcolor="#FF1717" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19906/">英超</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-13 23:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[13]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/1075/">曼联</a><span class="sp_sr">(+1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1420414&r=1" target="_blank" class="clt1" >0</a><span>-</span><a href="./detail.php?fid=1420414&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1072/">曼城</a><span class="redcard">1</span><span class="yellowcard">2</span><span class="gray">[02]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1420414.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1420414.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1420414.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1420414.shtml">欧</a> <a target="_blank" id="qing_1420414" class="red hide"   href="//odds.500.com/fenxi/youliao-1420414.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1428499" order="7014" status="4" gy="德甲,埃沃斯堡,拜仁" yy="德甲,艾禾斯堡,拜仁慕尼黑" lid="58" fid="1428499" sid="19951" class="bg02" infoid="165818" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1428499" />周日014</td>
+    <td bgcolor="#990099" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19951/">德甲</a></td>
+    <td align="center">第3轮</td>
+    <td align="center">09-13 23:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[04]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/1862/">埃沃斯堡</a><span class="sp_sr">(+2)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1428499&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1428499&r=1" target="_blank" class="clt3" >2</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/664/">拜仁</a><span class="gray">[05]</span></td>
+    <td align="center" class="red">0 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1428499.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1428499.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1428499.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1428499.shtml">欧</a> <a target="_blank" id="qing_1428499" class="red hide"   href="//odds.500.com/fenxi/youliao-1428499.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1414209" order="7015" status="4" gy="意甲,那不勒斯,博洛尼亚" yy="意甲,拿玻里,博洛尼亞" lid="92" fid="1414209" sid="19826" class="" infoid="165801" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1414209" />周日015</td>
+    <td bgcolor="#0066FF" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19826/">意甲</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-14 00:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[13]</span><a target="_blank" href="//liansai.500.com/team/1125/">那不勒斯</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1414209&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1414209&r=1" target="_blank" class="clt3" >0</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/707/">博洛尼亚</a><span class="yellowcard">1</span><span class="gray">[16]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1414209.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1414209.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1414209.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1414209.shtml">欧</a> <a target="_blank" id="qing_1414209" class="red hide"   href="//odds.500.com/fenxi/youliao-1414209.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1428010" order="7016" status="4" gy="西甲,赫塔费,拉科" yy="西甲,加泰,拉科魯尼亞" lid="93" fid="1428010" sid="19947" class="bg02" infoid="165802" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1428010" />周日016</td>
+    <td bgcolor="#006633" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19947/">西甲</a></td>
+    <td align="center">第5轮</td>
+    <td align="center">09-14 00:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[15]</span><span class="yellowcard">3</span><a target="_blank" href="//liansai.500.com/team/838/">赫塔费</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1428010&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1428010&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/959/">拉科</a><span class="yellowcard">1</span><span class="gray">[06]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1428010.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1428010.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1428010.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1428010.shtml">欧</a> <a target="_blank" id="qing_1428010" class="red hide"   href="//odds.500.com/fenxi/youliao-1428010.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1438099" order="7017" status="4" gy="葡超,本菲卡,吉维森特" yy="葡超,賓菲加,基維辛迪" lid="71" fid="1438099" sid="19987" class="" infoid="165803" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1438099" />周日017</td>
+    <td bgcolor="#008888" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19987/">葡超</a></td>
+    <td align="center">第6轮</td>
+    <td align="center">09-14 01:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[02]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/678/">本菲卡</a><span class="sp_rq">(-2)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1438099&r=1" target="_blank" class="clt1" >3</a><span>-</span><a href="./detail.php?fid=1438099&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1263/">吉维森特</a><span class="yellowcard">3</span><span class="gray">[08]</span></td>
+    <td align="center" class="red">1 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1438099.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1438099.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1438099.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1438099.shtml">欧</a> <a target="_blank" id="qing_1438099" class="red hide"   href="//odds.500.com/fenxi/youliao-1438099.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1415937" order="7018" status="4" gy="荷甲,埃因霍温,鹿斯巴达" yy="荷甲,PSV燕豪芬,鹿特丹斯巴達" lid="91" fid="1415937" sid="19878" class="bg02" infoid="165804" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1415937" />周日018</td>
+    <td bgcolor="#FF6699" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19878/">荷甲</a></td>
+    <td align="center">第6轮</td>
+    <td align="center">09-14 02:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[03]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/378/">埃因霍温</a><span class="sp_rq">(-2)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1415937&r=1" target="_blank" class="clt1" >4</a><span>-</span><a href="./detail.php?fid=1415937&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/518/">鹿斯巴达</a><span class="yellowcard">1</span><span class="gray">[12]</span></td>
+    <td align="center" class="red">2 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1415937.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1415937.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1415937.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1415937.shtml">欧</a> <a target="_blank" id="qing_1415937" class="red hide"   href="//odds.500.com/fenxi/youliao-1415937.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1414232" order="7019" status="4" gy="意甲,萨索洛,尤文图斯" yy="意甲,沙索洛,祖雲達斯" lid="92" fid="1414232" sid="19826" class="" infoid="165805" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1414232" />周日019</td>
+    <td bgcolor="#0066FF" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19826/">意甲</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-14 02:45</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[12]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/3656/">萨索洛</a><span class="sp_sr">(+1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1414232&r=1" target="_blank" class="clt1" >3</a><span>-</span><a href="./detail.php?fid=1414232&r=1" target="_blank" class="clt3" >2</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1330/">尤文图斯</a><span class="yellowcard">2</span><span class="gray">[08]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1414232.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1414232.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1414232.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1414232.shtml">欧</a> <a target="_blank" id="qing_1414232" class="red hide"   href="//odds.500.com/fenxi/youliao-1414232.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1415106" order="7020" status="4" gy="法甲,布雷斯特,巴黎圣曼" yy="法甲,比斯特,巴黎聖日門" lid="107" fid="1415106" sid="19835" class="bg02" infoid="165806" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1415106" />周日020</td>
+    <td bgcolor="#663333" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19835/">法甲</a></td>
+    <td align="center">第4轮</td>
+    <td align="center">09-14 02:45</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[07]</span><span class="yellowcard">1</span><a target="_blank" href="//liansai.500.com/team/1593/">布雷斯特</a><span class="sp_sr">(+2)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1415106&r=1" target="_blank" class="clt1" >0</a><span>-</span><a href="./detail.php?fid=1415106&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/647/">巴黎圣曼</a><span class="yellowcard">2</span><span class="gray">[15]</span></td>
+    <td align="center" class="red">0 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1415106.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1415106.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1415106.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1415106.shtml">欧</a> <a target="_blank" id="qing_1415106" class="red hide"   href="//odds.500.com/fenxi/youliao-1415106.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1428017" order="7021" status="4" gy="西甲,皇家社会,马竞" yy="西甲,皇家蘇斯達,馬德里體育會" lid="93" fid="1428017" sid="19947" class="" infoid="165807" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1428017" />周日021</td>
+    <td bgcolor="#006633" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19947/">西甲</a></td>
+    <td align="center">第5轮</td>
+    <td align="center">09-14 03:00</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[11]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/885/">皇家社会</a><span class="sp_sr">(+1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1428017&r=1" target="_blank" class="clt1" >0</a><span>-</span><a href="./detail.php?fid=1428017&r=1" target="_blank" class="clt3" >3</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1046/">马竞</a><span class="yellowcard">1</span><span class="gray">[09]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1428017.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1428017.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1428017.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1428017.shtml">欧</a> <a target="_blank" id="qing_1428017" class="red hide"   href="//odds.500.com/fenxi/youliao-1428017.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1438108" order="7022" status="4" gy="葡超,法马利康,里斯本" yy="葡超,法马利康,士砵亭" lid="71" fid="1438108" sid="19987" class="bg02" infoid="165808" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1438108" />周日022</td>
+    <td bgcolor="#008888" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19987/">葡超</a></td>
+    <td align="center">第6轮</td>
+    <td align="center">09-14 03:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[15]</span><span class="yellowcard">2</span><span class="redcard">1</span><a target="_blank" href="//liansai.500.com/team/261/">法马利康</a><span class="sp_sr">(+1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1438108&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1438108&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1000/">里斯本</a><span class="yellowcard">4</span><span class="gray">[04]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">平 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1438108.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1438108.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1438108.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1438108.shtml">欧</a> <a target="_blank" id="qing_1438108" class="red hide"   href="//odds.500.com/fenxi/youliao-1438108.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1362409" order="7023" status="4" gy="巴甲,弗拉门戈,科林蒂安" yy="巴甲,法林明高,哥連泰斯" lid="145" fid="1362409" sid="19498" class="" infoid="165819" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1362409" />周日023</td>
+    <td bgcolor="#003C00" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19498/">巴甲</a></td>
+    <td align="center">第27轮</td>
+    <td align="center">09-14 04:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[02]</span><span class="yellowcard">4</span><a target="_blank" href="//liansai.500.com/team/1577/">弗拉门戈</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1362409&r=1" target="_blank" class="clt1" >2</a><span>-</span><a href="./detail.php?fid=1362409&r=1" target="_blank" class="clt3" >1</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1572/">科林蒂安</a><span class="yellowcard">3</span><span class="gray">[12]</span></td>
+    <td align="center" class="red">0 - 0</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">胜 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1362409.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1362409.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1362409.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1362409.shtml">欧</a> <a target="_blank" id="qing_1362409" class="red hide"   href="//odds.500.com/fenxi/youliao-1362409.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+	  	
+  <tr id="a1358675" order="7024" status="4" gy="美职联,芝加哥,新英格兰" yy="美职联,芝加哥火燄,新英倫革命" lid="40" fid="1358675" sid="19471" class="bg02" infoid="165820" r="1">
+    <td align="center" class=""><input type="checkbox" name="check_id[]" value="1358675" />周日024</td>
+    <td bgcolor="#660033" class="ssbox_01"><a style="color:#fff" target="_blank" href="//liansai.500.com/zuqiu-19471/">美职联</a></td>
+    <td align="center">第25轮</td>
+    <td align="center">09-14 05:30</td>
+    <td align="center"><span class="red">完</span></td>
+    <td align="right" class="p_lr01"><span class="gray">[11]</span><span class="yellowcard">2</span><a target="_blank" href="//liansai.500.com/team/1349/">芝加哥</a><span class="sp_rq">(-1)</span></td>
+    <td align="center"><div class="pk"><a href="./detail.php?fid=1358675&r=1" target="_blank" class="clt1" >1</a><span>-</span><a href="./detail.php?fid=1358675&r=1" target="_blank" class="clt3" >2</a></div></td>
+    <td align="left" class="p_lr01"><a target="_blank" href="//liansai.500.com/team/1302/">新英格兰</a><span class="yellowcard">2</span><span class="gray">[10]</span></td>
+    <td align="center" class="red">0 - 1</td>
+    <td align="center" class="bf_op">&nbsp;</td>
+    <td align="center" class="red">负 </td>
+    <td align="center"><a href="//odds.500.com/fenxi/stat-1358675.shtml?showAnimation=1" class="live_animate" title="动画" target="_blank"></a></td>
+    <td align="center" class="td_warn"><a target="_blank" href="//odds.500.com/fenxi/shuju-1358675.shtml">析</a> <a target="_blank" href="//odds.500.com/fenxi/yazhi-1358675.shtml">亚</a> <a target="_blank" href="//odds.500.com/fenxi/ouzhi-1358675.shtml">欧</a> <a target="_blank" id="qing_1358675" class="red hide"   href="//odds.500.com/fenxi/youliao-1358675.shtml?channel=pc_score">推荐</a></td>
+    <td align="center" class=""><a href="javascript:void(0)" class="icon_notop">置顶</a></td>
+  </tr>
+  
+  
+  </tbody>
+</table>
+  <div class="bf_sm01">500.com即时比分提示：点击球队名：查看球队战绩，点击比分：查看比赛事件数据，(中)表示中立场，<img align="absmiddle" src="https://live.500.com/images/shuju_row_01.gif">表示天气，<img align="absmiddle" src="https://www.500cache.com/live/images/live_video.gif">表示视频直播，<img align="absmiddle" src="https://www.500cache.com/live/images/live-animation.png">表示动画直播。<br />
+  网站提醒：以上比分数据仅供浏览、投注参考之用，并不作为最终派奖赛果依据。
+  <p class="gray">为保证您最佳的浏览效果，请使用IE9或以上版本, Chrome等浏览器进行访问</p>
+  </div>
+ 
+<!--百度联盟广告start-->
+<div class="section clearfix" style="text-align: center;margin-top: 5px;">
+	<div class="" id="pc_ad_hf"></div>
+</div>
+<div style="position:fixed;bottom:0;right:0;z-index:1000; background-color:#ffffff; border:6px solid #fff;box-shadow: 0 0px 5px rgba(0,0,0,.1);-webkit-box-shadow: 0 0px 5px rgba(0,0,0,.1); cursor:pointer;">
+	<div class="" id="pc_ad_cc"></div>
+</div>
+<!--百度联盟广告end-->  
+ </div>
+</div>
+<script type="text/javascript">
+// 服务器时间与客户端时间差
+var time_offset = 1796823399 - ~~((new Date).getTime() / 1000);
+var d = new Date();
+d.setTime(d.getTime()+time_offset*1000);
+if (d.getHours()<12) {
+	d.setDate(d.getDate()-1);
+}
+function date_format(D){
+	var y = D.getFullYear(),
+		m = D.getMonth() + 1,
+		d = D.getDate();
+	return y + '-' + (m<10?'0':'') + m + '-' + (d<10?'0':'') + d;
+}
+window.live_json_path = 'jczq/20260913';
+</script>
+<script type="text/javascript">
+var liveOddsList = {"1358675":{"3":["1.95","3.90","3.50"],"5":["1.98","3.73","2.85"],"280":["1.96","3.90","3.20"],"293":["1.91","3.70","3.40"],"1055":["1.94","3.79","3.59"],"0":["1.96","3.80","3.29"],"sp":["1.84","3.50","3.33"],"rqsp":["3.32","4.00","1.73"]},"1362409":{"3":["1.22","5.75","13.00"],"5":["1.13","5.90","15.00"],"280":["1.22","5.70","11.50"],"293":["1.22","5.50","12.00"],"1055":["1.26","5.57","14.43"],"0":["1.23","5.65","12.17"],"sp":["1.14","5.45","14.50"],"rqsp":["1.59","3.85","4.15"]},"1362773":{"3":["1.20","7.50","11.00"],"5":["1.11","7.10","12.00"],"280":["1.19","6.70","10.50"],"293":["1.18","7.00","11.00"],"1055":["1.16","7.23","17.13"],"0":["1.18","7.05","11.84"],"rqsp":["2.12","4.10","2.42"]},"1364194":{"3":["4.50","4.10","1.65"],"5":["4.20","4.35","1.52"],"280":["4.20","4.25","1.65"],"293":["4.20","4.20","1.62"],"1055":["4.65","4.32","1.65"],"0":["4.40","4.24","1.63"],"sp":["4.45","4.45","1.47"],"rqsp":["2.27","3.75","2.37"]},"1414209":{"3":["1.80","3.60","4.50"],"5":["1.80","3.45","3.68"],"280":["1.82","3.65","4.40"],"293":["1.75","3.40","4.40"],"1055":["1.82","3.48","4.66"],"0":["1.85","3.54","4.28"],"sp":["1.69","3.40","4.10"],"rqsp":["3.40","3.21","1.91"]},"1414212":{"3":["2.88","3.10","2.60"],"5":["2.61","3.22","2.40"],"280":["2.92","3.05","2.63"],"293":["2.75","2.90","2.63"],"1055":["2.95","2.97","2.66"],"0":["2.82","3.01","2.70"],"sp":["2.70","2.73","2.55"],"rqsp":["6.75","4.15","1.35"]},"1414232":{"3":["5.25","3.80","1.65"],"5":["4.80","4.00","1.53"],"280":["5.40","3.90","1.66"],"293":["5.00","3.60","1.67"],"1055":["5.48","3.84","1.71"],"0":["5.20","3.83","1.65"],"sp":["5.20","3.96","1.46"],"rqsp":["2.31","3.10","2.68"]},"1415106":{"3":["12.00","6.50","1.22"],"5":["11.00","7.30","1.13"],"280":["11.00","7.30","1.22"],"293":["11.00","6.00","1.22"],"1055":["11.84","6.99","1.23"],"0":["11.05","6.91","1.22"],"sp":["11.00","6.50","1.13"],"rqsp":["2.24","4.25","2.24"]},"1415108":{"3":["4.75","4.33","1.62"],"5":["4.50","4.40","1.51"],"280":["5.10","4.40","1.59"],"293":["4.60","4.00","1.62"],"1055":["5.11","4.34","1.65"],"0":["4.87","4.26","1.62"],"sp":["5.15","4.15","1.44"],"rqsp":["2.33","3.25","2.55"]},"1415109":{"3":["1.48","4.50","6.25"],"5":["1.41","4.60","5.50"],"280":["1.49","4.70","5.90"],"293":["1.44","4.33","5.80"],"1055":["1.51","4.69","6.35"],"0":["1.46","4.62","6.27"],"sp":["1.34","4.45","6.30"],"rqsp":["2.07","3.68","2.67"]},"1415931":{"3":["1.60","4.50","4.75"],"5":["1.47","4.65","4.40"],"280":["1.63","4.40","4.15"],"293":["1.57","4.20","4.75"],"1055":["1.59","4.24","5.12"],"0":["1.59","4.43","4.69"],"sp":["1.45","4.40","4.70"],"rqsp":["2.24","3.94","2.33"]},"1415937":{"3":["1.18","7.50","13.00"],"5":["1.09","8.00","12.00"],"280":["1.18","7.50","10.00"],"293":["1.17","7.50","11.00"],"1055":["1.16","8.19","13.41"],"0":["1.17","7.98","11.67"],"rqsp":["1.76","4.75","2.85"]},"1419152":{"3":["1.55","4.00","5.50"],"5":["1.43","4.25","5.10"],"280":["1.54","4.25","5.10"],"293":["1.50","3.75","5.80"],"1055":["1.50","4.07","6.43"],"0":["1.55","3.93","5.17"],"sp":["1.44","4.00","5.45"],"rqsp":["2.44","3.45","2.33"]},"1419178":{"3":["2.25","3.30","3.20"],"5":["2.20","3.15","2.93"],"280":["2.29","3.05","3.15"],"293":["2.25","3.00","3.10"],"1055":["2.31","3.14","3.24"],"0":["2.21","3.17","3.25"],"sp":["2.17","2.90","3.10"],"rqsp":["5.00","3.75","1.51"]},"1420414":{"3":["3.00","3.75","2.20"],"5":["2.58","3.85","2.14"],"280":["2.98","3.75","2.28"],"293":["2.88","3.60","2.20"],"1055":["3.02","3.79","2.31"],"0":["2.98","3.75","2.21"],"sp":["2.93","3.70","1.93"],"rqsp":["1.66","3.80","3.80"]},"1428008":{"3":["1.67","3.75","5.50"],"5":["1.53","3.80","5.10"],"280":["1.68","3.70","5.60"],"293":["1.70","3.50","5.00"],"1055":["1.68","3.56","5.66"],"0":["1.69","3.66","5.22"],"sp":["1.55","3.55","4.95"],"rqsp":["2.96","3.15","2.11"]},"1428010":{"3":["2.50","3.10","3.00"],"5":["2.28","3.03","2.88"],"280":["2.52","3.05","3.05"],"293":["2.50","2.90","3.00"],"1055":["2.58","2.80","3.26"],"0":["2.57","2.90","3.10"],"sp":["2.50","2.56","2.95"],"rqsp":["6.50","3.90","1.39"]},"1428011":{"3":["13.00","8.50","1.17"],"5":["12.00","7.90","1.11"],"280":["11.00","7.80","1.20"],"293":["11.00","7.50","1.18"],"1055":["11.10","8.03","1.20"],"0":["12.67","8.17","1.17"],"rqsp":["2.65","4.60","1.87"]},"1428017":{"3":["3.40","3.60","2.05"],"5":["2.92","3.68","2.00"],"280":["3.45","3.65","2.09"],"293":["3.30","3.30","2.10"],"1055":["3.53","3.62","2.14"],"0":["3.35","3.55","2.10"],"sp":["3.12","3.35","1.96"],"rqsp":["1.65","3.65","4.02"]},"1428484":{"3":["1.38","5.25","7.00"],"5":["1.31","5.45","6.10"],"280":["1.40","5.50","6.40"],"293":["1.36","4.80","6.50"],"1055":["1.41","5.17","6.82"],"0":["1.38","5.40","6.85"],"sp":["1.26","5.40","6.65"],"rqsp":["1.79","4.15","3.03"]},"1428499":{"3":["12.00","9.00","1.17"],"5":["14.00","9.30","1.07"],"280":["12.50","9.20","1.17"],"293":["11.00","7.50","1.18"],"1055":["13.00","8.50","1.20"],"0":["12.27","8.41","1.17"],"rqsp":["2.80","4.90","1.76"]},"1438099":{"3":["1.14","8.00","21.00"],"5":["1.05","8.60","19.00"],"280":["1.12","8.00","16.00"],"293":["1.13","8.50","17.00"],"1055":["1.14","9.71","19.61"],"0":["1.11","8.97","18.64"],"rqsp":["1.96","4.00","2.72"]},"1438108":{"3":["6.25","4.10","1.53"],"5":["5.45","4.20","1.42"],"280":["5.50","4.05","1.53"],"293":["5.80","3.90","1.50"],"1055":["6.30","4.02","1.53"],"0":["6.02","4.13","1.51"],"sp":["6.70","4.50","1.32"],"rqsp":["2.74","3.50","2.09"]},"1489034":{"3":["2.25","3.50","2.80"],"5":["2.18","3.60","2.58"],"280":["2.31","3.50","2.77"],"293":["2.25","3.25","2.90"],"1055":["2.34","3.33","3.02"],"0":["2.29","3.39","2.85"],"sp":["2.08","3.30","2.90"],"rqsp":["4.25","3.90","1.57"]}};
+</script>
+		<script type="text/javascript" src="https://www.500cache.com/live/js/socket.io-1.3.4.js?v=20150812"></script>
+		<script type="text/javascript" src="https://www.500cache.com/live/js/common_ws.js?v=202611161417"></script><script type="text/javascript">
+$(function(){
+	var e = $('#sel_expect').val();
+	var a = [], d = new Date();
+	for (; a.length <= 7;) {
+		a.push(date_format(d));
+		d.setDate(d.getDate()-1);
+	}
+	if (e && in_array(e, a)==-1) {
+		a.push(e);
+	}
+	a.sort().reverse();
+	var ops = [];
+	for (var i=0; i<a.length; i++) {
+		ops.push('<option value="'+a[i]+'"'+(a[i]==e?' selected="selected"':'')+(i?'':' style="color:red"')+'>'+a[i]+'</option>');
+	}
+	$('#sel_expect').html(ops.join('')).change(expect_change);
+});
+</script>
+<div id="ft"><link rel="stylesheet" href="//www.500cache.com/public/css/footer.css?v=20181019">
+<!--百度联盟广告start
+<div class="section clearfix" style="text-align:center;margin-top: 5px;margin-bottom: 5px;">
+	<div class="" id="pc_ad_hf"></div>
+</div>
+<div style="position:fixed;bottom:0;right:0;z-index:1000; background-color:#ffffff; border:6px solid #fff;box-shadow: 0 0px 5px rgba(0,0,0,.1);-webkit-box-shadow: 0 0px 5px rgba(0,0,0,.1); cursor:pointer;">
+	<div class="" id="pc_ad_cc"></div>
+</div>
+百度联盟广告end-->
+<div class="footer">
+  <div class="recommend-desc" style="text-align:center;padding:10px 0; color:#ef5b51">500网仅提供数据和内容，网站推荐内容均为国家体彩中心、福彩中心发行的彩种和玩法，无任何购彩功能</div>
+  <div class="f-link">
+    <a title="用户注册" target="_blank" href="//passport.500.com/user/" rel="nofollow">用户注册</a> | <a title="友情链接" target="_blank" href="//www.500.com/link.shtml">友情链接</a>
+  </div>
+  <div class="copy_new">
+    <p><a href="https://www.500cache.com/public/images/icp/bg-icp.jpg" target="_blank" rel="nofollow">增值电信业务经营许可证粤B2-20231405</a>&#160;&#160;&#160;&#160;&#160;&#160;<a href="https://beian.miit.gov.cn/" target="_blank"
+        rel="nofollow">粤ICP备11007122号</a>&#160;&#160;&#160;&#160;&#160;&#160;
+      <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030702000009"><img
+          src="//www.500cache.com/news/images/dxt/ghs.png" width="20" height="20">粤公网安备
+        44030702000009号</a>&#160;&#160;&#160;&#160;&#160;&#160;
+      &#169;2001-2023&#160;&#160;500网&#160;&#160;版权所有&#160;&#160;&#160;&#160;&#160;&#160;<span style="display: none;">客服热线：4000-500-353</span>
+    </p>
+
+    <p class="security">
+      <a href="https://seal.qualys.com/sealserv/info/?i=8daaed52-427d-474e-bc07-9c83a8a53188" title="qualys secure"
+        target="_blank" class="security07" rel="nofollow"></a><a target="_blank"
+        href="https://www.500.com/about/wangan/index.htm" title="公共信息网络安全监察" class="security04"
+        rel="nofollow">公共信息网<br />络安全监察</a><a title="网上交易保障中心" href="http://www.315online.com.cn/member/315120077.html"
+        target="_blank" class="security03" rel="nofollow">网上交易<br />保障中心</a><a title="工商网监电子标识"
+        href="https://szcert.ebs.org.cn/ec1c33b3-f78d-483e-988c-f41abb93058a" target="_blank" class="security09"
+        rel="nofollow">工商网监<br>电子标识</a><a title="中国信用企业"
+        href="http://shuidi.cn/shuidi/company-license-aaa?digest=a9978bd9bd441ba35753a48614abfa51" target="_blank"
+        class="security05" rel="nofollow"></a><a key="5577ecb1efbfb03ac5bfa753" logo_size="124x47" logo_type="business"
+        href="https://v.yunaq.com/certificate?domain=www.500.com&from=label&code=90030" title="安全联盟标识" target="_blank"
+        class="security10" rel="nofollow"></a><a title="可信网站身份验证" href="https://www.500.com/about/knet.html"
+        target="_blank" class="security08" rel="nofollow"></a><a id='___szfw_logo___'
+        href='https://search.szfw.org/cert/l/CX20150210006686006756' target='_blank' class="szfw_logo"></a>
+      <script
+        type='text/javascript'>(function () { document.getElementById('___szfw_logo___').oncontextmenu = function () { return false; } })();</script>
+      <a title="广东省文化厅备案资质"
+        href="http://sq.ccm.gov.cn/ccnt/sczr/service/business/emark/toDetail/9EF18B0460C04F1385E18D9E23013B4D"
+        target="_blank" class="security12" rel="nofollow">广东省文化厅<br>备案资质</a><a target="_blank"
+        href="http://gdga.gd.gov.cn/" title="广东网络警察举报平台" class="security01" rel="nofollow">广东<br />网警</a><a
+        title="深圳网络警察举报平台" href="http://ga.sz.gov.cn/" target="_blank" class="security06 last"
+        rel="nofollow">深圳<br />网警</a>
+    </p>
+  </div>
+</div>
+<div class="footer-keywords">
+  <div class="footer-keywords-wrap">
+    <ul class="footer-keywords-list" id="footer-keywords-list">
+      <li><span>热点导读：</span><a href="//zx.500.com/zc/" title="足彩" target="_blank">足彩</a><a href="//zx.500.com/szpl/"
+          title="数字排列" target="_blank">数字排列</a><a href="//trade.500.com/dlt/" title="体彩大乐透" target="_blank">体彩大乐透</a><a
+          href="//trade.500.com/pls/" title="排列3" target="_blank">排列3</a><a href="//trade.500.com/plw/" title="排列5"
+          target="_blank">排列5</a><a href="//trade.500.com/sfc/" title="胜负彩" target="_blank">胜负彩</a><a
+          href="//trade.500.com/jczq/?playid=269&g=2" title="竞彩" target="_blank">竞彩</a><a
+          href="//trade.500.com/jclq/?playid=275&g=2" title="篮彩" target="_blank">篮彩</a><a href="//zx.500.com/sd/"
+          title="福彩3d" target="_blank">福彩3d</a><a href="//zx.500.com/dlt/" title="大乐透" target="_blank">大乐透</a><a
+          href="//zx.500.com/zqdc/" title="北京单场" target="_blank">北京单场</a><a href="//zx.500.com/jczq/" title="竞彩足球"
+          target="_blank">竞彩足球</a><a href="//zx.500.com/" title="彩票预测" target="_blank">彩票预测</a><a
+          href="//zx.500.com/jclq/" title="竞彩篮球" target="_blank">竞彩篮球</a><a href="//zx.500.com/ssq/" title="双色球"
+          target="_blank">双色球</a></li>
+      <li><span>彩种信息：</span><a href="//datachart.500.com/pls/" title="排列3走势图" target="_blank">排列3走势图</a><a
+          href="//datachart.500.com/plw/" title="排列5走势图" target="_blank">排列5走势图</a><a href="//kaijiang.500.com/sd.shtml"
+          title="3d开奖结果" target="_blank">3d开奖结果</a><a href="//kaijiang.500.com/dlt.shtml" title="大乐透开奖结果"
+          target="_blank">大乐透开奖结果</a><a href="//datachart.500.com/dlt/" title="大乐透走势图" target="_blank">大乐透走势图</a><a
+          href="//datachart.500.com/qxc/" title="七星彩走势图" target="_blank">七星彩走势图</a><a
+          href="//kaijiang.500.com/qxc.shtml" title="七星彩开奖结果" target="_blank">七星彩开奖结果</a><a
+          href="//datachart.500.com/sd/" title="3d走势图" target="_blank">3d走势图</a><a href="//kaijiang.500.com/pls.shtml"
+          title="排列3开奖结果" target="_blank">排列3开奖结果</a><a href="//datachart.500.com/ssq/" title="双色球走势图"
+          target="_blank">双色球走势图</a><a href="//kaijiang.500.com/plw.shtml" title="排列5开奖结果" target="_blank">排列5开奖结果</a><a
+          href="//kaijiang.500.com/ssq.shtml" title="双色球开奖结果" target="_blank">双色球开奖结果</a></li>
+      <li><span>赛事比分：</span><a href="//trade.500.com/jqc/" title="四场进球" target="_blank">四场进球</a><a
+          href="//live.500.com/jczq.php" title="竞彩足球比分直播" target="_blank">竞彩足球比分直播</a><a href="//live.500.com/lq.php"
+          title="竞彩篮球比分直播" target="_blank">竞彩篮球比分直播</a><a href="//liansai.500.com/" title="联赛资料"
+          target="_blank">联赛资料</a><a href="//trade.500.com/jczq/?playid=272&g=2" title="竞彩足球半全场"
+          target="_blank">竞彩足球半全场</a><a href="//trade.500.com/rj/" title="任选九场" target="_blank">任选九场</a><a
+          href="//trade.500.com/jclq/index.php?playid=313&g=2" title="竞彩篮球混合过关" target="_blank">竞彩篮球混合过关</a><a
+          href="//trade.500.com/jclq/index.php?playid=275" title="竞彩篮球让分胜负" target="_blank">竞彩篮球让分胜负</a><a
+          href="//trade.500.com/bqc/" title="六场半全场" target="_blank">六场半全场</a><a href="//trade.500.com/jczq/?playid=312&g=2" title="竞彩足球混合过关"
+          target="_blank">竞彩足球混合过关</a><a href="//liansai.500.com/lq/" title="篮球比赛" target="_blank">篮球比赛</a></li>
+    </ul>
+    <a href="javascript:;" data-fold="1" class="btn-keywords" id="footer-btn-keywords">+ 更多</a>
+  </div>
+</div>
+<script>
+  (function () {
+    var elemKeywords = document.getElementById('footer-btn-keywords');
+    var elemKeywordsList = document.getElementById('footer-keywords-list');
+    elemKeywords.onclick = function () {
+      if (this.getAttribute("data-fold") == 1) {
+        this.innerHTML = "- 收起"
+        this.setAttribute("data-fold", 0);
+        elemKeywordsList.style.height = "60px";
+        return;
+      }
+      this.innerHTML = "+ 更多"
+      this.setAttribute("data-fold", 1);
+      elemKeywordsList.style.height = "20px";
+    };
+
+    //500star域名替换
+    var hostUrl = window.location.host
+    if (hostUrl.indexOf('500star') > -1) {
+      var allHtml = $('body')[0].innerHTML;
+      allHtml = allHtml.replace(/500\.com/g, '500star.com')
+      $('body')[0].innerHTML = allHtml
+    }
+
+  }());
+
+
+
+</script>
+<!-- Baidu Button BEGIN -->
+<script type="text/javascript" id="bdshare_js" data="type=tools&uid=6678073"></script>
+<script type="text/javascript" id="bdshell_js"></script>
+<script type="text/javascript">
+  var https = 'https:' == document.location.protocol;
+  if (!https) {
+    document.getElementById("bdshell_js").src = "http://bdimg.share.baidu.com/static/js/shell_v2.js?cdnversion=" + Math.ceil(new Date() / 3600000)
+  }
+</script>
+<!-- Baidu Button END -->
+
+<script charset="utf-8" src="//www.500cache.com/public/js/pcad/ylh/ylh-pc-ad-sdk.v1.31.31.js"></script>
+
+<!-- 静态文件读变量清缓存 BEGIN -->
+<script>
+  // www.500cache.com站点版本号
+  document.write('<script src="//www.500cache.com/versionnumber/staticversion.js?v=' + new Date().getTime() + '"><\/script>');
+</script>
+<script>
+  (function() {
+      // 引用静态文件方法（此方法并不是固定的，可以根据具体项目，按需修改）
+      function insertStaticFile(type, src, callback) {
+          var verTxt = new Date().getTime();
+          if (src && src.indexOf('www.500cache.com') > -1 && window && window.WWW500CACHE_STATIC_VERSION) {
+              verTxt = window.WWW500CACHE_STATIC_VERSION;
+          }
+          if (src && src.indexOf('trade.500cache.com') > -1 && window && window.TRADE500CACHE_STATIC_VERSION) {
+              verTxt = window.TRADE500CACHE_STATIC_VERSION;
+          }
+          if (src && src.indexOf('www.500cache.com') === -1 && src.indexOf('trade.500cache.com') === -1) {
+              verTxt = 'default';
+          }
+          var head = document.getElementsByTagName('head').item(0);
+          var srcUrl = src + '?v=' + verTxt;
+          if (type === 'js' || type === 'js-gbk' || type === 'js-utf8') {
+              var script_dom = document.createElement('script');
+              script_dom.language = 'javascript';
+              script_dom.type = 'text/javascript';
+              script_dom.async = false;
+              if (type === 'js-gbk') {
+                  script_dom.charset = 'gbk';
+              }
+              if (type === 'js-utf8') {
+                  script_dom.charset = 'UTF-8';
+              }
+              script_dom.src = srcUrl;
+              script_dom.addEventListener("load", function() {
+                callback && callback();
+              }, false);
+              head.appendChild(script_dom);
+          }
+          if (type === 'css') {
+              var link = document.createElement('link');
+              link.type = 'text/css';
+              link.rel = 'stylesheet';
+              link.href = srcUrl;
+              head.appendChild(link);
+          }
+      };
+
+      // 引入js
+      insertStaticFile('js-utf8', '//www.500cache.com/esun-utils/index.umd.js', function() {
+        window['EsunUtils'] && window['EsunUtils'].jumpTo500Home(['https://zx.500.com/zhuanti/n_yyjc/', 'https://www.500.com/index2.shtml?2&ivk_sa=1024320u']);
+      });
+      insertStaticFile('js-utf8', '//www.500cache.com/operation/dist/js/operation.min.js');
+      insertStaticFile('js-utf8', '//www.500cache.com/public/js/public/pcTouchDownload500app.js');
+      insertStaticFile('js-utf8', '//www.500cache.com/public/js/pcad/ylh/index.js');
+      insertStaticFile('css', '//www.500cache.com/public/js/pcad/ylh/index.css');
+      insertStaticFile('js-utf8', '//www.500cache.com/public/js/whiteusercontent/index.js');
+  })()
+</script>
+<!-- 静态文件读变量清缓存 END -->
+<!-- 用户战绩调整 begin -->
+<span class="fu_icon_layer record_tips">
+    <span style="left: 6px;" class="fu_icon_top"></span>
+    <span style="width: auto;" class="fu_icon_con new_record"></span>
+</span>
+<!-- 用户战绩调整 end-->
+<script type="text/javascript" src="//www.500cache.com/public/js/stats.js?v=123"></script><!-- Football floating dock: same links and assets as the homepage. -->
+<div class="home2026-right-float is-ready">
+        <a class="home2026-float-download" href="//www.500.com/wap/index.php" target="_blank" title="下载APP" rel="nofollow">
+            <img src="//www.500cache.com/home2026/float/icon-download.png" alt="下载APP">
+            <span class="home2026-qrcode-hotarea"><img class="home2026-float-qrcode-small" src="https://www.500cache.com/news/images/download/icon-code.png" alt=""></span>
+            <span class="home2026-float-qrcode-pop">
+                <img class="home2026-float-qrcode-img" src="https://www.500cache.com/news/images/download/icon-code.png" alt="扫描下载500网APP">
+                <span class="home2026-float-qrcode-text">扫描下载 <em>500网</em> APP</span>
+            </span>
+        </a>
+        <div class="home2026-float-panel">
+            <a class="home2026-float-item home2026-float-app" href="//www.500.com/wap/index.php" target="_blank" title="下载APP" rel="nofollow">
+                <span class="home2026-float-icon"><img src="//www.500cache.com/home2026/float/icon-mobile.png" alt=""></span>
+                <span class="home2026-float-text">下载APP</span>
+            </a>
+            <a class="home2026-float-item home2026-float-service" href="javascript:void(0);" title="客服" rel="nofollow">
+                <span class="home2026-float-icon"><img src="//www.500cache.com/home2026/float/icon-service.png" alt=""></span>
+                <span class="home2026-float-text">客服</span>
+            </a>
+        </div>
+        <a class="home2026-float-back" href="javascript:void(0);" title="回顶部" rel="nofollow">
+            <img src="//www.500cache.com/home2026/float/icon-back.png" alt="">
+            <span class="home2026-float-text">回顶部</span>
+        </a>
+    </div>
+</div>
+<div class="tips_m" id="goal_tip" style="width:490px;display:none;z-index:100;">
+	<div class="tips_b">
+		<div class="tips_box">
+			<div class="tips_title">
+				<h2>500.com即时比分 进球提示</h2>
+				<span class="close"><a href="javascript:void(0)" onclick="$('#goal_tip').hide();return false;">关闭</a></span>
+			</div>
+			<div class="tips_text">
+				<table cellpadding="0" cellspacing="0" style="width:100%">
+					<tr>
+						<td width="60">联赛</td>
+						<td width="56"></td>
+						<td align="center" width="50">时间</td>
+						<td align="center" width="120" style="font-weight:bold;">主队</td>
+						<td align="center" width="50" style="font-size:20px;font-family:Verdana,Arial,Helvetica,sans-serif;padding-bottom:5px;"><strong><span class="blue">0</span>-<span class="blue">0</span></strong></td>
+						<td align="center" width="120" style="font-weight:bold;">客队</td>
+					</tr>
+					<tr>
+						<td colspan="6" align="right"><a href="https://live.500.com/" target="_blank">https://live.500.com/</a></td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="tips_m" id="yapan_tip" style="width:430px;display:none;z-index:99;">
+	<div class="tips_b">
+		<div class="tips_box">
+			<div class="tips_table">
+				<div style="text-align:center;font-size:14px;font-weight:bold;line-height:20px;"><span id="yapan_home"></span>&nbsp;<span id="yapan_score"> - </span>&nbsp;<span id="yapan_away"></span></div>
+				<table id="yapan_table" class="pub_table" cellpadding="0" cellspacing="0" style="width:100%">
+					<tr>
+						<th width="20">&nbsp;</th>
+						<th width="200">即时指数</th>
+						<th width="200">初盘指数</th>
+					</tr>
+					<tr>
+						<td>亚</td>
+						<td>&nbsp;</td>
+						<td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td>欧</td>
+						<td>正在加载数据</td>
+						<td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td>大</td>
+						<td>&nbsp;</td>
+						<td>&nbsp;</td>
+					</tr>
+				</table>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="new_tips_box" style="width: 480px; display:none;" id="myproject">
+  <div class="tips_title">
+    <h2 class="tips_title_text">我的直播 - 导入方案</h2>
+    <a href="javascript:void(0)" class="tips_close">关闭</a> </div>
+  <form action="" method="get" class="drfa">
+  <input type="hidden" name="t" value="my" />
+  <div class="tips_content">
+   <p>可在您购买的<span class="red">竞彩足球</span>方案中选择导入(最多查看近三天复式投注方案)</p>
+    <div class="import_hml">
+      <table width="100%" cellspacing="0" cellpadding="0" border="0" class="import_table">
+        <colgroup>
+        <col width="50px">
+        <col width="110px">
+        <col width="120px">
+        <col>
+        </colgroup>
+        <tbody>
+          <tr>
+            <th>选中</th>
+            <th>购买时间</th>
+            <th>玩法</th>
+            <th>购买金额</th>
+          </tr>
+        </tbody>
+      </table>
+      <div id="prolist" class="import_table">
+        <table width="100%" cellspacing="0" cellpadding="0" border="0">
+          <colgroup>
+	        <col width="50px">
+	        <col width="110px">
+	        <col width="120px">
+	        <col>
+          </colgroup>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div id="s_skep_foot" class="page"> <span class="float_l">全部:<label for="s_allSkepCase"><input class="cbox_radio ck_all" type="checkbox" value="" checked="checked"></label></span></div>
+    </div>
+  </div>
+  <div class="tips_btn"><a class="btn_orange btn_width_auto import" href="javascript:void(0)">导入</a><span class="red notice"></span></div>
+  </form>
+</div>
+
+</body>
+</html>

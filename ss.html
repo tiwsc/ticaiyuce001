@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <title>懂球帝 - 纯粹而有趣的足球世界</title>
+    <meta charset="utf-8">
+    <meta name="keywords" content="懂球帝,体育资讯,足球,篮球" />
+    <meta name="description" content="懂球帝手机客户端，提供英超、西甲、意甲、中超等足球赛事专业的资讯、战术分析、直播、集锦、积分赛程，是足球迷手机上必备的神器。" />
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <!-- 网站图标（11-29 用户定）：透明底 + 懂球帝绿色足球（App 图标里的球，占画布约 92%），不带「懂球帝」字和球门框——16～48px 下字糊成一团（Google 搜索结果里很丑）。
+         Google 会给图标套一圈白底，所以不加绿色底块（方块 / 圆底四周都会露白）。
+         走本站 /public/（static1 CDN 那份旧图缓存一年，换不掉）；favicon.ico 由 server.js 出 -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/public/apple-touch-icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- <meta name="apple-itunes-app" content="app-id=766695512, app-argument=dongqiudi:///v1/main/home/tablist/1"> -->
+    <!-- <meta name="theme-color" content="#16b13a"/> -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/public/favicon-192.png">
+    <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
+    <!-- 提前和图床 / 接口域名建好连接（11-29 提速）：4G 上每个新域名的 DNS + TLS 要 100～200 ms，原来要等 HTML 解析完、脚本跑起来才开始连 -->
+    <link rel="preconnect" href="https://sd.qunliao.info">
+    <link rel="preconnect" href="https://bdimg7.qunliao.info">
+    <link rel="dns-prefetch" href="https://img1.qunliao.info">
+    <link rel="dns-prefetch" href="https://api.dongqiudi.com">
+    <link rel="dns-prefetch" href="https://stat.dongqiudi.com">
+    
+    <script>window.__STAT__={"on":1,"ab":[{"k":"adsense_overseas_v2","s":"62e37be9129d","t":100,"v":[["off",60],["on",40]]},{"k":"th_android_afs_v1","s":"adc3b1c3c39b","t":100,"v":[["af",50],["afs",50]]},{"k":"vi_android_afs_v1","s":"d6c57d2739a6","t":100,"v":[["af",50],["afs",50]]}]}</script><script>(function(){try{if(typeof window==="undefined"||typeof document==="undefined")return;var EX=/^\/(tw|hk|en|id|th|vi|es|pt|ar|ja|ko|fr|de|it|ru|tr|ms|pl|nl|el|ro|sv|da|no|cs|fi|bn|hi|fa|ur|crypto|stocks|auto|smartphones|deepseek|lotto|guide|h5|_s)(\/|$)/i,PA=/^\/(jingcai|kaijiang|zhishu|ai-predict|peilv|yapan|bifen|jinqiu|shangxia|bdbifen|lancai|panlu|wanfa|forcast|project|expertPlan|vExpert|dqdLotRank|programPage|memberPrefecture|hongdan|matchDetail|worldcupDetail|zhibo)(\/|$)/,PB=/^\/(zhanbao|lanqiu)\/(qianzhan|yuce)\/\d+/,PQ=/[?&](?:isTongHuaShun|worldcup|from|isnm)(?:=|&|$)/i,MID=/^\/(?:jingcai|peilv|yapan|bifen|jinqiu|shangxia|bdbifen|lancai|matchDetail|worldcupDetail|zhibo|(?:zhanbao|lanqiu)\/(?:qianzhan|yuce))\/(\d{4,12})(?:\/|$)/;function chk(){try{if(document.getElementById("dqd-mg-js"))return;var l=window.location||{},p=l.pathname||"",q=l.search||"",u=(window.navigator&&window.navigator.userAgent)||"";if(!p||EX.test(p)||PQ.test(q)||/DProApp\/|dongqiudiClientApp|magicballapp|bot|spider|crawl|slurp|headless|lighthouse/i.test(u))return;if(!PA.test(p)&&!PB.test(p))return;var s=document.createElement("script");s.id="dqd-mg-js";s.src="/api/msite-grow/widget.js";s.defer=true;s.setAttribute("data-google-vignette","false");var m=MID.exec(p);if(m&&!document.querySelector("[data-match-id]"))s.setAttribute("data-match-id",m[1]);(document.head||document.documentElement).appendChild(s)}catch(e){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",chk);else chk();var h=window.history;if(h&&h.pushState&&!h.__mg){h.__mg=1;var ps=h.pushState,rs=h.replaceState;h.pushState=function(){var r=ps.apply(this,arguments);setTimeout(chk,0);return r};h.replaceState=function(){var r=rs.apply(this,arguments);setTimeout(chk,0);return r};window.addEventListener("popstate",chk)}}catch(e){}})()</script>
+    <script>
+      // 文章页手机上是头条式（lib/articleSkin.js）：.html 地址被 EdgeOne 长期缓存、所有人同一份（现有页面，给电脑、爬虫看）；
+      // 手机马上跳到不带 .html 的同一篇文章（EdgeOne 不缓存），服务端直接渲染头条式，只多一次很快的跳转，不用等 JS。
+      // 排除条件（爬虫、火球 App、电脑等）和 lib/articleSkin.js 一致
+      (function () {
+        var p = location.pathname, q = location.search
+        if (!/^(?:\/(?:tw|hk))?\/article(\/[^/]+)?\.html$/.test(p)) return
+        var ua = navigator.userAgent
+        if (/[?&]_skin=|worldcup=baidu/i.test(q) || /magicballapp|bot|spider|crawl|slurp|headless|lighthouse/i.test(ua) || !/mobile|android|iphone|ipad|harmonyos|openharmony/i.test(ua)) return
+        // 跳过去以后 document.referrer 会变成这个 .html 自己，原来的来路（搜索引擎等）存下来，统计 SDK 换回来（src/util/stat.js landingReferrer）
+        try { sessionStorage.setItem('_dqd_rr', JSON.stringify([p.replace(/\.html$/, ''), document.referrer])) } catch (e) {}
+        location.replace(p.replace(/\.html$/, '') + q + location.hash)
+      })()
+    </script>
+    <!-- <script src="//static1.dongqiudi.com/beta-m/public/oldmsite/js/vconsole.min.js"></script>
+    <script>
+      var vConsole = new VConsole();
+    </script> -->
+    
+    <script type="text/javascript">
+      // 11-29 SEO 审计（P1-5）：繁港版 /tw /hk 不加载北京百度统计，避免拖慢港台海外首屏 load
+      if (!/^\/(tw|hk)(\/|$)/.test(location.pathname)) {
+        if(typeof _hmt == 'undefined') _hmt = []
+        var _hmt = _hmt || [];
+        _hmt.push(['_setAutoPageview', false]);
+        // 11-29 提速：百度统计脚本等页面 load 之后再下（原来和自家脚本抢首屏带宽）；_hmt 是队列，之前 push 的 pv / 事件脚本到了照样发
+        (function() {
+            var go = function () {
+              var hm = document.createElement("script");
+              hm.async = true;
+              hm.src = "https://hm.baidu.com/hm.js?efc46d374345019ab52da15978c04376";
+              var s = document.getElementsByTagName("script")[0];
+              s.parentNode.insertBefore(hm, s);
+            };
+            if (document.readyState === 'complete') go(); else window.addEventListener('load', function () { setTimeout(go, 0) });
+        })();
+      }
+    </script>
+    <!-- <script src="https://msite.baidu.com/sdk/c.js?appid=1582836142148567"></script> -->
+    <!-- <script type="text/javascript" src="https://cpro.baidustatic.com/cpro/ui/cm.js" async="async" defer="defer"></script> -->
+  <link rel="preload" href="/dist/manifest.bb18b4a15b8930769001.js" as="script"><link rel="preload" href="/dist/vendor.64c0ea36320ae42157c4.js" as="script"><link rel="preload" href="/dist/app.83443059c7790b1e6730.js" as="script"><link rel="preload" href="/dist/common.83443059c7790b1e6730.css" as="style"><link rel="preload" href="/dist/35.fd7702fb2f92065dd9f2.js" as="script"><link rel="stylesheet" href="/dist/common.83443059c7790b1e6730.css"><style data-vue-ssr-id="f596a2f6:0">*{margin:0;padding:0}body,html{background:#eef0f2!important;height:100%}.clearfix:after{visibility:hidden;display:block;font-size:0;content:" ";clear:both;height:0}.clearfix{*zoom:1}.clear{clear:both}.dialog{position:fixed;z-index:15;top:36%;left:0;width:100%;text-align:center;display:-ms-flexbox;display:flex;-ms-flex-pack:center;justify-content:center;color:#fff}.dialog .dialog-item{max-width:160px;min-width:110px;background:rgba(0,0,0,.8);text-align:center;padding:7.5px 5px;border-radius:2px;box-sizing:border-box}.main{width:100%;min-height:100vh;overflow-y:scroll;-webkit-overflow-scrolling:touch}.main .search-main-wrap{width:100%;position:relative}.main .search-main-wrap .search-main{width:100%;background:#fff;padding:12.5px 15px;line-height:27px;box-sizing:border-box}.main .search-main-wrap .search-main .search-input-wrap{width:85%;overflow:hidden;background:#eef0f2;border-radius:3px;margin-right:8px;float:left;padding:0 10px;box-sizing:border-box;position:relative}.main .search-main-wrap .search-main .search-input-wrap .search-icon{width:15px;margin-top:7px;float:left}.main .search-main-wrap .search-main .search-input-wrap .close-icon{float:right;width:15px;margin-top:7px}.main .search-main-wrap .search-main .search-input-wrap .input-text{width:205px;height:100%;display:inline-block;border:none;padding:2px 5px;box-sizing:border-box;background:#eef0f2}.main .search-main-wrap .search-list{background:#fff;box-sizing:border-box;position:absolute;width:100%;top:100%;box-shadow:5px 5px 5px #eee}.main .search-main-wrap .search-list li{border-top:1px solid #eef0f2;overflow:hidden;height:60px;padding:0 12.5px;line-height:58px}.main .search-main-wrap .search-list li .avarta{width:27.5px;height:27.5px;border:1px solid #ddd;border-radius:50%;margin-top:15px;margin-right:9px;float:left;background-size:cover;background-repeat:no-repeat}.main .search-main-wrap .search-list li span{float:left}.main .search-main-wrap .search-list li .arrow{width:8px;float:right;margin-top:23px}.main .history{background:#fff;padding:8px 12px;box-sizing:border-box}.main .history .tit{line-height:23px;color:#848b91}.main .history .clear-history{color:#999;float:right;font-size:10px}.main .history .item{width:100%;overflow:hidden;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap}.main .history .item span{width:auto;margin-right:5px;-ms-flex-align:center;align-items:center;border-radius:3px;padding:7.5px 10px;background:#eef0f2;margin-top:8px;color:#606369;max-width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}</style><script src="https://dongqiudi-game-js.oss-cn-beijing.aliyuncs.com/vendor.7e63c00b702ac31bb161.js"></script></head>
+  <body>
+    <!-- <div class="xzh xzh-top">
+        <script>cambrian.render('head')</script>
+    </div> -->
+    <div id="app" data-server-rendered="true"><div class="main"><div class="search-main-wrap"><div class="search-main"><div class="search-input-wrap"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA3hpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTM4IDc5LjE1OTgyNCwgMjAxNi8wOS8xNC0wMTowOTowMSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo4MGYyNmQ0Mi1hZjcyLTRlZGEtODU5Zi05ZmRiMjA0ZmMwYWQiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RjRENDQ5RkVDOUI2MTFFQTgyRjdCNTZDOEUwRjg3MTYiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RjRENDQ5RkRDOUI2MTFFQTgyRjdCNTZDOEUwRjg3MTYiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTcgKE1hY2ludG9zaCkiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo3ZDg5NTZmYi1hMDFjLTQyNDgtOTBhMy0xMmRkOGViYzgzMDQiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6ODBmMjZkNDItYWY3Mi00ZWRhLTg1OWYtOWZkYjIwNGZjMGFkIi8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+tO8z7gAAAgdJREFUeNq0ljlIA0EYhTdaakAxok0QImJjoaTTwsZAIBAPBIkiNlooQrxaLcRODUREQQWJ4hGQeFSBVEGs1GhhoYJpLCyMB2pKiW/gBYLsrJvd+MPjscv8883szvwzlkwmo8hicTXUCOuHWiA7ZINS0CN0Bm1PDg9cKzrCogYCwAFbgDpEG418kXwETQGY1AIVqUDcsATUCaWhNcgD1UBWuofv02yXYJ6+GaGxFxaBiqEDaAQjfdb4tJWwFagb+oa60P5EE4SkOs6kFJpDwrSiM5A7CxPtvyAncu+1Pt0SIeF8ICLQfga2z/yg9B9hRE6Ym998XDEWE8x3sz/VGfXRNzC6JyMU5q3zsVcGaqYfK+YiuxBaZSA7/c4k6JbukIGq6CmToBd6uQz0QbeZBFXQ32SgB3q9SVA2PykDndLbTYKy+XEZaJc+iD1QbYTAvCE+7qmCsAcuYFGoBAoYnE2A+VH2Jy1BftYqH2uXkmet87Ey+POt3mFoFKNLaQDEKl2GevhqDO2Dug4+JIvzZYsF8hPa4Y6/4bIVe6QB8rJ0WXkAWrgPXWqnruyErYXN81D7Kw6hELTJQajCLDrvDKJ2CXgZ9M59F8+9M7BixwgTFaItF6YJMrDEf8PEzK5U7wxmAp1eipnwX4pyFAO8qeAgwhKEvRIW+RdQDszF+995wf+RVvwIMAAjFsNcSTCe8AAAAABJRU5ErkJggg==" alt class="search-icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAcCAYAAACdz7SqAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA3hpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTM4IDc5LjE1OTgyNCwgMjAxNi8wOS8xNC0wMTowOTowMSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo4MGYyNmQ0Mi1hZjcyLTRlZGEtODU5Zi05ZmRiMjA0ZmMwYWQiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RjRENDRBMDJDOUI2MTFFQTgyRjdCNTZDOEUwRjg3MTYiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RjRENDRBMDFDOUI2MTFFQTgyRjdCNTZDOEUwRjg3MTYiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTcgKE1hY2ludG9zaCkiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo3ZDg5NTZmYi1hMDFjLTQyNDgtOTBhMy0xMmRkOGViYzgzMDQiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6ODBmMjZkNDItYWY3Mi00ZWRhLTg1OWYtOWZkYjIwNGZjMGFkIi8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+Lin9AgAAAq1JREFUeNq8V01rE1EUzUwyrZ1qSbSGVGMDEgQXLUTrD1BBCITsXLhyl5UbQVxYkazqH8jGlWSVhTDFfEB2brIxgm4TFJqPimLoxI/WxM5k4n3hTngZ38tMhtQLh5DM454595737ovgcRYiwA9YAciABYAXYAA0QA9wCOgCju2SCTbPfYAQ4DwSO4kfgC+AIzekZwHrqMhNfAPsA4bWB7yElwDhGdSxYhlwGpUbdqSEMOiZTyyiF7o0sZV0FXDRM9/woWqVRboEiDowl1vFBjp8omdhFmE6nb7cbrefVavVe7Isc3uczWa3yLpyuXyHs2QNVU80/ToLvV5vf4gBSV8D8Q3rmlKp9NgwDB2XGfCidzn5LtBKz/EUeL3epXEpwuFkvV5/SisGwtvxeHxHEASzVUIgEDjFSbdKf9ngKVUU5SGoOB5SYSq2KBxFo9F4xcuFkEkPJcDmNBfk8/mbiUSCqJHM37rd7ju/33+NUuhptVpKNBp9rmnacEq6FiE9A7hiZz8W8UQmZ4Sjk0p0eswlk8k3xWLxCVRwwCDcdUg4sslMxxyYSmRtK1EUvZIkOd7fJMnAyULKpf+8KMvVU2JAFvVnIBy3QlXVt1BqzQVxX8QhzB28hULhlpWQ9DAUCj3AHk8Q12q1bRvS8Zxd5+0rMIdK78Nms6lA/7bM5+DqR9Z9nMlk7nPybdIn0gHvtXRdP7S4dId2KXE1lH+bUmx0Op3fnHQH9JTRcOAuMpxZBaIFKFs+Fou9YG2LXC63F4lEPgSDQU+lUnmZSqXeMwjJlNkjn4JltF09odFG4jPgq3We6vg2KydA+It0h3dzOMKzeHmOhGRLfpp2XTGvkL45ERNDfcQq2t4GfwL+YKnd3gg7aJyBm8v2Gg7f/3LZnuVvRR/N8h0rNDX+CjAAPPNTKQYpDGcAAAAASUVORK5CYII=" alt class="close-icon"><input type="text" placeholder="请输入搜索专家" value="" class="input-text"></div><span>搜索</span></div><ul class="search-list"></ul></div><!----><!----></div></div><script>window.__INITIAL_STATE__={"nodata":false,"articleContent":{},"abSkin":null,"zbFold":null,"openFull":null,"deepCity":null,"tcAd":null,"httpStatus":null,"initStore":{"appInit":[],"homeSubTabList":[],"matchSubTabList":[],"statSubTabList":[],"statNavSrc":"","liveSubTabList":[],"videoSubTabList":[],"firstTabId":""},"newsListStore":{"defaultIndex":1,"newsList":[],"newsNextPage":"","loading":true,"loadingNext":true,"isHao":false,"newsLabel":""},"videoNewsListStore":{"videoNewsList":[],"videoNewsNextPage":"","loading":true,"loadingNext":true,"lock":false},"matchListStore":{"matchList":[],"matchBaseUrl":"","dateShowUnique":"","matchNextPage":"","matchTabImportant":false,"loading":true,"loadingNext":false},"statListStore":{"statList":[],"statListFull":[],"statBaseUrl":"","nextPage":"","statScheduleList":[],"statScheduleCurrentRounds":[],"statScheduleLastRound":null,"statScheduleNextRound":null,"statGoalList":[],"statAssistList":[],"loading":false,"loadingNext":true,"detailLoadingNext":true,"statInfo":"","rankingTemplateType":"","roundType":"","roundDesc":[],"statData":{},"roundRule":"","currentView":"rankingTeam"},"articleContentStore":{"articleContent":{},"relativeNews":"","hotComments":"","recommend":"","hotVideoList":"","relativeVideoList":"","shareCount":"","loading":true},"matchContentStore":{"matchContent":[],"matchDetailHeaderData":{},"matchDetailLiveSourceList":[],"matchDetailLiveNoSource":"","matchDetailData":{},"loading":true,"matchHighLightData":{},"matchAnalysisData":{},"matchLineupData":{},"matchSituationData":{},"matchChatroomData":{}},"liveListStore":{"liveBaseUrl":"","liveList":[],"liveNextPage":"","loading":true,"loadingNext":false},"haoStore":{"haoColumn":{},"haoColumnArticleList":[],"nextPage":""},"zhanbaoStore":{"pages":{}},"circleStore":{"circleTopic":null},"route":{"path":"\u002FsearchPage","hash":"","query":{"keyword":"奥林匹亚科斯"},"params":{},"fullPath":"\u002FsearchPage?keyword=%E5%A5%A5%E6%9E%97%E5%8C%B9%E4%BA%9A%E7%A7%91%E6%96%AF","meta":{"keepAlive":false,"pageName":"searchPage"},"from":{"name":null,"path":"\u002F","hash":"","query":{},"params":{},"fullPath":"\u002F","meta":{}}}};(function(){var s;(s=document.currentScript||document.scripts[document.scripts.length-1]).parentNode.removeChild(s);}());</script><script src="/dist/manifest.bb18b4a15b8930769001.js" defer></script><script src="/dist/35.fd7702fb2f92065dd9f2.js" defer></script><script src="/dist/vendor.64c0ea36320ae42157c4.js" defer></script><script src="/dist/app.83443059c7790b1e6730.js" defer></script>
+    <!-- <div class="xzh">
+        <script>cambrian.render('tail')</script>
+    </div> -->
+    <!-- 神策加载器（只是建队列再异步拉 SDK）：11-29 起等页面 load 之后再下，不和首屏抢带宽；sa.track 在加载器到之前用 sensorsInitPv 兜住 -->
+    <script>
+      (function () {
+        var go = function () { var s = document.createElement('script'); s.src = 'https://static1.dongqiudi.com/web-new/static/api/js/sensors.js'; s.async = true; s.onload = function () { if (window.__sensorsInitPv) window.__sensorsInitPv() }; document.body.appendChild(s) };
+        if (document.readyState === 'complete') go(); else window.addEventListener('load', function () { setTimeout(go, 0) });
+      })();
+    </script>
+    <script type="text/javascript">
+      (function () {
+        if (/micromessenger/i.test(navigator.userAgent)) {
+          var wxScript = document.createElement('script');
+          wxScript.src = 'https://res.wx.qq.com/open/js/jweixin-1.0.0.js';
+          wxScript.async = true;
+          document.head.appendChild(wxScript);
+        }
+        var sensorsInitPv = function () {
+          if (typeof sa === 'undefined' || !sa.track) return;
+          var refMatch = window.document.referrer && window.document.referrer.match(/:\/\/(.[^/]+)/);
+          sa.track('m_page_view', {
+            product_page_url: window.location.href,
+            product_referrer_url: (refMatch && refMatch[1]) || '',
+            product_browser_ua: navigator.userAgent
+          });
+        };
+        // 神策加载器改成 load 之后才插（见上），它到了以后由它的 onload 调这里补发首个 pv
+        var sent = false;
+        window.__sensorsInitPv = function () { if (sent) return; if (typeof sa === 'undefined' || !sa.track) return; sent = true; sensorsInitPv() };
+        if (typeof sa !== 'undefined') window.__sensorsInitPv();
+      })();
+    </script>
+    <script type="text/javascript">
+      (function(){
+        if(/from\=baidu/ig.test(window.location.search)&&/article/ig.test(window.location.pathname)){
+          var xzhElem = document.querySelectorAll('.xzh');
+          for (var i = 0; i < xzhElem.length; i++) {
+            xzhElem[i].style.display = 'block'
+          }
+        }
+      })()
+
+    </script>
+    
+  </body>
+</html>
